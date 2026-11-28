@@ -1,0 +1,50 @@
+---
+import { SITIO } from '../config';
+
+interface Props {
+  titulo?: string;
+}
+const { titulo = '¿Te lo mando cada viernes?' } = Astro.props;
+---
+
+<aside class="suscripcion" aria-label="Suscripción a la newsletter">
+  <span class="hito" aria-hidden="true"><span>✉️</span></span>
+  <div>
+    <h2>{titulo}</h2>
+    <p>
+      {SITIO.newsletter} llega gratis a tu correo cada viernes por la mañana. Historias de proyectos reales, sin humo y con
+      alguna que otra sonrisa.
+    </p>
+  </div>
+  <a class="boton boton--principal" href={SITIO.suscribirse}>Suscribirme en Substack</a>
+</aside>
+
+<style>
+  .suscripcion {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 1rem 1.5rem;
+    border: 2px solid var(--tinta);
+    padding: clamp(1.25rem, 3vw, 2rem);
+    background: var(--papel);
+    box-shadow: 0.5rem 0.5rem 0 var(--tinta);
+  }
+  .suscripcion .hito {
+    --lado: 3.4rem;
+  }
+  h2 {
+    font-size: var(--t-3);
+    font-stretch: 85%;
+  }
+  p {
+    margin: 0.4rem 0 0;
+    max-width: 52ch;
+    color: var(--grafito);
+  }
+  @media (max-width: 48rem) {
+    .suscripcion {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

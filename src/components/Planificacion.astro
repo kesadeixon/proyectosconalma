@@ -1,0 +1,281 @@
+---
+// La portada como un diagrama de Gantt: cada viernes es un hito con el emoji de su edición.
+import { type Edicion, fechaCorta, mesAnio, mesCorto, dia } from '../lib';
+
+interface Props {
+  ediciones: Edicion[]; // de más nueva a más antigua
+}
+const { ediciones } = Astro.props;
+
+const DIA = 86_400_000;
+const lunes = (d: Date) => {
+  const t = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
+  const dow = (new Date(t).getUTCDay() + 6) % 7;
+  return t - dow * DIA;
+};
+
+const porSemana = new Map<number, Edicion[]>();
+for (const e of ediciones) {
+  const k = lunes(e.data.fecha);
+  porSemana.set(k, [...(porSemana.get(k) ?? []), e]);
+}
+
+const hoy = lunes(new Date());
+const primera = ediciones.length ? lunes(ediciones.at(-1)!.data.fecha) : hoy;
+const ultimaSemana = Math.max(hoy, ediciones.length ? lunes(ediciones[0].data.fecha) : hoy);
+
+// De la semana más reciente a la más antigua (el contenedor las pinta al revés).
+const semanas: { inicio: number; viernes: Date; ediciones: Edicion[]; nuevoMes: boolean; esHoy: boolean }[] = [];
+for (let t = ultimaSemana; t >= primera; t -= 7 * DIA) {
+  const viernes = new Date(t + 4 * DIA);
+  const anterior = new Date(t + 4 * DIA - 7 * DIA);
+  semanas.push({
+    inicio: t,
+    viernes,
+    ediciones: porSemana.get(t) ?? [],
+    nuevoMes: t === primera || anterior.getUTCMonth() !== viernes.getUTCMonth(),
+    esHoy: t === hoy,
+  });
+}
+
+const ultima = ediciones[0];
+const desde = ediciones.length ? mesAnio(ediciones.at(-1)!.data.fecha).toLowerCase() : '';
+---
+
+<section class="plan" aria-labelledby="plan-titulo">
+  <div class="contenedor plan-cabecera">
+    <h2 id="plan-titulo">Una edición cada viernes desde {desde}</h2>
+    <p>{ediciones.length} hitos y contando. Cada rombo es una edición.</p>
+  </div>
+
+  <div class="plan-marco" tabindex="-1">
+    <ol class="plan-semanas">
+      {
+        semanas.map((s) => (
+          <li class:list={['semana', { 'semana--hoy': s.esHoy, 'semana--mes': s.nuevoMes }]}>
+            <span class="semana-mes" aria-hidden="true">{s.nuevoMes ? mesCorto(s.viernes) : ''}</span>
+            <span class="semana-barra" aria-hidden="true" />
+            <span class="semana-hitos">
+              {s.ediciones.length ? (
+                s.ediciones.map((e) => (
+                  <a
+                    class="hito plan-hito"
+                    href={`/ediciones/${e.id}/`}
+                    aria-label={`${e.data.titulo}, ${fechaCorta(e.data.fecha)}`}
+                    data-titulo={e.data.titulo}
+                    data-subtitulo={e.data.subtitulo ?? ''}
+                    data-fecha={fechaCorta(e.data.fecha)}
+                  >
+                    <span>{e.data.emoji ?? '◆'}</span>
+                  </a>
+                ))
+              ) : (
+                <span class="plan-vacio" aria-hidden="true" />
+              )}
+            </span>
+            <span class="semana-dia" aria-hidden="true">{dia(s.viernes)}</span>
+            {s.esHoy && <span class="semana-hoy">Hoy</span>}
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+
+  {
+    ultima && (
+      <div class="contenedor">
+        <p class="plan-detalle" aria-hidden="true">
+          <span class="plan-detalle-fecha">{fechaCorta(ultima.data.fecha)}</span>
+          <a class="plan-detalle-titulo" href={`/ediciones/${ultima.id}/`} tabindex="-1">{ultima.data.titulo}</a>
+          <span class="plan-detalle-sub">{ultima.data.subtitulo}</span>
+        </p>
+      </div>
+    )
+  }
+</section>
+
+<script>
+  // Arranca mostrando las semanas más recientes.
+  const marco = document.querySelector<HTMLElement>('.plan-marco');
+  if (marco) marco.scrollLeft = marco.scrollWidth;
+
+  const detalle = document.querySelector<HTMLElement>('.plan-detalle');
+  if (detalle) {
+    const fecha = detalle.querySelector('.plan-detalle-fecha')!;
+    const titulo = detalle.querySelector<HTMLAnchorElement>('.plan-detalle-titulo')!;
+    const sub = detalle.querySelector('.plan-detalle-sub')!;
+    const mostrar = (a: HTMLAnchorElement) => {
+      document.querySelectorAll('.plan-hito[data-activo]').forEach((x) => x.removeAttribute('data-activo'));
+      a.setAttribute('data-activo', '');
+      fecha.textContent = a.dataset.fecha ?? '';
+      titulo.textContent = a.dataset.titulo ?? '';
+      titulo.href = a.href;
+      sub.textContent = a.dataset.subtitulo ?? '';
+    };
+    document.querySelectorAll<HTMLAnchorElement>('.plan-hito').forEach((a, i) => {
+      if (i === 0) a.setAttribute('data-activo', '');
+      a.addEventListener('pointerenter', () => mostrar(a));
+      a.addEventListener('focus', () => mostrar(a));
+    });
+  }
+</script>
+
+<style>
+  .plan {
+    margin-block: clamp(2.5rem, 6vw, 4.5rem) 0;
+  }
+  .plan-cabecera {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.25rem 2rem;
+    margin-bottom: 1rem;
+  }
+  .plan-cabecera h2 {
+    font-size: var(--t-2);
+    font-stretch: 90%;
+  }
+  .plan-cabecera p {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: var(--t-1);
+    color: var(--grafito);
+  }
+
+  .plan-marco {
+    overflow-x: auto;
+    border-block: 2px solid var(--tinta);
+    background-color: var(--papel);
+    scrollbar-color: var(--tinta) var(--papel-hondo);
+  }
+  .plan-semanas {
+    list-style: none;
+    margin: 0;
+    padding: 0 var(--margen);
+    display: flex;
+    flex-direction: row-reverse;
+    width: max-content;
+    min-width: 100%;
+    justify-content: flex-end;
+  }
+
+  .semana {
+    --ancho-semana: 3.6rem;
+    width: var(--ancho-semana);
+    flex: none;
+    display: grid;
+    grid-template-rows: 2rem 0.9rem 4.2rem 1.8rem;
+    justify-items: center;
+    align-items: center;
+    position: relative;
+    border-left: 1px solid var(--cuadricula);
+    font-family: var(--sans);
+  }
+  .semana--mes {
+    border-left-color: var(--tinta);
+  }
+  .semana-mes {
+    justify-self: start;
+    padding-left: 0.35rem;
+    font-size: var(--t-0);
+    font-weight: 650;
+    font-stretch: 85%;
+  }
+  /* La barra resumen del Gantt: la newsletter como tarea continua. */
+  .semana-barra {
+    width: 100%;
+    height: 0.55rem;
+    background: var(--tinta);
+  }
+  .semana-hitos {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  .plan-hito {
+    --lado: 3.1rem;
+    text-decoration: none;
+    transition: transform 0.15s ease;
+  }
+  .plan-hito::before {
+    background: var(--papel);
+    transition: background-color 0.15s ease;
+  }
+  .plan-hito:hover,
+  .plan-hito[data-activo] {
+    transform: translateY(-3px);
+  }
+  .plan-hito:hover::before,
+  .plan-hito[data-activo]::before,
+  .plan-hito:focus-visible::before {
+    background: var(--fosforito);
+  }
+  .plan-hito:focus-visible {
+    outline-offset: 0;
+  }
+  .plan-vacio {
+    width: 0.45rem;
+    height: 0.45rem;
+    transform: rotate(45deg);
+    border: 1.5px solid var(--grafito);
+  }
+  .semana-dia {
+    font-size: var(--t-0);
+    color: var(--grafito);
+    font-variant-numeric: tabular-nums;
+  }
+  .semana--hoy::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0.4rem;
+    width: 3px;
+    background: var(--fosforito);
+    box-shadow: 0 0 0 1px var(--tinta);
+  }
+  .semana-hoy {
+    position: absolute;
+    top: 0.35rem;
+    right: 0.75rem;
+    font-size: var(--t-0);
+    font-weight: 650;
+  }
+
+  .plan-detalle {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.1rem 1.25rem;
+    margin: 1rem 0 0;
+    min-height: 4.2rem;
+    font-family: var(--sans);
+  }
+  .plan-detalle-fecha {
+    grid-row: span 2;
+    font-size: var(--t-1);
+    color: var(--grafito);
+    padding-top: 0.2rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .plan-detalle-titulo {
+    font-size: var(--t-3);
+    font-weight: 700;
+    font-stretch: 85%;
+    line-height: 1.15;
+    text-decoration: none;
+  }
+  .plan-detalle-sub {
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--grafito);
+  }
+  @media (max-width: 40rem) {
+    .plan-detalle {
+      grid-template-columns: 1fr;
+    }
+    .plan-detalle-fecha {
+      grid-row: auto;
+    }
+  }
+</style>

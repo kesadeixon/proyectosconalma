@@ -1,0 +1,179 @@
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/literata/opsz.css';
+@import '@fontsource-variable/literata/opsz-italic.css';
+
+:root {
+  /* Papel de impresora, tinta de bolígrafo y rotulador fosforito sobre un plan de proyecto. */
+  --papel: #f4f6f3;
+  --papel-hondo: #e9eeeb;
+  --cuadricula: #d5ddd8;
+  --tinta: #16324a;
+  --grafito: #56636d;
+  --fosforito: #f5d90a;
+
+  --sans: 'Archivo Variable', 'Archivo', system-ui, sans-serif;
+  --serif: 'Literata Variable', 'Literata', Georgia, serif;
+
+  /* Escala modular 1.25 */
+  --t-0: 0.8rem;
+  --t-1: 1rem;
+  --t-2: 1.25rem;
+  --t-3: 1.5625rem;
+  --t-4: 1.953rem;
+  --t-5: 2.441rem;
+  --t-6: 3.052rem;
+
+  --ancho: 76rem;
+  --lectura: 40rem;
+  --margen: clamp(1.25rem, 4vw, 3rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--tinta);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  font-optical-sizing: auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-color: var(--fosforito);
+  text-decoration-thickness: 0.3em;
+  text-underline-offset: -0.12em;
+  text-decoration-skip-ink: none;
+}
+a:hover {
+  text-decoration-thickness: 0.62em;
+  text-underline-offset: -0.42em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--tinta);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--fosforito);
+  color: var(--tinta);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--sans);
+  font-weight: 700;
+  line-height: 1.1;
+  text-wrap: balance;
+  margin: 0;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: var(--ancho);
+  margin-inline: auto;
+  padding-inline: var(--margen);
+}
+
+.solo-lectores,
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.saltar {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  background: var(--fosforito);
+  padding: 0.5rem 1rem;
+  font-family: var(--sans);
+  z-index: 10;
+}
+.saltar:focus {
+  top: 1rem;
+}
+
+/* Botones: el principal es un trazo de rotulador. */
+.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--sans);
+  font-weight: 650;
+  font-stretch: 100%;
+  font-size: var(--t-1);
+  padding: 0.8rem 1.3rem;
+  border: 2px solid var(--tinta);
+  text-decoration: none;
+  line-height: 1.2;
+  transition: background-color 0.15s ease;
+}
+.boton--principal {
+  background: var(--fosforito);
+}
+.boton--principal:hover {
+  background: #ffe633;
+}
+.boton--secundario:hover {
+  background: var(--papel-hondo);
+}
+
+/* Rombo de hito con el emoji de cada edición */
+.hito {
+  --lado: 2.6rem;
+  display: inline-grid;
+  place-items: center;
+  width: var(--lado);
+  height: var(--lado);
+  position: relative;
+  flex: none;
+}
+.hito::before {
+  content: '';
+  position: absolute;
+  inset: 15%;
+  transform: rotate(45deg);
+  background: var(--fosforito);
+  border: 2px solid var(--tinta);
+}
+.hito span {
+  position: relative;
+  font-size: calc(var(--lado) * 0.4);
+  line-height: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

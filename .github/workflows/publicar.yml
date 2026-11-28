@@ -1,0 +1,82 @@
+name: Sincronizar y publicar
+
+on:
+  # Cada 3 horas mira si hay ediciones nuevas o corregidas en Substack.
+  schedule:
+    - cron: '23 */3 * * *'
+  # Botón "Run workflow" en la pestaña Actions, por si no quieres esperar.
+  workflow_dispatch:
+  # Cualquier cambio que subas tú (diseño, textos, configuración) se publica al momento.
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    outputs:
+      publicar: ${{ steps.decidir.outputs.publicar }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Traer ediciones de Substack
+        run: node scripts/sync.mjs
+
+      - name: Guardar las ediciones en el repositorio
+        id: guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/ediciones
+          if git diff --cached --quiet; then
+            echo "No hay ediciones nuevas ni cambios."
+            echo "cambios=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Ediciones sincronizadas desde Substack"
+            git push
+            echo "cambios=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Decidir si hay que publicar
+        id: decidir
+        run: |
+          if [ "${{ steps.guardar.outputs.cambios }}" = "true" ] || [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "publicar=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "publicar=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Construir la web
+        if: steps.decidir.outputs.publicar == 'true'
+        run: npm run build
+
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.decidir.outputs.publicar == 'true'
+        with:
+          path: dist
+
+  desplegar:
+    needs: construir
+    if: needs.construir.outputs.publicar == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4

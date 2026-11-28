@@ -1,0 +1,121 @@
+---
+import { type Edicion, agruparPorMes, dia, diaSemana } from '../lib';
+
+interface Props {
+  ediciones: Edicion[];
+  nivel?: 'h2' | 'h3';
+}
+const { ediciones, nivel = 'h3' } = Astro.props;
+const Encabezado = nivel;
+---
+
+<div class="lista">
+  {
+    agruparPorMes(ediciones).map(([mes, lista]) => (
+      <section class="mes">
+        <Encabezado class="mes-titulo">{mes}</Encabezado>
+        <ol>
+          {lista.map((e) => (
+            <li>
+              <a href={`/ediciones/${e.id}/`} class="fila">
+                <span class="fila-fecha">
+                  <span class="fila-dia">{dia(e.data.fecha)}</span>
+                  <span class="fila-semana">{diaSemana(e.data.fecha)}</span>
+                </span>
+                <span class="hito" aria-hidden="true">
+                  <span>{e.data.emoji ?? '◆'}</span>
+                </span>
+                <span class="fila-texto">
+                  <span class="fila-titulo">{e.data.titulo}</span>
+                  {e.data.subtitulo && <span class="fila-sub">{e.data.subtitulo}</span>}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))
+  }
+</div>
+
+<style>
+  .mes {
+    display: grid;
+    grid-template-columns: minmax(9rem, 12rem) 1fr;
+    gap: 0 2rem;
+    border-top: 2px solid var(--tinta);
+    padding-block: 1rem 1.5rem;
+  }
+  .mes-titulo {
+    font-size: var(--t-1);
+    font-stretch: 85%;
+    font-weight: 700;
+    padding-top: 0.55rem;
+  }
+  ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  li + li {
+    border-top: 1px solid var(--cuadricula);
+  }
+  .fila {
+    display: grid;
+    grid-template-columns: 2.6rem auto 1fr;
+    gap: 0.9rem;
+    align-items: center;
+    padding-block: 0.6rem;
+    text-decoration: none;
+  }
+  .fila-fecha {
+    display: grid;
+    justify-items: end;
+    font-family: var(--sans);
+    line-height: 1.05;
+    font-variant-numeric: tabular-nums;
+  }
+  .fila-dia {
+    font-size: var(--t-2);
+    font-weight: 700;
+    font-stretch: 85%;
+  }
+  .fila-semana {
+    font-size: var(--t-0);
+    color: var(--grafito);
+  }
+  .fila-texto {
+    display: grid;
+    gap: 0.1rem;
+  }
+  .fila-titulo {
+    font-family: var(--sans);
+    font-size: var(--t-2);
+    font-weight: 650;
+    font-stretch: 90%;
+    line-height: 1.2;
+    width: fit-content;
+    background-image: linear-gradient(var(--fosforito), var(--fosforito));
+    background-size: 0 0.45em;
+    background-repeat: no-repeat;
+    background-position: 0 88%;
+    transition: background-size 0.2s ease;
+  }
+  .fila:hover .fila-titulo,
+  .fila:focus-visible .fila-titulo {
+    background-size: 100% 0.45em;
+  }
+  .fila-sub {
+    font-style: italic;
+    color: var(--grafito);
+    font-size: var(--t-1);
+  }
+  @media (max-width: 44rem) {
+    .mes {
+      grid-template-columns: 1fr;
+    }
+    .mes-titulo {
+      padding-bottom: 0.25rem;
+    }
+  }
+</style>

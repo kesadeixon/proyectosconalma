@@ -1,0 +1,155 @@
+---
+import '../styles/global.css';
+import { SITIO } from '../config';
+
+interface Props {
+  titulo?: string;
+  descripcion?: string;
+  canonica?: string;
+  imagen?: string;
+  tipo?: 'website' | 'article';
+  jsonld?: Record<string, unknown>;
+}
+
+const { titulo, descripcion = SITIO.descripcion, canonica, imagen, tipo = 'website', jsonld } = Astro.props;
+const tituloCompleto = titulo ? `${titulo} | ${SITIO.nombre}` : `${SITIO.nombre}: gestión de proyectos con alma y tecnología`;
+const urlCanonica = canonica ?? new URL(Astro.url.pathname, Astro.site).toString();
+const ruta = Astro.url.pathname;
+const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloCompleto}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="canonical" href={urlCanonica} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title={SITIO.newsletter} href="/rss.xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content={tipo} />
+    <meta property="og:title" content={titulo ?? SITIO.nombre} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:url" content={new URL(ruta, Astro.site)} />
+    <meta property="og:locale" content="es_ES" />
+    {imagen && <meta property="og:image" content={imagen} />}
+    <meta name="twitter:card" content={imagen ? 'summary_large_image' : 'summary'} />
+    {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera contenedor">
+      <a class="marca" href="/">
+        <span class="hito" aria-hidden="true"></span>
+        <span>{SITIO.nombre}</span>
+      </a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="/ediciones/" aria-current={actual('/ediciones/') ? 'page' : undefined}>Ediciones</a></li>
+          <li><a href="/sobre-mi/" aria-current={actual('/sobre-mi/') ? 'page' : undefined}>Sobre mí</a></li>
+          <li><a class="nav-suscribirse" href={SITIO.suscribirse}>Suscribirme</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <slot />
+    </main>
+
+    <footer class="pie contenedor">
+      <p>
+        <strong>{SITIO.newsletter}</strong> sale cada viernes en{' '}
+        <a href={SITIO.substack}>Substack</a>. Aquí está su archivo completo.
+      </p>
+      <ul>
+        <li><a href="/rss.xml">RSS</a></li>
+        {SITIO.linkedin && <li><a href={SITIO.linkedin}>LinkedIn</a></li>}
+        {SITIO.email && <li><a href={`mailto:${SITIO.email}`}>{SITIO.email}</a></li>}
+      </ul>
+      <p class="pie-legal">© {new Date().getFullYear()} {SITIO.nombre}</p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-block: 1.25rem;
+    font-family: var(--sans);
+  }
+  .marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-weight: 700;
+    font-stretch: 85%;
+    font-size: var(--t-2);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+  }
+  .marca .hito {
+    --lado: 1.6rem;
+  }
+  nav ul {
+    display: flex;
+    gap: clamp(0.9rem, 2.5vw, 1.75rem);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+  }
+  nav a {
+    text-decoration-thickness: 0;
+    text-decoration-color: transparent;
+    font-size: var(--t-1);
+  }
+  nav a:hover,
+  nav a[aria-current='page'] {
+    text-decoration-color: var(--fosforito);
+    text-decoration-thickness: 0.3em;
+  }
+  .nav-suscribirse {
+    font-weight: 650;
+    border: 2px solid var(--tinta);
+    padding: 0.35rem 0.75rem;
+    background: var(--fosforito);
+  }
+  .nav-suscribirse:hover {
+    text-decoration-color: transparent;
+  }
+
+  .pie {
+    margin-top: clamp(4rem, 10vw, 7rem);
+    padding-block: 2rem 3rem;
+    /* La raya superior alineada con el contenido, no con el relleno lateral. */
+    background: linear-gradient(var(--tinta), var(--tinta)) top center / calc(100% - 2 * var(--margen)) 2px no-repeat;
+    font-family: var(--sans);
+    font-size: var(--t-1);
+    display: grid;
+    gap: 0.75rem;
+    color: var(--grafito);
+  }
+  .pie p {
+    margin: 0;
+    max-width: 60ch;
+  }
+  .pie strong {
+    color: var(--tinta);
+  }
+  .pie ul {
+    display: flex;
+    gap: 1.25rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .pie-legal {
+    font-size: var(--t-0);
+  }
+</style>

@@ -1,0 +1,134 @@
+# proyectosconalma.es
+
+Web personal de José Antonio Quesada y archivo completo de **Proyectos con Alma y Tecnología**.
+
+Escribes en Substack como siempre. Cada 3 horas, GitHub lee el RSS de la newsletter, convierte las ediciones nuevas o corregidas en Markdown (con sus imágenes descargadas), las guarda en este repositorio y vuelve a publicar la web. No hay que tocar nada.
+
+```
+Substack (/feed) ──► GitHub Actions cada 3 h ──► src/content/ediciones/<slug>/ ──► Astro ──► GitHub Pages ──► proyectosconalma.es
+```
+
+## Puesta en marcha (una sola vez)
+
+### 1. Subir el proyecto a GitHub
+
+1. Crea un repositorio **público** en tu cuenta (por ejemplo `kesadeixon/proyectosconalma`). GitHub Pages es gratis con repositorios públicos; para uno privado necesitas GitHub Pro.
+2. Sube esta carpeta tal cual, incluida la carpeta oculta `.github/`. Lo más cómodo es GitHub Desktop o, desde la terminal:
+   ```bash
+   git init && git add . && git commit -m "Primera versión"
+   git branch -M main
+   git remote add origin https://github.com/kesadeixon/proyectosconalma.git
+   git push -u origin main
+   ```
+
+### 2. Activar la publicación
+
+En el repositorio, dentro de **Settings**:
+
+- **Pages → Build and deployment → Source:** elige *GitHub Actions*.
+- **Actions → General → Workflow permissions:** marca *Read and write permissions* y guarda.
+
+Después ve a la pestaña **Actions**, abre *Sincronizar y publicar* y pulsa **Run workflow**. En un par de minutos tendrás las últimas ~20 ediciones guardadas en `src/content/ediciones/` y la web publicada. Hasta que hagas el paso 3, la dirección provisional `https://kesadeixon.github.io/proyectosconalma/` se verá sin estilos: es normal, la web está preparada para vivir en la raíz de tu dominio.
+
+### 3. Conectar proyectosconalma.es
+
+En el panel de tu registrador de dominios, en la zona DNS de `proyectosconalma.es`:
+
+| Tipo  | Nombre | Valor                    |
+|-------|--------|--------------------------|
+| A     | @      | 185.199.108.153          |
+| A     | @      | 185.199.109.153          |
+| A     | @      | 185.199.110.153          |
+| A     | @      | 185.199.111.153          |
+| AAAA  | @      | 2606:50c0:8000::153      |
+| AAAA  | @      | 2606:50c0:8001::153      |
+| AAAA  | @      | 2606:50c0:8002::153      |
+| AAAA  | @      | 2606:50c0:8003::153      |
+| CNAME | www    | kesadeixon.github.io     |
+
+Borra antes cualquier otro registro A, AAAA o CNAME que tuvieran `@` o `www` (los de "aparcamiento" del registrador). Luego, en **Settings → Pages → Custom domain**, escribe `proyectosconalma.es`, guarda y, cuando GitHub lo valide (puede tardar desde minutos hasta unas horas), marca **Enforce HTTPS**.
+
+Recomendado: verifica el dominio en tu perfil de GitHub (**Settings → Pages → Add a domain**) para que nadie más pueda usarlo en GitHub Pages.
+
+### 4. Cargar el histórico completo
+
+El RSS de Substack solo trae las últimas ~20 ediciones. Las anteriores se cargan una vez desde la exportación:
+
+1. En Substack: **Settings → Import/Export → Export → Create new export** y descarga el `.zip`.
+2. Con Node 22 instalado, en esta carpeta:
+   ```bash
+   npm install
+   npm run importar -- ruta/al/export.zip
+   ```
+3. Sube los cambios (`git add src/content/ediciones && git commit -m "Histórico" && git push`).
+
+⚠️ **Ese zip contiene tu lista de suscriptores.** No lo subas nunca al repositorio (el `.gitignore` ya bloquea los `.zip`). El importador solo lee `posts.csv` y la carpeta `posts/`.
+
+Si no tienes Node a mano, puedes pasarle el zip a Claude para que lo convierta. Si la conversión se hace sin conexión (`--sin-red`), las imágenes y portadas quedan enlazadas a Substack, y la siguiente sincronización las descarga.
+
+## Día a día
+
+- **Publicas en Substack.** Como mucho 3 horas después, la edición está en la web. Si tienes prisa: *Actions → Sincronizar y publicar → Run workflow*.
+- **Corriges una errata en Substack.** La web se actualiza sola mientras la edición siga entre las ~20 últimas del RSS. Para ediciones más antiguas, edita su `index.md` aquí o vuelve a importar una exportación nueva.
+- **Quieres retocar una edición solo en la web.** Edita su `src/content/ediciones/<slug>/index.md` y añade `bloqueada: true` a su cabecera para que Substack no la pise.
+- **Si algo falla** (Substack caído, cambio de formato…), la ejecución sale en rojo en *Actions* y GitHub te avisa por correo. La web sigue publicada con lo último que funcionó.
+
+Ojo: GitHub pausa las tareas programadas de un repositorio sin actividad durante 60 días. Mientras publiques, cada edición nueva cuenta como actividad. Si haces una pausa larga, vuelve a activarlo desde *Actions*.
+
+## Ajustes
+
+Todo en `src/config.ts`:
+
+- `linkedin` y `email`: si los rellenas, aparecen en el pie.
+- `CANONICA_POR_DEFECTO`: qué versión de cada edición debe mostrar Google.
+  - `'substack'` (por defecto): Substack es la original y esta web su archivo. Sin riesgo de contenido duplicado.
+  - `'propia'`: esta web es la original. Tiene sentido cuando la web tenga vida propia. Ten en cuenta que Substack no deja indicar lo contrario en su lado.
+  - Se puede decidir edición a edición con `canonica: propia` en su cabecera.
+
+El texto de **Sobre mí** (`src/pages/sobre-mi.astro`) es un borrador: ajústalo a tu gusto.
+
+## Estructura
+
+```
+src/
+  config.ts                  Ajustes de la web
+  content.config.ts          Campos de cada edición
+  content/ediciones/<slug>/  Una carpeta por edición: index.md + imágenes
+  pages/                     Portada, archivo, edición, sobre mí, RSS, 404
+  components/                Planificación (Gantt), lista de ediciones, suscripción…
+  styles/global.css          Colores, tipografía y piezas comunes
+scripts/
+  sync.mjs                   RSS de Substack → ediciones
+  importar-exportacion.mjs   Zip de exportación → ediciones (histórico)
+  lib/edicion.mjs            Limpieza del HTML de Substack, Markdown e imágenes
+.github/workflows/publicar.yml   El automatismo
+test/                        Prueba con datos de ejemplo (npm run probar)
+```
+
+Cada edición es un Markdown con cabecera:
+
+```yaml
+---
+titulo: "La empresa jeta"
+emoji: "🫪"
+subtitulo: "Oportunismo con VPN"
+fecha: 2026-11-27T07:02:28.000Z
+urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/la-empresa-jeta"
+portada: "./portada.png"
+# Opcionales: temas: [liderazgo, equipos] · canonica: propia · bloqueada: true · borrador: true
+---
+```
+
+Así el material queda en un formato abierto y portable, listo para agruparlo por temas o series, o reutilizarlo en lo que venga después.
+
+## En tu ordenador
+
+```bash
+npm install
+npm run sync      # trae las últimas ediciones de Substack
+npm run dev       # web en http://localhost:4321
+npm run build     # genera la web en dist/
+npm run probar    # prueba la conversión con datos de ejemplo
+```
+
+Hecho con [Astro](https://astro.build). Tipografías Archivo y Literata, servidas desde la propia web (sin llamadas a Google Fonts).

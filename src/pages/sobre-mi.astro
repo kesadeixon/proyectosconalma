@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import Suscribirse from '../components/Suscribirse.astro';
+import { SITIO } from '../config';
+---
+
+<!-- Borrador: revisa y ajusta este texto a tu gusto. -->
+<Base titulo="Sobre mí" descripcion={`Quién es ${SITIO.nombre} y por qué escribe ${SITIO.newsletter}.`}>
+  <article class="sobre contenedor">
+    <h1>Sobre mí</h1>
+    <div class="sobre-texto">
+      <p class="sobre-entrada">
+        Llevo más de veinticinco años metido en proyectos de tecnología. He sido el que planifica, el que apaga fuegos, el que
+        explica al comité por qué el verde del informe no era tan verde, y el que se queda el último recogiendo los post-its.
+      </p>
+      <p>
+        He trabajado en gestión de proyectos, transformación digital, agilidad y oficinas de proyectos (PMO), casi siempre en
+        organizaciones grandes, donde la distancia entre cómo se supone que funcionan las cosas y cómo funcionan de verdad da
+        para escribir cada semana. Hoy trabajo por mi cuenta con <strong>Smartway</strong>, acompañando a equipos y clientes en
+        sus proyectos, a veces en solitario y a veces junto a otros profesionales.
+      </p>
+      <p>
+        En <em>{SITIO.newsletter}</em> cuento lo que he aprendido: la parte técnica, sí, pero sobre todo la humana. Los
+        equipos, los clientes, las reuniones que podrían haber sido un correo y las decisiones que nadie quería tomar. Con
+        personajes que quizá te suenen y una pregunta al final, porque la conversación es lo mejor de todo esto.
+      </p>
+      <p>
+        Esta web es el archivo completo de la newsletter y, poco a poco, el sitio donde iré ordenando todo ese material.
+      </p>
+    </div>
+    <div class="sobre-final">
+      <Suscribirse />
+    </div>
+  </article>
+</Base>
+
+<style>
+  .sobre {
+    padding-top: clamp(2rem, 6vw, 4rem);
+  }
+  h1 {
+    font-size: clamp(2.6rem, 7vw, 5.5rem);
+    font-weight: 800;
+    font-stretch: 68%;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+  }
+  .sobre-texto {
+    max-width: var(--lectura);
+    margin: 2rem 0 0 clamp(0rem, 18vw, 16rem);
+    font-size: 1.1875rem;
+    line-height: 1.72;
+  }
+  .sobre-entrada {
+    font-size: var(--t-2);
+    line-height: 1.55;
+  }
+  .sobre-texto p {
+    margin: 0 0 1.25em;
+  }
+  .sobre-final {
+    margin-top: 3rem;
+  }
+  @media (max-width: 52rem) {
+    .sobre-texto {
+      margin-left: 0;
+    }
+  }
+</style>

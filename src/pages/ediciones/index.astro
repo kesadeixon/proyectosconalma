@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import ListaEdiciones from '../../components/ListaEdiciones.astro';
+import Suscribirse from '../../components/Suscribirse.astro';
+import { SITIO } from '../../config';
+import { ediciones } from '../../lib';
+
+const todas = await ediciones();
+---
+
+<Base titulo="Todas las ediciones" descripcion={`Archivo completo de ${SITIO.newsletter}, la newsletter de gestión de proyectos de ${SITIO.nombre}.`}>
+  <div class="contenedor">
+    <header class="cabecera-archivo">
+      <h1>Todas las ediciones</h1>
+      <p>
+        {todas.length} viernes de proyectos, equipos, clientes y alguna que otra metedura de pata. De la más reciente a la
+        primera.
+      </p>
+    </header>
+    <ListaEdiciones ediciones={todas} nivel="h2" />
+    <div class="final">
+      <Suscribirse />
+    </div>
+  </div>
+</Base>
+
+<style>
+  .cabecera-archivo {
+    padding-block: clamp(2rem, 6vw, 4rem) 2rem;
+    display: grid;
+    gap: 1rem;
+  }
+  h1 {
+    font-size: clamp(2.6rem, 7vw, 5.5rem);
+    font-weight: 800;
+    font-stretch: 68%;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+  }
+  .cabecera-archivo p {
+    margin: 0;
+    max-width: 46ch;
+    font-size: var(--t-2);
+    color: var(--grafito);
+  }
+  .final {
+    margin-top: 3rem;
+  }
+</style>

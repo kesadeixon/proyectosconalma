@@ -1,0 +1,195 @@
+---
+import Base from '../layouts/Base.astro';
+import Planificacion from '../components/Planificacion.astro';
+import ListaEdiciones from '../components/ListaEdiciones.astro';
+import Portada from '../components/Portada.astro';
+import Suscribirse from '../components/Suscribirse.astro';
+import { SITIO } from '../config';
+import { ediciones, fechaLarga } from '../lib';
+
+const todas = await ediciones();
+const [ultima, ...resto] = todas;
+const recientes = resto.slice(0, 8);
+
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: SITIO.nombre,
+  url: Astro.site?.toString(),
+  jobTitle: 'Consultor en gestión de proyectos',
+  sameAs: [SITIO.substack, SITIO.linkedin].filter(Boolean),
+};
+---
+
+<Base jsonld={jsonld}>
+  <section class="entrada contenedor">
+    <h1>En ocasiones veo… proyectos.</h1>
+    <div class="entrada-texto">
+      <p>
+        Soy José Antonio Quesada y llevo más de veinticinco años dirigiendo proyectos de tecnología, transformación digital
+        y PMO. Cada viernes cuento en <em>{SITIO.newsletter}</em> lo que he aprendido por el camino: lo que funciona, lo que
+        no y lo que nunca sale en el acta.
+      </p>
+      <div class="acciones">
+        <a class="boton boton--principal" href={SITIO.suscribirse}>Suscribirme a la newsletter</a>
+        <a class="boton boton--secundario" href="/ediciones/">Ver todas las ediciones</a>
+      </div>
+    </div>
+  </section>
+
+  <Planificacion ediciones={todas} />
+
+  {
+    ultima && (
+      <section class="ultima contenedor" aria-labelledby="ultima-titulo">
+        <h2 class="seccion-titulo" id="ultima-titulo">La última edición</h2>
+        <article class="ultima-tarjeta">
+          <a href={`/ediciones/${ultima.id}/`} class="ultima-imagen" tabindex="-1" aria-hidden="true">
+            <Portada edicion={ultima} sizes="(min-width: 64rem) 36rem, 100vw" prioridad />
+          </a>
+          <div class="ultima-texto">
+            <p class="ultima-fecha">{fechaLarga(ultima.data.fecha)}</p>
+            <h3>
+              <a href={`/ediciones/${ultima.id}/`}>
+                {ultima.data.emoji && <span aria-hidden="true">{ultima.data.emoji} </span>}
+                {ultima.data.titulo}
+              </a>
+            </h3>
+            {ultima.data.subtitulo && <p class="ultima-sub">{ultima.data.subtitulo}</p>}
+            <a class="boton boton--secundario" href={`/ediciones/${ultima.id}/`}>
+              Leer la edición
+            </a>
+          </div>
+        </article>
+      </section>
+    )
+  }
+
+  {
+    recientes.length > 0 && (
+      <section class="recientes contenedor" aria-labelledby="recientes-titulo">
+        <div class="recientes-cabecera">
+          <h2 class="seccion-titulo" id="recientes-titulo">Ediciones anteriores</h2>
+          <a href="/ediciones/">Archivo completo ({todas.length})</a>
+        </div>
+        <ListaEdiciones ediciones={recientes} />
+      </section>
+    )
+  }
+
+  <section class="contenedor bloque-suscripcion">
+    <Suscribirse />
+  </section>
+</Base>
+
+<style>
+  .entrada {
+    padding-top: clamp(2.5rem, 8vw, 6rem);
+    display: grid;
+    gap: 2rem;
+  }
+  h1 {
+    font-size: clamp(3.1rem, 9.5vw, 8rem);
+    font-weight: 800;
+    font-stretch: 68%;
+    line-height: 0.92;
+    letter-spacing: -0.025em;
+    max-width: 11ch;
+  }
+  .entrada-texto {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 38rem;
+    margin-left: clamp(0rem, 18vw, 16rem);
+  }
+  .entrada-texto p {
+    font-size: var(--t-2);
+    line-height: 1.55;
+    margin: 0;
+  }
+  .acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .seccion-titulo {
+    font-size: var(--t-4);
+    font-stretch: 80%;
+    font-weight: 750;
+    letter-spacing: -0.01em;
+  }
+
+  .ultima {
+    margin-top: clamp(3.5rem, 8vw, 6rem);
+    display: grid;
+    gap: 1.5rem;
+  }
+  .ultima-tarjeta {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: clamp(1.5rem, 4vw, 3.5rem);
+    align-items: center;
+  }
+  .ultima-imagen :global(img) {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border: 2px solid var(--tinta);
+  }
+  .ultima-texto {
+    display: grid;
+    gap: 0.9rem;
+    justify-items: start;
+  }
+  .ultima-fecha {
+    margin: 0;
+    font-family: var(--sans);
+    color: var(--grafito);
+    font-size: var(--t-1);
+  }
+  .ultima-fecha::first-letter {
+    text-transform: uppercase;
+  }
+  .ultima h3 {
+    font-size: clamp(var(--t-4), 4.5vw, var(--t-6));
+    font-stretch: 75%;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.015em;
+  }
+  .ultima h3 a {
+    text-decoration: none;
+  }
+  .ultima-sub {
+    margin: 0;
+    font-size: var(--t-2);
+    font-style: italic;
+    color: var(--grafito);
+  }
+
+  .recientes {
+    margin-top: clamp(3.5rem, 8vw, 6rem);
+  }
+  .recientes-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.25rem;
+    font-family: var(--sans);
+  }
+  .bloque-suscripcion {
+    margin-top: clamp(3.5rem, 8vw, 6rem);
+  }
+
+  @media (max-width: 52rem) {
+    .ultima-tarjeta {
+      grid-template-columns: 1fr;
+    }
+    .entrada-texto {
+      margin-left: 0;
+    }
+  }
+</style>

@@ -1,0 +1,29 @@
+---
+import { Image } from 'astro:assets';
+import type { Edicion } from '../lib';
+
+interface Props {
+  edicion: Edicion;
+  anchos?: number[];
+  sizes?: string;
+  prioridad?: boolean;
+  class?: string;
+}
+const { edicion, anchos = [480, 800, 1200, 1600], sizes = '(min-width: 64rem) 56rem, 100vw', prioridad = false, class: clase } = Astro.props;
+const { portada, portadaUrl, titulo } = edicion.data;
+---
+
+{
+  portada ? (
+    <Image
+      src={portada}
+      alt=""
+      widths={anchos.filter((w) => w <= portada.width)}
+      sizes={sizes}
+      loading={prioridad ? 'eager' : 'lazy'}
+      class={clase}
+    />
+  ) : portadaUrl ? (
+    <img src={portadaUrl} alt="" loading={prioridad ? 'eager' : 'lazy'} class={clase} data-titulo={titulo} />
+  ) : null
+}

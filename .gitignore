@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+# La exportación de Substack trae tu lista de suscriptores: nunca al repositorio.
+*.zip
+exportacion/
+export/
+!test/fixture/export/

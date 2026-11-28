@@ -1,0 +1,3 @@
+post_id,post_date,is_published,email_sent_at,inbox_sent_at,type,audience,title,subtitle,podcast_url
+101.viva-san-fermin,2026-07-17T06:01:03.000Z,true,2026-07-17T06:01:03.000Z,,newsletter,everyone,🥳Viva San Fermín,El que nunca friega nunca rompe,
+102.borrador-sin-publicar,2026-12-01T00:00:00.000Z,false,,,newsletter,everyone,Borrador,,

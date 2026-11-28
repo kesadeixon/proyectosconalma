@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+<channel>
+<title><![CDATA[Proyectos con Alma y Tecnología]]></title>
+<link>https://proyectosconalmaytecnologia.substack.com</link>
+<item>
+<title><![CDATA[👨🏻‍🍳 Edición de prueba]]></title>
+<description><![CDATA[Comprobando que todo llega bien]]></description>
+<link>https://proyectosconalmaytecnologia.substack.com/p/edicion-de-prueba</link>
+<guid isPermaLink="false">https://proyectosconalmaytecnologia.substack.com/p/edicion-de-prueba</guid>
+<dc:creator><![CDATA[Jose Antonio Quesada]]></dc:creator>
+<pubDate>Fri, 04 Dec 2026 07:02:28 GMT</pubDate>
+<enclosure url="http://localhost:8765/media/portada.png" length="0" type="image/png"/>
+<content:encoded><![CDATA[<p>Texto de prueba con <strong>negrita</strong>, <em>cursiva</em> y un <a href="https://proyectosconalmaytecnologia.substack.com/p/la-empresa-jeta?utm_source=substack&amp;utm_medium=email">enlace a otra edición</a> y otro <a href="https://example.com/articulo?utm_source=x&amp;id=3">externo</a>.<a class="footnote-anchor" data-component-name="FootnoteAnchorToDOM" id="footnote-anchor-1" href="#footnote-1" target="_self">1</a></p><div class="subscription-widget-wrap"><div class="subscription-widget show-subscribe"><div class="preamble"><p>Suscríbete gratis</p></div><form class="subscription-widget-subscribe"><input type="email" class="email-input" name="email"><input type="submit" class="button primary" value="Subscribe"></form></div></div><h2>Un apartado</h2><div class="captioned-image-container"><figure><a class="image-link image2 is-viewable-img" target="_blank" href="http://localhost:8765/media/figura.png" data-component-name="Image2ToDOM"><div class="image2-inset"><picture><source type="image/webp" srcset="http://localhost:8765/media/figura.png 424w" sizes="100vw"><img src="http://localhost:8765/media/figura.png" width="1200" height="700" data-attrs="{&quot;src&quot;:&quot;x&quot;}" class="sizing-normal" alt="Un cuadro amarillo" srcset="http://localhost:8765/media/figura.png 424w" sizes="100vw" loading="lazy"></picture><div class="image-link-expand"><div class="pencraft"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"><path d="M1"/></svg></div></div></div></a><figcaption class="image-caption">El pie de la <em>imagen</em></figcaption></figure></div><blockquote><p>Una cita que merece subrayado.</p></blockquote><ul><li><p>Primer punto</p></li><li><p>Segundo punto</p></li></ul><p class="button-wrapper" data-attrs="{&quot;url&quot;:&quot;https://proyectosconalmaytecnologia.substack.com/subscribe?&quot;}" data-component-name="ButtonCreateButton"><a class="button primary" href="https://proyectosconalmaytecnologia.substack.com/subscribe?"><span>Subscribe now</span></a></p><p class="button-wrapper"><a class="button primary" href="https://www.pmi.org/"><span>Visita el PMI</span></a></p><div id="youtube2-dQw4w9WgXcQ" class="youtube-wrap" data-attrs="{&quot;videoId&quot;:&quot;dQw4w9WgXcQ&quot;,&quot;startTime&quot;:null,&quot;endTime&quot;:null}" data-component-name="Youtube2ToDOM"><div class="youtube-inner"><iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0&amp;autoplay=0&amp;showinfo=0&amp;enablejsapi=0" frameborder="0" loading="lazy" gesture="media" allow="autoplay; fullscreen" allowautoplay="true" allowfullscreen="true" width="728" height="409"></iframe></div></div><div class="embedded-post-wrap" data-attrs="{&quot;id&quot;:1,&quot;url&quot;:&quot;https://proyectosconalmaytecnologia.substack.com/p/elegi-mal&quot;,&quot;title&quot;:&quot;Elegí mal&quot;}"><div class="embedded-post">tarjeta</div></div><p></p><p>¿Y tú, qué opinas?</p><div class="footnote" data-component-name="FootnoteToDOM"><a id="footnote-1" href="#footnote-anchor-1" class="footnote-number" contenteditable="false" target="_self">1</a><div class="footnote-content"><p>Una nota al pie.</p></div></div>]]></content:encoded>
+</item>
+<item>
+<title><![CDATA[ 🐔 ¿Eres gallina o cerdo? ]]></title>
+<description><![CDATA[El desayuno del compromiso]]></description>
+<link>https://proyectosconalmaytecnologia.substack.com/p/eres-gallina-o-cerdo</link>
+<pubDate>Fri, 11 Sep 2026 06:02:15 GMT</pubDate>
+<enclosure url="http://localhost:8765/media/no-existe.png" length="0" type="image/png"/>
+<content:encoded><![CDATA[<p>Segunda edición, cuya portada no se puede descargar.</p>]]></content:encoded>
+</item>
+</channel>
+</rss>

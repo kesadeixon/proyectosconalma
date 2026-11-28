@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://proyectosconalma.es/sitemap-index.xml
