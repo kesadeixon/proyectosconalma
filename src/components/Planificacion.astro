@@ -24,19 +24,21 @@ const hoy = lunes(new Date());
 const primera = ediciones.length ? lunes(ediciones.at(-1)!.data.fecha) : hoy;
 const ultimaSemana = Math.max(hoy, ediciones.length ? lunes(ediciones[0].data.fecha) : hoy);
 
-// De la semana más reciente a la más antigua (el contenedor las pinta al revés).
-const semanas: { inicio: number; viernes: Date; ediciones: Edicion[]; nuevoMes: boolean; esHoy: boolean }[] = [];
+// De izquierda a derecha: de la semana más reciente a la más antigua.
+// Cada mes se rotula en su semana más reciente, que es la primera que se ve de ese mes.
+const semanas: { inicio: number; viernes: Date; ediciones: Edicion[]; nuevoMes: boolean }[] = [];
 for (let t = ultimaSemana; t >= primera; t -= 7 * DIA) {
   const viernes = new Date(t + 4 * DIA);
-  const anterior = new Date(t + 4 * DIA - 7 * DIA);
+  const siguiente = new Date(t + 4 * DIA + 7 * DIA);
   semanas.push({
     inicio: t,
     viernes,
     ediciones: porSemana.get(t) ?? [],
-    nuevoMes: t === primera || anterior.getUTCMonth() !== viernes.getUTCMonth(),
-    esHoy: t === hoy,
+    nuevoMes: t === ultimaSemana || siguiente.getUTCMonth() !== viernes.getUTCMonth(),
   });
 }
+const rotuloMes = (d: Date) =>
+  `${mesCorto(d)} ${new Intl.DateTimeFormat('es-ES', { year: 'numeric', timeZone: 'Europe/Madrid' }).format(d)}`;
 
 const ultima = ediciones[0];
 const desde = ediciones.length ? mesAnio(ediciones.at(-1)!.data.fecha).toLowerCase() : '';
@@ -50,10 +52,11 @@ const desde = ediciones.length ? mesAnio(ediciones.at(-1)!.data.fecha).toLowerCa
 
   <div class="plan-marco" tabindex="-1">
     <ol class="plan-semanas">
+      <li class="plan-hoy" aria-hidden="true"><span>Hoy</span></li>
       {
         semanas.map((s) => (
-          <li class:list={['semana', { 'semana--hoy': s.esHoy, 'semana--mes': s.nuevoMes }]}>
-            <span class="semana-mes" aria-hidden="true">{s.nuevoMes ? mesCorto(s.viernes) : ''}</span>
+          <li class:list={['semana', { 'semana--mes': s.nuevoMes }]}>
+            <span class="semana-mes" aria-hidden="true">{s.nuevoMes ? rotuloMes(s.viernes) : ''}</span>
             <span class="semana-barra" aria-hidden="true" />
             <span class="semana-hitos">
               {s.ediciones.length ? (
@@ -74,7 +77,6 @@ const desde = ediciones.length ? mesAnio(ediciones.at(-1)!.data.fecha).toLowerCa
               )}
             </span>
             <span class="semana-dia" aria-hidden="true">{dia(s.viernes)}</span>
-            {s.esHoy && <span class="semana-hoy">Hoy</span>}
           </li>
         ))
       }
@@ -95,10 +97,6 @@ const desde = ediciones.length ? mesAnio(ediciones.at(-1)!.data.fecha).toLowerCa
 </section>
 
 <script>
-  // Arranca mostrando las semanas más recientes.
-  const marco = document.querySelector<HTMLElement>('.plan-marco');
-  if (marco) marco.scrollLeft = marco.scrollWidth;
-
   const detalle = document.querySelector<HTMLElement>('.plan-detalle');
   if (detalle) {
     const fecha = detalle.querySelector('.plan-detalle-fecha')!;
@@ -154,10 +152,8 @@ const desde = ediciones.length ? mesAnio(ediciones.at(-1)!.data.fecha).toLowerCa
     margin: 0;
     padding: 0 var(--margen);
     display: flex;
-    flex-direction: row-reverse;
     width: max-content;
     min-width: 100%;
-    justify-content: flex-end;
   }
 
   .semana {
@@ -178,6 +174,7 @@ const desde = ediciones.length ? mesAnio(ediciones.at(-1)!.data.fecha).toLowerCa
   .semana-mes {
     justify-self: start;
     padding-left: 0.35rem;
+    white-space: nowrap;
     font-size: var(--t-0);
     font-weight: 650;
     font-stretch: 85%;
@@ -225,20 +222,29 @@ const desde = ediciones.length ? mesAnio(ediciones.at(-1)!.data.fecha).toLowerCa
     color: var(--grafito);
     font-variant-numeric: tabular-nums;
   }
-  .semana--hoy::after {
+  /* La línea de "hoy" del Gantt, al principio: a su derecha, hacia atrás en el tiempo. */
+  .plan-hoy {
+    flex: none;
+    width: 2.75rem;
+    position: relative;
+    font-family: var(--sans);
+  }
+  .plan-hoy::after {
     content: '';
     position: absolute;
-    top: 0;
+    top: 2rem;
     bottom: 0;
-    right: 0.4rem;
+    left: calc(50% - 1.5px);
     width: 3px;
     background: var(--fosforito);
     box-shadow: 0 0 0 1px var(--tinta);
   }
-  .semana-hoy {
+  .plan-hoy span {
     position: absolute;
-    top: 0.35rem;
-    right: 0.75rem;
+    top: 0.45rem;
+    left: 0;
+    right: 0;
+    text-align: center;
     font-size: var(--t-0);
     font-weight: 650;
   }
