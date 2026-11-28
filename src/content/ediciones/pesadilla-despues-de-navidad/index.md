@@ -4,7 +4,7 @@ emoji: "😱"
 subtitulo: "¿Te han hecho un \"handover\" que en realidad era una trampa?"
 fecha: 2026-01-16T07:00:49.346Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/pesadilla-despues-de-navidad"
-portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/77bcae96-3ab7-448c-8173-3fd92e8e6774_784x1168.jpeg"
+portada: "./portada.jpg"
 ---
 Hacía muchos años que Serafín no disfrutaba de unas verdaderas “vacaciones escolares”. Desaparecer el 20 de diciembre y reaparecer el 8 de enero. ¡Vaya lujazo! 😎O eso pensaba él.
 

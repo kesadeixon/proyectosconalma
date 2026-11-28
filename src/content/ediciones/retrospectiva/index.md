@@ -4,7 +4,7 @@ emoji: "💬"
 subtitulo: "Sonrisas y Lágrimas al poder"
 fecha: 2026-01-09T07:02:14.813Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/retrospectiva"
-portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/9b5fd0b5-342a-426d-82b5-31a218b69794_2816x1536.png"
+portada: "./portada.jpg"
 ---
 Hoy vengo a hablarte de unos de los artefactos más útiles que he encontrado a lo largo de mi vida profesional y que, paradójicamente, es de los que menos veo en las organizaciones 😓.
 

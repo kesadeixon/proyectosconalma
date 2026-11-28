@@ -4,7 +4,7 @@ emoji: "💰"
 subtitulo: "Presupuestos, desviaciones, retornos e impactos"
 fecha: 2025-12-19T07:01:57.850Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/show-me-the-money"
-portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/bb3a1dc5-ff41-4d54-b341-b37cd588cfd7_976x976.png"
+portada: "./portada.jpg"
 ---
 ¡Hola! Soy José Antonio Quesada, y si has llegado hasta aquí, es porque sabes que hoy toca hablar de **esa cosa maravillosa y puñetera que lo mueve todo: el dinerín**. Sí, la pasta, la guita, **el presupuesto y el retorno**.
 

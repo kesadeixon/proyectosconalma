@@ -3,7 +3,7 @@ titulo: "Proyectos con ALMA"
 emoji: "♥️"
 fecha: 2025-03-21T14:02:08.778Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/proyectos-con-alma"
-portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/097876fe-1d2b-4ff2-9448-1b1edacb05d8_1024x1024.jpeg"
+portada: "./portada.jpg"
 ---
 ### ¿Los proyectos tienen ALMA?
 

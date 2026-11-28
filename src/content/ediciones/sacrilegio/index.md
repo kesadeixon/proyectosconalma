@@ -4,7 +4,7 @@ emoji: "😈"
 subtitulo: "Volver a los básicos"
 fecha: 2026-04-10T06:02:17.568Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/sacrilegio"
-portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/b3e3bd7f-b372-4ec7-bcea-3485ef37483e_1922x1787.png"
+portada: "./portada.jpg"
 ---
 Sacrilegio se ha pasado muchos años implantando soluciones tecnológicas de gestión. Muchos. Las famosas “suites”. Y vio un error repetirse demasiado. Daba igual el ámbito, el sector o la cultura. Normalmente, siempre entraba a un cliente por una **necesidad concreta que, mágicamente, su suite cubría a la perfección**.
 

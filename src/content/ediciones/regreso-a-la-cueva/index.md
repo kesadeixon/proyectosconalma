@@ -4,7 +4,7 @@ emoji: "🔙"
 subtitulo: "Altamira está de moda"
 fecha: 2025-05-23T13:01:57.909Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/regreso-a-la-cueva"
-portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/a530f038-da12-4722-8f56-f2daa8b458fc_1024x1024.png"
+portada: "./portada.jpg"
 ---
 🧠 **¡Antes de entrar en faena!**  
 El próximo martes montamos un **meetup** que promete ser más catártico que desinstalar Teams:

@@ -4,7 +4,7 @@ emoji: "☠️"
 subtitulo: "Sobre contratar talento senior para luego atarle las manos a la espalda"
 fecha: 2026-06-12T06:02:01.601Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/organizaciones-bromuro"
-portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/6134e99b-cc2f-426b-8034-cae404263b59_2048x2048.jpeg"
+portada: "./portada.jpg"
 ---
 Hay un experimento que llevan repitiendo las empresas desde hace décadas y que siempre termina igual. Igual de mal, quiero decir.
 

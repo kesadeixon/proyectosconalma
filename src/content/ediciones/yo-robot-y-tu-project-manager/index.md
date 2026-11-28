@@ -4,7 +4,7 @@ emoji: "🤖"
 subtitulo: "¿Quién dijo miedo?"
 fecha: 2026-02-13T07:00:40.745Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/yo-robot-y-tu-project-manager"
-portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/745d2935-a566-4cb3-b5f3-c08a71f4404c_1024x1024.jpeg"
+portada: "./portada.jpg"
 ---
 Venga, confiesa. Tú también has tenido esa pesadilla. 🤫
 

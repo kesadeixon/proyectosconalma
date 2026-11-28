@@ -4,7 +4,7 @@ emoji: "🧨"
 subtitulo: "Cuando hay más tensión que en un bautizo de un Gremlin"
 fecha: 2025-08-22T13:01:49.864Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/mision-imposible"
-portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/6e95ad69-9dd3-4a2b-bddb-6c5d7e5c1d87_1024x1536.png"
+portada: "./portada.jpg"
 ---
 Hace un tiempo me metieron en una gran cuenta que tenía abiertos varios proyectos a la vez. Mi papel: gestionar la relación con el cliente, y controlar las partidas presupuestarias que se abrían continuamente para todas y cada una de las iniciativas. Así, el PM que ya tenía la cuenta se podía centrar totalmente en los temas operativos de todas esas iniciativas abiertas, y que además estaban dando bastante guerra.
 

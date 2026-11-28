@@ -4,7 +4,7 @@ emoji: "🙌"
 subtitulo: "¿Y una para todos? ¿Seguroooo?"
 fecha: 2025-12-05T07:00:39.373Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/todos-para-una"
-portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/8d48ce23-7f40-4b9f-a466-bf014abdf4f6_1536x1024.png"
+portada: "./portada.jpg"
 ---
 Hola, Soy Jose Antonio Quesada, y hoy vengo a hablaros una vez más de la **importancia de las personas**, y cómo pueden ser el factor clave a la hora de tomar una decisión estratégica, a pesar de que los números apunten en la dirección contraria.
 
