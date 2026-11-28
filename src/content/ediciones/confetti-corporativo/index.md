@@ -1,7 +1,7 @@
 ---
 titulo: "Confetti Corporativo"
 emoji: "🎉"
-subtitulo: "Por qu&#233; confundir el Customer Success con un festival de post-its es el camino m&#225;s r&#225;pido al desastre."
+subtitulo: "Por qué confundir el Customer Success con un festival de post-its es el camino más rápido al desastre."
 fecha: 2026-08-28T06:00:17.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/confetti-corporativo"
 portada: "./portada.jpg"

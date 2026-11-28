@@ -1,7 +1,7 @@
 ---
 titulo: "Salida de Miura, llegada de Burro"
 emoji: "🚴‍♀️"
-subtitulo: "El arte de ir a rueda: t&#225;ctica, calimocho y gesti&#243;n de proyectos"
+subtitulo: "El arte de ir a rueda: táctica, calimocho y gestión de proyectos"
 fecha: 2026-07-31T06:02:17.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/salida-de-miura-llegada-de-burro"
 portada: "./portada.jpg"

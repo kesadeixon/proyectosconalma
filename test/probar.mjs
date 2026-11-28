@@ -36,6 +36,9 @@ try {
   assert.match(md, /\[\^1\]: Una nota al pie\./, 'convierte las notas al pie');
   assert.match(md, /\[Visita el PMI\]\(https:\/\/www\.pmi\.org\/\)/, 'conserva los botones que no son de suscripción');
 
+  const gallina = await readFile(path.join(destino, 'eres-gallina-o-cerdo', 'index.md'), 'utf8');
+  assert.match(gallina, /^subtitulo: "El desayuno del compromiso ¿Sí o no\?"$/m, 'traduce las entidades HTML del subtítulo');
+
   const segunda = await correr(['scripts/sync.mjs']);
   assert.match(segunda, /0 nuevas, 0 actualizadas, 2 sin cambios/, 'una segunda pasada no cambia nada');
 

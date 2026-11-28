@@ -1,7 +1,7 @@
 ---
 titulo: "Los valores son para el ascensor"
 emoji: "🛗"
-subtitulo: "Si no te cuestan dinero, son decoraci&#243;n"
+subtitulo: "Si no te cuestan dinero, son decoración"
 fecha: 2026-11-06T07:02:58.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/los-valores-son-para-el-ascensor"
 portada: "./portada.jpg"

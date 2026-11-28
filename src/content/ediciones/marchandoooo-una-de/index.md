@@ -1,7 +1,7 @@
 ---
 titulo: "Marchandoooo una de..."
 emoji: "👨🏻‍🍳"
-subtitulo: "&#191;Lo quieres empezado o lo quieres terminado?"
+subtitulo: "¿Lo quieres empezado o lo quieres terminado?"
 fecha: 2026-10-02T06:02:11.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/marchandoooo-una-de"
 portada: "./portada.jpg"

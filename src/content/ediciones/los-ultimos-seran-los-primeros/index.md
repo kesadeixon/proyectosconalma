@@ -1,7 +1,7 @@
 ---
 titulo: "Los últimos serán los primeros"
 emoji: "🥺"
-subtitulo: "La rebeli&#243;n de las comandas"
+subtitulo: "La rebelión de las comandas"
 fecha: 2026-10-09T06:02:22.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/los-ultimos-seran-los-primeros"
 portada: "./portada.jpg"

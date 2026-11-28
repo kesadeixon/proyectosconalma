@@ -1,7 +1,7 @@
 ---
 titulo: "Agoreros 2.0"
 emoji: "🤕"
-subtitulo: "Pitufo Gru&#241;&#243;n te va a salvar el cuello"
+subtitulo: "Pitufo Gruñón te va a salvar el cuello"
 fecha: 2026-09-04T06:02:13.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/agoreros-20"
 portada: "./portada.jpg"

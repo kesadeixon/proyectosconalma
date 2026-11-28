@@ -1,7 +1,7 @@
 ---
 titulo: "Solo sé que no sé nada"
 emoji: "🧔🏽"
-subtitulo: "S&#237;, s&#237;, claro (o el arte de asentir sin entender un pimiento)"
+subtitulo: "Sí, sí, claro (o el arte de asentir sin entender un pimiento)"
 fecha: 2026-11-20T07:02:30.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/solo-se-que-no-se-nada"
 portada: "./portada.jpg"

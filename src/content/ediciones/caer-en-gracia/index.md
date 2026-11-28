@@ -1,7 +1,7 @@
 ---
 titulo: "Caer en gracia"
 emoji: "🥸"
-subtitulo: "Esta semana me echo a un lado y le cedo el sitio a mi amigo Jos&#233; Luis Soriano. Es una de esas personas de las que aprend&#237; much&#237;simo cuando era muy joven, y su carrera profesional ha sido de lo m&#225;s entretenida."
+subtitulo: "Esta semana me echo a un lado y le cedo el sitio a mi amigo José Luis Soriano. Es una de esas personas de las que aprendí muchísimo cuando era muy joven, y su carrera profesional ha sido de lo más entretenida."
 fecha: 2026-10-23T06:02:06.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/caer-en-gracia"
 portada: "./portada.jpg"

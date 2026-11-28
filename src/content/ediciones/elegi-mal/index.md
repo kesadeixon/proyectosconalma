@@ -1,7 +1,7 @@
 ---
 titulo: "Elegí mal"
 emoji: "👎"
-subtitulo: "P&#225;nico a decidir"
+subtitulo: "Pánico a decidir"
 fecha: 2026-10-30T07:02:48.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/elegi-mal"
 portada: "./portada.jpg"

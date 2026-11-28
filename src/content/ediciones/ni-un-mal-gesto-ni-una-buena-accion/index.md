@@ -1,7 +1,7 @@
 ---
 titulo: "Ni un mal gesto, ni una buena acción"
 emoji: "🔪"
-subtitulo: "Conviviendo con Psic&#243;patas Integrados"
+subtitulo: "Conviviendo con Psicópatas Integrados"
 fecha: 2026-10-16T06:01:20.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/ni-un-mal-gesto-ni-una-buena-accion"
 portada: "./portada.jpg"

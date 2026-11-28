@@ -25,8 +25,14 @@ const UA = 'proyectosconalma.es (sincronizacion de la newsletter propia)';
 const EMOJI_INICIAL =
   /^\s*(\p{Regional_Indicator}{2}|\p{Extended_Pictographic}(?:️|\p{Emoji_Modifier}|‍\p{Extended_Pictographic}️?)*)\s*/u;
 
+// Substack manda el título y el subtítulo del RSS con entidades HTML ("S&#237;" en vez de "Sí").
+export function decodificar(texto) {
+  if (!texto) return texto;
+  return cheerio.load(`<p>${texto}</p>`, null, false)('p').text();
+}
+
 export function separarEmoji(tituloOriginal) {
-  const limpio = (tituloOriginal || '').replace(/\s+/g, ' ').trim();
+  const limpio = (decodificar(tituloOriginal) || '').replace(/\s+/g, ' ').trim();
   const m = limpio.match(EMOJI_INICIAL);
   if (!m) return { emoji: undefined, titulo: limpio };
   return { emoji: m[1], titulo: limpio.slice(m[0].length).trim() };
@@ -352,7 +358,7 @@ export async function escribirEdicion(e, { descargar = true } = {}) {
     componerFrontmatter({
       titulo,
       emoji,
-      subtitulo: e.subtitulo?.trim() || undefined,
+      subtitulo: decodificar(e.subtitulo)?.replace(/\s+/g, ' ').trim() || undefined,
       fecha: e.fecha,
       urlSubstack: e.urlSubstack,
       portada,
