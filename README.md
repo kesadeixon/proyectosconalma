@@ -2,10 +2,10 @@
 
 Web personal de José Antonio Quesada y archivo completo de **Proyectos con Alma y Tecnología**.
 
-Escribes en Substack como siempre. Cada viernes por la mañana, una tarea programada de Claude descarga el RSS de la newsletter desde tu ordenador y lo sube a este repositorio como `feed/substack.xml`. Substack no deja leer el feed desde los servidores de GitHub; desde una conexión doméstica, sí. Al llegar ese fichero, GitHub convierte las ediciones nuevas o corregidas en Markdown, con sus imágenes, las guarda aquí y vuelve a publicar la web.
+Escribes en Substack como siempre. Cada viernes a las 9:15, tu Mac descarga el RSS de la newsletter en `~/proyectosconalma-feed/substack.xml` con una tarea de macOS; a las 9:40, la tarea programada de Claude «Feed de PAT a la web» lo recoge y lo sube a este repositorio como `feed/substack.xml`. Substack no deja leer el feed desde los servidores de GitHub; desde una conexión doméstica, sí. Al llegar ese fichero, GitHub convierte las ediciones nuevas o corregidas en Markdown, con sus imágenes, las guarda aquí y vuelve a publicar la web.
 
 ```
-Substack (/feed) ──► tu ordenador, cada viernes ──► feed/substack.xml ──► GitHub Actions ──► src/content/ediciones/ ──► GitHub Pages ──► proyectosconalma.es
+Substack (/feed) ──► tu Mac (viernes 9:15) ──► Claude (9:40) ──► feed/substack.xml ──► GitHub Actions ──► src/content/ediciones/ ──► GitHub Pages ──► proyectosconalma.es
 ```
 
 ## Puesta en marcha (una sola vez)
@@ -68,10 +68,18 @@ Si no tienes Node a mano, puedes pasarle el zip a Claude para que lo convierta. 
 
 ## Día a día
 
-- **Publicas en Substack.** El viernes por la mañana, la tarea programada la lleva a la web. Tu ordenador tiene que estar encendido y con la app de escritorio de Claude abierta a esa hora. Si no lo estaba, pídele a Claude que repita la tarea, o actualiza a mano: abre el feed en el navegador, guárdalo como `substack.xml` y súbelo a la carpeta `feed/` del repositorio (*Add file → Upload files*).
+- **Publicas en Substack.** El viernes por la mañana, la edición llega sola a la web. Tu Mac tiene que estar encendido y con la app de escritorio de Claude abierta a esa hora (si está dormido a las 9:15, la descarga se hace al despertarlo). Si no lo estaba, pídele a Claude que repita la tarea, o actualiza a mano: abre el feed en el navegador, guárdalo como `substack.xml` y súbelo a la carpeta `feed/` del repositorio (*Add file → Upload files*).
 - **Corriges una errata en Substack.** Se recoge en la siguiente copia semanal, mientras la edición siga entre las ~20 últimas del RSS. Para ediciones más antiguas, edita su `index.md` aquí o vuelve a importar una exportación nueva.
 - **Quieres retocar una edición solo en la web.** Edita su `src/content/ediciones/<slug>/index.md` y añade `bloqueada: true` a su cabecera para que Substack no la pise.
 - **Si algo falla** (un feed incompleto, un cambio de formato…), la ejecución sale en rojo en *Actions* y GitHub te avisa por correo. La web sigue publicada con lo último que funcionó.
+
+### La descarga semanal en tu Mac
+
+Es un agente de macOS en `~/Library/LaunchAgents/es.proyectosconalma.feed.plist`. Para probarla a mano: `launchctl kickstart gui/$(id -u)/es.proyectosconalma.feed`. Para quitarla:
+
+```bash
+launchctl bootout gui/$(id -u)/es.proyectosconalma.feed && rm ~/Library/LaunchAgents/es.proyectosconalma.feed.plist
+```
 
 ## Ajustes
 
