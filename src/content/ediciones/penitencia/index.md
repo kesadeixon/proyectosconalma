@@ -4,6 +4,7 @@ emoji: "🤦"
 subtitulo: "La pasión de... los proyectos"
 fecha: 2025-04-18T13:02:36.990Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/penitencia"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/3453ae6f-40a3-4bca-aae1-cb193c62a47b_1024x1536.png"
 ---
 Título original para estas fechas… lo sé 😝
 

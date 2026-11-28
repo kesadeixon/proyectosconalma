@@ -4,6 +4,7 @@ emoji: "🧟‍♂️"
 subtitulo: "Cuando los proyectos no mueren, sólo deambulan por los pasillos"
 fecha: 2026-05-08T06:01:52.676Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/zombis-corporativos"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/eab7600c-d70b-4b39-b6bd-3891d8f055d9_1024x1024.jpeg"
 ---
 Hay una escena que se repite en casi todas las grandes organizaciones.
 

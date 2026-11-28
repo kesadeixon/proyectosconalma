@@ -4,6 +4,7 @@ emoji: "🏖️"
 subtitulo: "El proyecto más esperado del año"
 fecha: 2025-08-15T13:01:20.415Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/operacion-vacaciones"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/9e423c7b-59bf-476c-bcde-fc2aff036068_1024x1536.png"
 ---
 Estamos en _la semana de vacaciones_ por excelencia. Ese momento en el que medio país está fuera de la oficina, representado por la fecha estrella: 15 de agosto.  
 **Las vacaciones son el “proyecto” más esperado del año**… pero llegar hasta ahí no siempre es un paseo por la playa. No hablo solo del trabajo previo, sino de toda la logística que hay detrás.

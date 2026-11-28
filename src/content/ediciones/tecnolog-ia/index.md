@@ -3,6 +3,7 @@ titulo: "Tecnolog-ÍA🐴"
 subtitulo: "No te enamores del cacharro, enamórate del problema"
 fecha: 2025-05-30T13:01:11.779Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/tecnolog-ia"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/850d73ab-fbca-4745-ada6-5b17bd0ee046_1024x1024.jpeg"
 ---
 **Proyectos, Alma y Tecnología**
 

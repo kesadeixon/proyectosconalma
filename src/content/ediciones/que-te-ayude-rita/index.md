@@ -4,6 +4,7 @@ emoji: "🆘"
 subtitulo: "Y no la cantaora"
 fecha: 2025-05-09T13:02:49.037Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/que-te-ayude-rita"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/6c8ebcc6-a276-4986-805c-5b2ff1a6a917_1652x1284.png"
 ---
 Dentro de la profesión de Jefe de Proyectos - o Project Manager- hay una certificación muy reconocida en el mercado: el **Project Management Professional,** o **PMP**.
 

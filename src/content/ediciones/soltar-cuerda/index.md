@@ -4,6 +4,7 @@ emoji: "⛓️"
 subtitulo: "Ay la confianza..."
 fecha: 2025-05-16T13:03:28.438Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/soltar-cuerda"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/cb3473ac-6f7d-4373-9ace-6dd9691b40e9_1024x1536.png"
 ---
 📣La **confianza** es un activo de un valor incalculable. En todos los aspectos de la vida.  
 Y en los proyectos, también.

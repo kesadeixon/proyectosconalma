@@ -4,6 +4,7 @@ emoji: "🌹"
 subtitulo: "Cuidado con los Capullos, que los carga el diablo"
 fecha: 2026-04-24T06:02:45.319Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/sant-jordi-en-la-oficina"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/1bd902c8-5bed-4561-b1da-c943d8860b3b_359x446.jpeg"
 ---
 Pocas fechas tienen tanta mística como el 23 de abril. Sant Jordi / San Jorge junto a las efemérides de Shakespeare y Cervantes (en realidad falleció un 22 de abril, pero la creencia extendida es que también fue el 23), y por supuesto, con ese cuento que a todos nos han contado de pequeños: ese caballero que llega montado en un blanco corcel, con una armadura que reluce tanto que podrías peinarte en ella, quien con un movimiento maestro de espada liquida al dragón que tenía aterrorizado al pueblo. La princesa está a salvo, el Rey respira aliviado y todos salen a celebrar. 🥳 🎉
 

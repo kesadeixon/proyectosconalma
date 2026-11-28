@@ -4,6 +4,7 @@ emoji: "😡"
 subtitulo: "Están locos estos romanos"
 fecha: 2025-10-24T13:02:41.890Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/que-ha-hecho-agile-por-nosotros"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/292df48e-cf4a-4c15-9171-b502c7f865b0_1024x1024.png"
 ---
 Hace unos días [se anunció](https://www.linkedin.com/posts/agile-spain_cas25-agilespain-comunidadaergil-activity-7382477532790423552-b735?rcm=ACoAAAKpHREBwN0eN2Znd8AGUSlzTQ0-8tpAeo8) la cancelación de la **CAS 2025**. Desde hace un tiempo se viene hablando de la decadencia y muerte del movimiento _Agile_. Parece que se le tiene ganitas… 😒
 

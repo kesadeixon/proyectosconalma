@@ -4,6 +4,7 @@ emoji: "🔍"
 subtitulo: "¿Eres un líder o un pasapapeles?"
 fecha: 2026-01-23T07:01:29.898Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/se-busca-pm"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/5187b993-9543-4ae0-9fa8-0e5b4cc31135_1024x1024.jpeg"
 ---
 Buenos días, soy José Antonio Quesada y os traigo un escenario de película de terror, pero sin palomitas:
 

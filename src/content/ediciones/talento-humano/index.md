@@ -4,6 +4,7 @@ emoji: "✨"
 subtitulo: "En la Era de la Inteligencia Artificial"
 fecha: 2025-10-17T13:02:56.286Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/talento-humano"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/bc3bff11-8b40-497e-a0c7-fd90fb7ed7f0_832x1248.png"
 ---
 Nos encontramos en medio de una revolución donde la Inteligencia Artificial parece que va a arrasar con todo. Los catastrofistas ya repiten que nos quedaremos sin trabajo, que la IA lo hará todo, bla, bla, bla.
 

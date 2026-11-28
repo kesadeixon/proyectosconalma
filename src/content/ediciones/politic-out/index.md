@@ -4,6 +4,7 @@ emoji: "⛔"
 subtitulo: "Que gobierne un Project Manager, por favor"
 fecha: 2025-07-11T13:03:05.835Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/politic-out"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/1448bfd5-17ef-435e-956e-a854c3084b55_1024x1536.png"
 ---
 ¿Os imagináis que existiera un proyecto de país?
 

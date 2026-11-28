@@ -4,6 +4,7 @@ emoji: "🧨"
 subtitulo: "¿Por qué tus planes ACME siempre te explotan en la cara?"
 fecha: 2026-01-30T07:02:34.431Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/no-me-seas-coyote"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/909b442b-ee90-4f95-bea3-aa8bb2ca0a85_832x1248.jpeg"
 ---
 Si lo analizas fríamente, el Coyote es un genio de la ingeniería 🤓.
 

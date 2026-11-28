@@ -4,6 +4,7 @@ emoji: "👬"
 subtitulo: "Los gemelos golpean dos veces"
 fecha: 2025-09-26T13:03:40.511Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/parkinson-and-brooks"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/72452e1a-e7b2-4ae3-806a-cb2aa5c850c8_1024x1536.png"
 ---
 Hace mucho, mucho tiempo, en una galaxia no tan lejana, una compañía firmó **El Megaproyecto**. De esos que prometen transformar la casa y dejarla en la Champions: nueva plataforma, procesos finos, todo el mundo feliz. Un gran importe, un plazo de entrega a un año vista… **¿Qué podía salir mal? 😏**
 

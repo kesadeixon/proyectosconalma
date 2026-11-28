@@ -3,6 +3,7 @@ titulo: "Nadie lee el acta"
 subtitulo: "Y otras verdades del oficio"
 fecha: 2026-06-05T06:02:14.624Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/nadie-lee-el-acta"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/16a729a2-3b35-4f89-9bc2-7aa02638e50c_1672x941.png"
 ---
 Llevas suficiente tiempo en esta trabajo cuando empiezas a distinguir claramente dos tipos de reuniones.
 

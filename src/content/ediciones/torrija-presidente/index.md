@@ -4,6 +4,7 @@ emoji: "🍞"
 subtitulo: "El triunfo de la mediocridad"
 fecha: 2026-04-03T06:01:22.992Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/torrija-presidente"
+portadaUrl: "https://substack-post-media.s3.amazonaws.com/public/images/be5652e9-839c-4dbc-bff1-fb59c626fdb6_1294x1484.png"
 ---
 Hay situaciones en la vida profesional que superan cualquier ficción. El otro día comentaba con una amiga el éxito de “Torrente Presidente” y nos reíamos pensando en lo dantesco de la situación. Hasta que nos miramos en silencio y nos dimos cuenta de que los dos habíamos vivido exactamente eso en la vida real. Sin caspa y sin palillos en la boca, pero con traje, corbata y un bonus a final de año.
 
