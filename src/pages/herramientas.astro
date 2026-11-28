@@ -1,0 +1,396 @@
+---
+import Base from '../layouts/Base.astro';
+import Suscribirse from '../components/Suscribirse.astro';
+import { SITIO } from '../config';
+import { ediciones } from '../lib';
+import { cajones, herramientas } from '../data/herramientas';
+
+const todas = await ediciones();
+const porId = new Map(todas.map((e) => [e.id, e]));
+const edicion = (id: string) => {
+  const e = porId.get(id);
+  if (!e) throw new Error(`Caja de herramientas: no existe la edición "${id}" (revisa src/data/herramientas.ts)`);
+  return e;
+};
+const ids = new Set<string>();
+for (const h of herramientas) {
+  if (ids.has(h.id)) throw new Error(`Caja de herramientas: el id "${h.id}" está repetido`);
+  ids.add(h.id);
+}
+
+const grupos = cajones.map((c) => ({ ...c, herramientas: herramientas.filter((h) => h.cajon === c.id) }));
+const elMetodo = porId.get('el-metodo');
+---
+
+<Base titulo="Caja de herramientas" descripcion={`Las metodologías, leyes, modelos y rituales de los que se habla en ${SITIO.newsletter}, contados desde la experiencia.`}>
+  <div class="contenedor">
+    <header class="cabecera-caja">
+      <h1>Caja de herramientas</h1>
+      <div class="cabecera-texto">
+        <blockquote>
+          <p>Las metodologías no son un fin en sí mismas, sino una caja de herramientas, no una receta mágica.</p>
+          {elMetodo && <footer>De <a href={`/ediciones/${elMetodo.id}/`}>«{elMetodo.data.titulo}»</a></footer>}
+        </blockquote>
+        <p>
+          {herramientas.length} herramientas que han ido saliendo en la newsletter, con lo que no viene en el manual: cuándo
+          sacarlas y con qué tener cuidado.
+        </p>
+      </div>
+    </header>
+
+    <nav class="filtros" aria-label="Cajones">
+      <a href="#caja" class="filtro" data-filtro="todas" aria-current="true">Todas <span>{herramientas.length}</span></a>
+      {
+        grupos.map((g) => (
+          <a href={`#${g.id}`} class="filtro" data-filtro={g.id}>
+            {g.nombre} <span>{g.herramientas.length}</span>
+          </a>
+        ))
+      }
+    </nav>
+
+    <div id="caja">
+      {
+        grupos.map((g) => (
+          <section class="cajon" id={g.id} data-cajon={g.id} aria-labelledby={`t-${g.id}`}>
+            <div class="cajon-cabecera">
+              <h2 id={`t-${g.id}`}>{g.nombre}</h2>
+              <p>{g.intro}</p>
+            </div>
+            <ul class="etiquetas">
+              {g.herramientas.map((h) => (
+                <li class="etiqueta" id={h.id}>
+                  <span class="agujero" aria-hidden="true" />
+                  <div class="etiqueta-cabecera">
+                    <h3>{h.nombre}</h3>
+                    <a class="enlace-ficha" href={`#${h.id}`} aria-label={`Enlace a ${h.nombre}`} title="Enlace a esta herramienta">
+                      #
+                    </a>
+                  </div>
+                  {h.frase && (
+                    <p class="frase">
+                      <span>«{h.frase}»</span>
+                    </p>
+                  )}
+                  <dl>
+                    <div>
+                      <dt>Para qué sirve</dt>
+                      <dd>{h.sirve}</dd>
+                    </div>
+                    <div>
+                      <dt>Cuándo sacarla</dt>
+                      <dd>{h.cuando}</dd>
+                    </div>
+                    <div class="ojo">
+                      <dt>Ojo con…</dt>
+                      <dd>{h.ojo}</dd>
+                    </div>
+                  </dl>
+                  <div class="lo-cuento">
+                    <span>Lo cuento en</span>
+                    <ul>
+                      {h.ediciones.map((id) => {
+                        const e = edicion(id);
+                        return (
+                          <li>
+                            <a href={`/ediciones/${e.id}/`}>
+                              {e.data.emoji && <span aria-hidden="true">{e.data.emoji} </span>}
+                              {e.data.titulo}
+                            </a>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+
+    <div class="final">
+      <Suscribirse titulo="Cada viernes, una herramienta más (o un marrón menos)" />
+    </div>
+  </div>
+</Base>
+
+<script>
+  const filtros = [...document.querySelectorAll<HTMLAnchorElement>('.filtro')];
+  const cajones = [...document.querySelectorAll<HTMLElement>('.cajon')];
+  const mostrar = (id: string) => {
+    for (const c of cajones) c.hidden = id !== 'todas' && c.dataset.cajon !== id;
+    for (const f of filtros) f.toggleAttribute('aria-current', f.dataset.filtro === id);
+  };
+  for (const f of filtros) {
+    f.addEventListener('click', (ev) => {
+      ev.preventDefault();
+      mostrar(f.dataset.filtro!);
+      history.replaceState(null, '', f.dataset.filtro === 'todas' ? location.pathname : `#${f.dataset.filtro}`);
+    });
+  }
+  // Si llegan con #metodos, filtra; si llegan con #una-herramienta, se muestra todo y el navegador baja a la ficha.
+  const irAlHash = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    if (cajones.some((c) => c.dataset.cajon === id)) return mostrar(id);
+    const ficha = document.getElementById(id);
+    if (ficha?.closest<HTMLElement>('.cajon')?.hidden) {
+      mostrar('todas');
+      ficha.scrollIntoView();
+    }
+  };
+  irAlHash();
+  window.addEventListener('hashchange', irAlHash);
+</script>
+
+<style>
+  .cabecera-caja {
+    padding-block: clamp(2rem, 6vw, 4rem) 1.5rem;
+    display: grid;
+    gap: 1.5rem;
+  }
+  h1 {
+    font-size: clamp(3rem, 9vw, 7rem);
+    font-weight: 800;
+    font-stretch: 68%;
+    line-height: 0.9;
+    letter-spacing: -0.025em;
+    max-width: 10ch;
+  }
+  .cabecera-texto {
+    display: grid;
+    gap: 1.25rem;
+    max-width: 40rem;
+    margin-left: clamp(0rem, 18vw, 16rem);
+  }
+  blockquote {
+    margin: 0;
+    padding-left: 1.25rem;
+    border-left: 0.4rem solid var(--fosforito);
+  }
+  blockquote p {
+    margin: 0;
+    font-size: var(--t-3);
+    font-style: italic;
+    line-height: 1.3;
+  }
+  blockquote footer {
+    margin-top: 0.5rem;
+    font-family: var(--sans);
+    font-size: var(--t-0);
+    color: var(--grafito);
+  }
+  .cabecera-texto > p {
+    margin: 0;
+    font-size: var(--t-2);
+    color: var(--grafito);
+  }
+
+  .filtros {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-block: 0.75rem;
+    background: var(--papel);
+    border-bottom: 2px solid var(--tinta);
+  }
+  .filtro {
+    font-family: var(--sans);
+    font-size: var(--t-0);
+    font-weight: 650;
+    text-decoration: none;
+    border: 2px solid var(--tinta);
+    padding: 0.4rem 0.75rem;
+    white-space: nowrap;
+    transition: background-color 0.15s ease;
+  }
+  .filtro span {
+    font-weight: 400;
+    color: var(--grafito);
+    margin-left: 0.2rem;
+  }
+  .filtro:hover {
+    background: var(--papel-hondo);
+  }
+  .filtro[aria-current] {
+    background: var(--fosforito);
+  }
+  .filtro[aria-current] span {
+    color: var(--tinta);
+  }
+
+  .cajon {
+    margin-top: clamp(2.5rem, 6vw, 4rem);
+    scroll-margin-top: 5rem;
+  }
+  .cajon-cabecera {
+    display: grid;
+    grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr);
+    gap: 0.5rem 2rem;
+    align-items: baseline;
+    margin-bottom: 1.75rem;
+  }
+  .cajon-cabecera h2 {
+    font-size: var(--t-4);
+    font-stretch: 78%;
+    font-weight: 800;
+    line-height: 1;
+  }
+  .cajon-cabecera p {
+    margin: 0;
+    max-width: 56ch;
+    color: var(--grafito);
+  }
+
+  .etiquetas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr));
+    gap: 1.5rem;
+  }
+  /* Etiqueta de ferretería: esquinas superiores recortadas y agujero para el cordel. */
+  .etiqueta {
+    --corte: 1.6rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    padding: 2.4rem 1.4rem 1.3rem;
+    background: var(--papel);
+    border: 2px solid var(--tinta);
+    clip-path: polygon(var(--corte) 0, calc(100% - var(--corte)) 0, 100% var(--corte), 100% 100%, 0 100%, 0 var(--corte));
+    scroll-margin-top: 5rem;
+  }
+  .etiqueta::before,
+  .etiqueta::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: calc(var(--corte) * 1.42);
+    height: 2px;
+    background: var(--tinta);
+  }
+  .etiqueta::before {
+    left: 0;
+    transform-origin: 0 0;
+    transform: translateY(var(--corte)) rotate(-45deg);
+  }
+  .etiqueta::after {
+    right: 0;
+    transform-origin: 100% 0;
+    transform: translateY(var(--corte)) rotate(45deg);
+  }
+  .agujero {
+    position: absolute;
+    top: 0.75rem;
+    left: 50%;
+    width: 0.9rem;
+    height: 0.9rem;
+    margin-left: -0.45rem;
+    border: 2px solid var(--tinta);
+    border-radius: 50%;
+    background: var(--papel-hondo);
+  }
+  .etiqueta:target {
+    background: #fffbe0;
+  }
+  .etiqueta-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+  }
+  .etiqueta h3 {
+    font-size: var(--t-3);
+    font-stretch: 78%;
+    font-weight: 800;
+    line-height: 1.05;
+  }
+  .enlace-ficha {
+    font-family: var(--sans);
+    font-weight: 700;
+    color: var(--grafito);
+    text-decoration: none;
+    padding: 0 0.25rem;
+  }
+  .enlace-ficha:hover {
+    color: var(--tinta);
+    background: var(--fosforito);
+  }
+  .frase {
+    margin: 0;
+    font-style: italic;
+    line-height: 1.45;
+  }
+  .frase span {
+    background: linear-gradient(transparent 55%, var(--fosforito) 55%);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  dl {
+    margin: 0;
+    display: grid;
+    gap: 0.75rem;
+  }
+  dt {
+    font-family: var(--sans);
+    font-size: var(--t-0);
+    font-weight: 700;
+  }
+  dd {
+    margin: 0.15rem 0 0;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .ojo dt {
+    display: inline-block;
+    background: var(--tinta);
+    color: var(--papel);
+    padding: 0.05rem 0.45rem;
+  }
+  .lo-cuento {
+    margin-top: auto;
+    padding-top: 0.75rem;
+    border-top: 1px dashed var(--cuadricula);
+    font-family: var(--sans);
+    font-size: var(--t-0);
+  }
+  .lo-cuento > span {
+    color: var(--grafito);
+  }
+  .lo-cuento ul {
+    list-style: none;
+    margin: 0.3rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1rem;
+  }
+
+  .final {
+    margin-top: 4rem;
+  }
+
+  @media (max-width: 44rem) {
+    .filtros {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      margin-inline: calc(-1 * var(--margen));
+      padding-inline: var(--margen);
+      scrollbar-width: none;
+    }
+    .cajon-cabecera {
+      grid-template-columns: 1fr;
+    }
+    .cabecera-texto {
+      margin-left: 0;
+    }
+  }
+</style>

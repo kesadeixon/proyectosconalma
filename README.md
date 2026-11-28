@@ -95,6 +95,8 @@ El texto de **Sobre mí** (`src/pages/sobre-mi.astro`) es un borrador: ajústalo
 
 La página **Reparto** (`/reparto/`) sale de `src/data/reparto.ts`: cada personaje tiene su lema, sus papeles (con la carpeta de la edición) y, si quieres, un retrato tomado de las imágenes de esa edición. Para añadir uno, copia una ficha. Quien no tiene una ilustración original en su edición lleva un retrato dibujado en cómic (`src/assets/reparto/`, generados con `scripts/retratos/comic.py`). Si escribes mal el nombre de una edición o de una imagen, la web no se publica y el error te dice cuál es.
 
+La **Caja de herramientas** (`/herramientas/`) sale de `src/data/herramientas.ts`: cada herramienta tiene su cajón, para qué sirve, cuándo sacarla, «ojo con…», una frase opcional de la edición y las ediciones donde sale. Cada ficha tiene su enlace directo, por ejemplo `proyectosconalma.es/herramientas/#cynefin`.
+
 ## Estructura
 
 ```
