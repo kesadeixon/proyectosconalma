@@ -23,7 +23,7 @@ const UA = 'proyectosconalma.es (sincronizacion de la newsletter propia)';
 // Los títulos de PAT empiezan por un emoji ("🫪 La empresa jeta"). Lo separamos
 // para usarlo como marca visual y que no ensucie el título ni la URL.
 const EMOJI_INICIAL =
-  /^\s*(\p{Extended_Pictographic}(?:️|\p{Emoji_Modifier}|‍\p{Extended_Pictographic}️?)*)\s*/u;
+  /^\s*(\p{Regional_Indicator}{2}|\p{Extended_Pictographic}(?:️|\p{Emoji_Modifier}|‍\p{Extended_Pictographic}️?)*)\s*/u;
 
 export function separarEmoji(tituloOriginal) {
   const limpio = (tituloOriginal || '').replace(/\s+/g, ' ').trim();
@@ -235,12 +235,20 @@ async function buscarExistente(dir, base) {
   return f || null;
 }
 
+// La exportación de Substack enlaza los originales a tamaño completo (a veces varios MB).
+// Los pedimos a través del CDN de Substack, redimensionados como en la propia newsletter.
+function urlOptimizada(url) {
+  return new URL(url).host === 'substack-post-media.s3.amazonaws.com'
+    ? `https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/${encodeURIComponent(url)}`
+    : url;
+}
+
 /** Descarga una imagen a `dir` como `<base>.<ext>`. Si ya existe, no la vuelve a bajar. */
 export async function descargarImagen(url, dir, base) {
   const existente = await buscarExistente(dir, base);
   if (existente) return existente;
   try {
-    const res = await fetch(url, { headers: { 'user-agent': UA, accept: 'image/avif,image/webp,image/png,image/jpeg,*/*' } });
+    const res = await fetch(urlOptimizada(url), { headers: { 'user-agent': UA, accept: 'image/avif,image/webp,image/png,image/jpeg,*/*' } });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const tipo = (res.headers.get('content-type') || '').split(';')[0].trim();
     const ext = EXTENSIONES[tipo] || path.extname(new URL(url).pathname).slice(1) || 'jpg';

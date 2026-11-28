@@ -5,6 +5,8 @@
 // Uso:
 //   node scripts/importar-exportacion.mjs ruta/al/export.zip
 //   node scripts/importar-exportacion.mjs ruta/a/la/carpeta-descomprimida
+//   Por defecto no toca las ediciones que ya están en la web (las recientes las trae el RSS);
+//   añade --sobrescribir para rehacerlas también.
 //   Añade --sin-red si no hay conexión: las imágenes quedan enlazadas a Substack
 //   y la siguiente sincronización (sync.mjs) las descargará.
 //
@@ -20,6 +22,7 @@ import { DIR_EDICIONES, PUBLICACION, escribirEdicion } from './lib/edicion.mjs';
 
 const args = process.argv.slice(2);
 const sinRed = args.includes('--sin-red');
+const sobrescribir = args.includes('--sobrescribir');
 const origen = args.find((a) => !a.startsWith('--'));
 
 if (!origen || !existsSync(origen)) {
@@ -66,10 +69,14 @@ async function main() {
   const publicadas = filas.filter((f) => String(f.is_published).toLowerCase() === 'true' && (!f.type || f.type === 'newsletter'));
   console.log(`${publicadas.length} ediciones publicadas en la exportación (de ${filas.length} filas). Destino: ${DIR_EDICIONES}`);
 
-  const resumen = { nueva: 0, actualizada: 0, 'sin cambios': 0, bloqueada: 0, 'sin cuerpo': 0 };
+  const resumen = { nueva: 0, actualizada: 0, 'sin cambios': 0, bloqueada: 0, 'sin cuerpo': 0, 'ya estaba': 0 };
   for (const f of publicadas) {
     const postId = f.post_id; // "123456789.la-empresa-jeta"
     const slug = postId.slice(postId.indexOf('.') + 1);
+    if (!sobrescribir && existsSync(path.join(DIR_EDICIONES, slug, 'index.md'))) {
+      resumen['ya estaba']++;
+      continue;
+    }
     const html = await fuente.leer(`posts/${postId}.html`);
     if (!html) {
       resumen['sin cuerpo']++;
@@ -95,6 +102,7 @@ async function main() {
     `Hecho: ${resumen.nueva} nuevas, ${resumen.actualizada} actualizadas, ${resumen['sin cambios']} sin cambios` +
       (resumen.bloqueada ? `, ${resumen.bloqueada} bloqueadas` : '') +
       (resumen['sin cuerpo'] ? `, ${resumen['sin cuerpo']} sin cuerpo` : '') +
+      (resumen['ya estaba'] ? `, ${resumen['ya estaba']} que ya estaban (no se tocan)` : '') +
       '.',
   );
   if (sinRed) console.log('Las imágenes siguen enlazadas a Substack; la próxima sincronización las descargará.');
