@@ -4,8 +4,9 @@ emoji: "👋"
 subtitulo: "¿Quieres foco? Entonces suelta el correo, alma de cántaro"
 fecha: 2025-07-25T13:03:31.461Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/bye-bye-email"
+portada: "./portada.jpg"
 ---
-![](https://substack-post-media.s3.amazonaws.com/public/images/9b4c4811-5a9f-4524-b384-086248b2361f_1536x1024.png)
+![](./img-82fb8c55b3.jpg)
 
 _Por mucho que lo intentes, son incompatibles_
 
@@ -31,7 +32,7 @@ Porque tenemos más distracciones que un chiringuito en agosto:
 
 Si has asentido con la cabeza… no estás solo, compañero de fatigas digitales.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4be8d0d7-d7f9-4f25-9e33-96c8dc2a64b2_888x499.jpeg)
+![](./img-a6b2fec59e.jpg)
 
 ---
 
@@ -49,7 +50,7 @@ Pero que sea difícil no quiere decir que no lo vayamos a intentar 😎.
 
 Y más concretamente: con **JIRA**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d4fefc23-64d1-4d75-8a0d-c790bf33016d_438x340.gif)
+![](./img-28a61a5fc6.gif)
 
 ---
 

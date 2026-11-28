@@ -4,12 +4,13 @@ emoji: "🧙‍♀️"
 subtitulo: "Choque Generacional"
 fecha: 2025-11-14T07:01:34.830Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/harry-potter-son-pelis-de-ninos"
+portada: "./portada.jpg"
 ---
 Una de las cosas más enriquecedoras, y a la vez más desesperantes (no nos vamos a engañar), del trabajo actual es la convivencia de distintas generaciones bajo el mismo techo corporativo. Es como meter en un mismo ascensor a los Beatles, Rosalía y Sabina: todos geniales… pero a ver quién elige la música.
 
 Y ojo, que “enriquecedor” no quiere decir “fácil”. En absoluto. Si algo he aprendido en mis años de gestión de equipos es que esto genera tantos momentos de aprendizaje como de auténtico terremoto.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8697d72c-f2fe-430e-af5a-ab3aee41997f_1024x679.png)
+![](./img-57ddd6811f.jpg)
 
 Yo me topé de bruces con este tema allá por 2016, después de 15 años en una misma empresa. Yo, orgulloso representante de la **Generación X**, iba a liderar un equipo plagado de **Millennials**. Y pensé ingenuamente: _“Bah, si son chavales listos, con ideas frescas. Esto va a ser pan comido.”_  
 Pero claro, no hay nada más tozudo que la realidad. Y en efecto, fue de todo menos “pan comido” 🫩.
@@ -23,7 +24,7 @@ Y claro, mientras trataba de enseñarles lo que era un _deadline_, ellos me ense
 Para mí, que había crecido en aquello de la cultura del esfuerzo, el respeto por la gente con experiencia, ir a trabajar con ropa planchada, aquello era… cómo decirlo… un sinsentido. Yo no veía propósito en disfrazarme de _zombie_ un miércoles laboral. Ellos, en cambio, lo veían como _team building_.  
 Por mi parte sólo veía que con la que teníamos encima, dedicábamos tiempo a mamarrachadas 😵‍💫.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3968284d-f842-4578-9e53-77684aae7c31_1200x1600.jpeg)
+![](./img-51f8b0388f.jpg)
 
 _Aprender a disfrutar Halloween en horario laboral_
 
@@ -34,7 +35,7 @@ Recuerdo un episodio glorioso: un líder técnico de menos de 30 años asegurand
 Lo dijo delante de la responsable de marketing. Con 20 años de experiencia.  
 Juraría que en ese momento vi en sus ojos los rayos gamma amenazar en fulminar al pimpollo, en honor al respeto generacional.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4d2b0383-3862-4a83-87f8-bfbe8c3e2c9f_784x1168.png)
+![](./img-6bfaae2d4d.jpg)
 
 _Dice el pimpollo que él se hace cargo del Marketing…_
 

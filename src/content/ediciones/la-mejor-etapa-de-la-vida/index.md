@@ -4,6 +4,7 @@ emoji: "🎙️"
 subtitulo: "Spoiler: no son los 20"
 fecha: 2025-06-27T13:02:46.446Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/la-mejor-etapa-de-la-vida"
+portada: "./portada.jpg"
 ---
 Hace unos años, me invitaron a dar una charla en un evento en Valencia, de esos en los que hay varias salas a la vez, y se habla de Ventas, Marketing, Finzanzas y Recursos Humanos. A la hora de la comida, nos sentaron a todos los ponentes juntos, en mesas de esas de boda: redondas, muchas servilletas y una leve ansiedad por no mancharte con la salsa del segundo plato.
 
@@ -17,7 +18,7 @@ En un momento dado, alguien le preguntó a Richard que cuál era, para él, **la
 
 Pues no. Richard lo tenía clarísimo: **la lucidez que da la experiencia** no tiene rival. Que sí, que en los 20 tienes energía, en los 30 te crees que sabes cosas, en los 40 corres como pollo sin cabeza… pero en los 60, amigo, **empiezas a entender de qué va todo esto**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9edf27ce-f908-4161-8e28-ef470f11139b_1536x1024.png)
+![](./img-e96220c00f.jpg)
 
 Y mira tú por dónde, ahora que ando ya por los 40 y algo (lo sé, aparento 35 😜), cada vez le entiendo mejor. No porque me haya vuelto sabio de repente, pero sí porque empiezo a ver que hay cosas que ya no me turban. Ya no me preocupo por parecer el más listo en la reunión, ni por tener siempre una respuesta rápida. Ahora valoro más hacer preguntas buenas, saber escuchar lo que otras personas explican, no llegar quemado al viernes, y rodearme de gente con la que me reiría aunque nos encerraran en un ascensor.
 
@@ -56,7 +57,7 @@ Porque sí, un buen profesional sabe mucho, pero sobre todo **sabe que no está 
 
 Un buen profesional lo sabe y **lo respeta, en sí mismo y en los demás**. Porque entiende que nadie da el 100% todos los días, ni falta que hace. Que lo importante es estar ahí, tirar del carro cuando otro flaquea, y confiar en que mañana te tocará a ti recibir ese empujoncito.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a35347a6-cf0c-4e08-8f2c-29c404be2051_1536x1024.png)
+![](./img-4822ec14ad.jpg)
 
 _Los días de bajona…¡existen!_
 
@@ -80,7 +81,7 @@ Porque no todo es trabajar. Porque si solo eres profesional y nunca persona, aca
 
 Porque vivir te hace mejor profesional. Te oxigena el cerebro, te relaja el cuello y te da perspectiva. Que muchas veces no es que el trabajo sea tan chungo, es que lo estás mirando con la cara de “llevo 12 horas delante del portátil y solo he comido galletas”.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a529b29e-644c-44df-b5ec-289cbe92b3c4_2048x2048.png)
+![](./img-4d9c0b88b3.jpg)
 
 _¿Eres un PowerPoint con patas?_
 

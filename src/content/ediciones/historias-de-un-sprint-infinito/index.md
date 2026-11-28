@@ -4,6 +4,7 @@ emoji: "🔥"
 subtitulo: "El Misterioso caso del Efecto de Arrastre"
 fecha: 2025-05-02T13:02:32.915Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/historias-de-un-sprint-infinito"
+portada: "./portada.jpg"
 ---
 Hoy es día de barbacoa 🍖, y mientras la preparamos, vamos a hablar de una situación que me ha pasado muchas veces, que me sigue pasando, y que seguro que me pasará en el futuro.
 
@@ -17,7 +18,7 @@ Pero... _tenían un secreto oscuro_ 😱😱😱
 
 Sí, sí, eso que suena a ataque Pokémon o a enfermedad de Star Wars... pero no. El efecto de arrastre es cuando empiezas una historia en un sprint y, oh sorpresa, no la acabas. Pero no pasa nada, la pasas al siguiente sprint. Y luego al siguiente. Y otro. Y otro más...
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/46a36c3d-2e74-4f15-9a14-56bbcba3d7eb_722x700.png)
+![](./img-cf0b4ec081.jpg)
 
 ### **Capítulo 1: El Sprint de Nunca Jamás**
 
@@ -81,7 +82,7 @@ Antes de planificar como si fuera la última cena, hazte dos preguntitas clave:
 **3\. Cómprate un freno.**  
 ¿No aprendéis? Pues al próximo sprint... ¡comprometeos solo al 50%! Que luego si sobra tiempo, metéis más. Pero viviréis la maravilla de acabar cosas. ¡Acabar! Como cuando cierras el ticket y no queda nada pendiente. Ahhh… _paz espiritual_.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8d4e603b-163e-4234-8216-7f9cdb80fc9f_688x604.png)
+![](./img-bc42fb5dad.jpg)
 
 _Andrea, nuestra experta en retros_
 
@@ -107,6 +108,6 @@ A veces hay otro tipo de aprendizajes, como que se definen historias de usuario 
 
 La efeméride será a partir de ahora, el 28 de abril, pues siempre nos acordaremos del Gran Apagón.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2ec82aac-3051-4535-9304-1099dc1f4b8d_1024x1536.jpeg)
+![](./img-30b6ec3b83.jpg)
 
 _[Agentes del CNI van a Red Eléctrica](https://www.linkedin.com/posts/joaquincoronado_elaezctricas-activity-7323651518895648769-N7iu?rcm=ACoAAAKpHREBwN0eN2Znd8AGUSlzTQ0-8tpAeo8)_

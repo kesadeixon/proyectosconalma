@@ -27,7 +27,7 @@ Aquí te dejo el enlace: [https://subscribepage.io/antoniodelbarco\_](https://su
 
 Yo también vengo a hablarte de los dineros, pero aplicados a nuestro universo de proyectos.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bb3a1dc5-ff41-4d54-b341-b37cd588cfd7_976x976.png)
+![](./img-864cfcd341.jpg)
 
 _¿O eran rosquillas y cervezas?_
 
@@ -86,7 +86,7 @@ Se entrega el proyecto, se echan cuentas, y ¡sorpresa! El gasto real es de 205.
 
 Toca la parte fea: hilar fino, ver dónde se fue la desviación, si era asumible, si hay que cortar cabezas, bla bla bla. Es la parte donde se pone el foco. Pero no es la más importante.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/eb785377-b7ab-4d18-9f1e-985665e6d968_914x778.png)
+![](./img-485b1b1f49.jpg)
 
 _Excelente… ¡¡¡me encanta buscar culpables!!!_
 
@@ -126,7 +126,7 @@ Toda esta matemática queda muy bonita cuando:
 
 Todo ello es lo que toca defender ante el Comité de turno, con métricas y datos claros, con silencios incómodos, aquellos que no dejan espacio para opiniones cualitativas, pues **dato mata relato.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a9cee3f7-6d4e-497b-8e6c-7d2ba210cbb0_918x800.png)
+![](./img-5b6dfecc1b.jpg)
 
 _Dato mata relato_
 

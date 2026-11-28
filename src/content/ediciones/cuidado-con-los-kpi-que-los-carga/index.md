@@ -4,12 +4,13 @@ emoji: "😈"
 subtitulo: "Cuando el dashboard sonríe, pero el negocio no 🤯"
 fecha: 2025-08-29T13:00:07.989Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/cuidado-con-los-kpi-que-los-carga"
+portada: "./portada.jpg"
 ---
 **Los KPI son como faros**: iluminan el camino y nos ayudan a orientarnos… pero cuidadín, porque si están mal ubicados, pueden guiarnos directo contra las rocas.  
 En muchas organizaciones —especialmente en consultoras y empresas de servicios— la obsesión por “cumplir el indicador” puede volverse un fin en sí mismo, olvidando que estos números son solo un medio para lograr objetivos más grandes.  
 El problema es que los KPI, por sí solos, no tienen moral ni contexto: **solo miden**. Si no entendemos bien _qué_ miden, podemos estar premiando comportamientos que van contra nuestros intereses.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/86184762-a422-48a3-bec9-284de00e22b2_1024x1297.png)
+![](./img-de8654eac9.jpg)
 
 ---
 
@@ -57,7 +58,7 @@ Atención, que los KPI no son enemigos, pero sí **requieren adaptaciones** seg�
 2.  **KPI complementarios**: medir mentoring, transferencia de conocimiento, y satisfacción del equipo junto a productividad y desvío.
 3.  **Revisión periódica**: un KPI que funcionó hace seis meses puede ser contraproducente hoy.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5e1a1056-7eb0-43cf-bdcd-531f41f5f51f_1536x1024.png)
+![](./img-e837692e3a.jpg)
 
 ---
 
@@ -86,7 +87,7 @@ Volviendo al ejemplo anterior, “Productividad del equipo vs Desvío de proyect
 
 Así no descuidamos la productividad ni el control del proyecto, entendemos que el junior tardará más y **ponemos foco en acelerar su autonomía**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a2788b0f-5c28-46fe-898a-dcb44ceac118_1024x1536.png)
+![](./img-9cd1b4f1de.jpg)
 
 _Todos fuimos junior alguna vez_
 

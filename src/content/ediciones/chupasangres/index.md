@@ -4,6 +4,7 @@ emoji: "🧛"
 subtitulo: "El incentivo perverso"
 fecha: 2026-07-10T06:01:14.165Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/chupasangres"
+portada: "./portada.jpg"
 ---
 Estoy seguro que esta escena os suena muy familiar:
 
@@ -17,7 +18,7 @@ Un análisis de causa raíz bien hecho tiene un objetivo muy claro: que el probl
 
 Es como ir al mecánico y que te cobre por cada visita al taller 🚗. Si te arregla el coche de verdad, no te vuelve a ver el pelo. Si te lo deja “andando, pero haciendo un ruidito”, vuelves el mes que viene a dejarle la tarjeta. Y ojo, aquí no hay malicia digna de un villano de película: nadie firma un contrato pensando en sabotear el servicio. Es más cutre y más sutil: simplemente, **cuando el incentivo económico empuja en una dirección, hacia allí va el esfuerzo real**, por mucho que el PowerPoint oficial diga lo contrario.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1f82dc2d-713b-4d99-b3f4-a14bb044e13e_1024x1024.jpeg)
+![](./img-882a5f6b27.jpg)
 
 _Cuidado con los KPIs…_
 
@@ -35,7 +36,7 @@ Y no nos equivoquemos de enemigo. El técnico que está peleándose con tu servi
 
 El drama es que casi ningún modelo contractual está diseñado para premiar al que te dice la verdad. Seguimos midiendo a los proveedores por lo que hacen, no por lo que consiguen que deje de hacer falta. Y así, a lo tonto, **construimos chiringuitos que recompensan la reincidencia y castigan la excelencia**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/aa5c3f79-3acb-4901-b7e2-ea1a77112e5b_2790x1504.png)
+![](./img-91418fac75.jpg)
 
 _Entonces… ¿quién es el Nivel 3?_
 

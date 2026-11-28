@@ -19,7 +19,7 @@ Pero llega un momento en algunos proyectos (y si has estado en uno, ya estás as
 
 Y ahí, amigo mío, el acta deja de ser un resumen para convertirse en **munición**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/16a729a2-3b35-4f89-9bc2-7aa02638e50c_1672x941.png)
+![](./img-a72141160c.jpg)
 
 _María, hay más pistolas que brazos. Tú calla, que es lo que pone el acta!!!_
 
@@ -33,7 +33,7 @@ El acta se convierte en el artefacto más importante del proyecto justo cuando y
 
 **El riesgo real**, el que te hunde el barco, **suele ser uno que nadie escribió** porque era políticamente incorrecto. O porque dependía del cuñado del director general y señalarlo era un suicidio profesional.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/eea32729-a77d-4aec-a4cf-7ff66736d9ac_1672x941.png)
+![](./img-64f16ecfd0.jpg)
 
 _Me juraron que lo habían incluido en el acta…_
 
@@ -47,7 +47,7 @@ El documento clave es el que nadie sabe dónde está. **Siempre hay un Excel.** 
 
 **Escribir todo esto no es cinismo. Es supervivencia.** El trabajo real de gestionar proyectos y personas ocurre ahí, en la brecha entre lo que dice la presentación y lo que pasa en la vida real. Los mejores profesionales que me he cruzado no son los que tienen las plantillas más bonitas, sino los que saben leer esa brecha. Los que entienden lo que esconde un “vamos en plazo” dicho con la mirada perdida.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2735ec76-d009-4d78-abc4-36d6d6da5ff4_768x768.jpeg)
+![](./img-390c6783ff.jpg)
 
 Estas verdades incómodas no son fallos del sistema. Son el sistema. Y conocerlas es el primer paso para gestionarlas, en lugar de fingir que no existen.
 

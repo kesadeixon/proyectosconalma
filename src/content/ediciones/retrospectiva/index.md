@@ -15,7 +15,7 @@ En otras ocasiones, cuando queremos aparentar que aprendemos del error, le llama
 
 Creo que es un ejercicio brutal juntar a todas las personas que han intervenido en una iniciativa concreta, parar el reloj, y analizar qué tal ha transcurrido el viaje. No solo para ver qué fue mal, sino para **potenciar lo que funcionó maravillosamente bien** y obtener compromisos reales.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9b5fd0b5-342a-426d-82b5-31a218b69794_2816x1536.png)
+![](./img-35ba7d267f.jpg)
 
 ### La frecuencia importa (ni tanto ni tan calvo)
 
@@ -43,7 +43,7 @@ Si has llegado hasta aquí, asumo que sabes qué es una retro, pero por si acaso
 2.  **[Explicación y plantillas en Canva](https://www.canva.com/es_es/pizarra-online/retrospectiva/)**: Aquí descubrirás formatos más visuales de los formatos antes mencionados, pero también de otros adicionales como “Las 4L”, “Start, Stop, Continue” o el clásico “Loco, Triste, Alegre”, entre otros.
 3.  **[Artículo de Chris Stone](https://www.easyagile.com/blog/people-centered-retrospectives-chris-stone#each-of-us-are-beating-hearts-behind-our-devices)**. Le descubrí en la CAS de 2023, y su enfoque totalmente centrado en las personas me encantó, por evidentes motivos.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b287b2c6-3edd-43bd-a3b7-a1691a4cd8a2_2816x1536.png)
+![](./img-84491d0434.jpg)
 
 _Cuando me dijeron que me invitaban a una Retro pensé que era otra cosa…_
 

@@ -4,12 +4,13 @@ emoji: "👹"
 subtitulo: "Estás jodido, BRO (y el síndrome del impostor, también)"
 fecha: 2026-02-06T07:00:39.106Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/liderando-en-tierra-hostil"
+portada: "./portada.jpg"
 ---
 Hoy celebramos un añito de newsletter 🎂. Esta es la número 53, y espero que sean muchas más 🤩. Al lío.
 
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8043bd88-63f7-4baa-811b-523aaeb0172e_767x767.png)
+![](./img-272c13db9c.png)
 
 Si liderar a tu propio equipo ya da vértigo, liderar un equipo “Frankenstein” es directamente deporte de riesgo.
 
@@ -22,7 +23,7 @@ Ya sabes a qué me refiero. Llegas a un proyecto y el equipo es una mezcla explo
 
 Aquí el Síndrome del Impostor no te susurra; te grita al oído.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/adec1b66-6d38-4527-b1ed-caf11cc94f05_1408x768.png)
+![](./img-4557be4f2e.jpg)
 
 ### **La presión de la etiqueta del precio**
 
@@ -36,7 +37,7 @@ Tú no sabes nada. Y sin embargo, tienes que decirles qué hacer. Te sientes com
 
 Como diría mi hijo: “**Estas jodido, BRO**” 😱
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/00db615f-67ce-466c-b89b-fa8e47ea458c_458x279.png)
+![](./img-92e1fab92e.jpg)
 
 ### **La realidad: Tu ignorancia es tu superpoder**
 
@@ -60,7 +61,7 @@ En ese momento dejas de ser el “impostor caro” y te conviertes en el aliado 
 
 Nadie espera que lo sepas todo. Solo esperan que pongas orden en el caos. Y para eso, a veces, viene bien ser de fuera.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8b2cb248-0f85-43bd-b8f5-5c42b3e85da6_1408x768.png)
+![](./img-4a7de5ec59.jpg)
 
 Tuve un manager muy inteligente que siempre me recordaba:
 

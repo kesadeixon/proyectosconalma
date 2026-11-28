@@ -14,7 +14,7 @@ Pero todo cambió. Y no fue por una revelación divina, sino porque un día apar
 
 ¿Sigue existiendo brecha digital? Claro. Pero nada que ver con los 2000. Hasta nuestros mayores la usan —con sus más y sus menos— y ya forma parte del paisaje cotidiano.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0336ad74-7265-4aa4-b5e3-e08a7cfcfbe3_495x367.png)
+![](./img-920ae46cd4.jpg)
 
 Pero vamos al lío:  
 **¿Qué papel juega la tecnología en un proyecto?**
@@ -38,7 +38,7 @@ Y ale, a comprar sin mirar atrás.
 
 **Gartner** es como el horóscopo de los tecnólogos serios. Una empresa que se dedica, entre otras cosas, a decir quién es el guapo del baile en cada categoría tecnológica. Y lo hacen con sus famosos **Cuadrantes Mágicos**. Que sí, que suena a Hogwarts 🧙‍♂️, pero no hay varitas.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/48d8609a-8203-4393-b0ff-93c71fbb9d79_1024x1062.png)
+![](./img-157d3bde9e.png)
 
 En esos cuadrantes meten a los proveedores en cuatro cajoncitos:
 
@@ -51,7 +51,7 @@ Y claro, la gente va directa al cuadrante de los **líderes**, y se lleva el pro
 
 Ah, y pequeño detalle: para salir en el cuadrante hay que **pagar**. Sí, **Gartner cobra** a los proveedores. Vamos, que son juez y parte. Ojo, que no digo que mientan. Pero sí que hay que leer sus informes con el ojo medio entornado, como quien mira el ticket de la cena cuando sabe que le han colado una botella de agua a 6 euros.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/850d73ab-fbca-4745-ada6-5b17bd0ee046_1024x1024.jpeg)
+![](./img-e42cc92ab8.jpg)
 
 Y ahora, por si faltaba poco, estamos en plena **ola de Inteligencia Artificial**. Un tsunami que va a transformar también cómo nos informamos y tomamos decisiones sobre tecnología. No me extrañaría que en Gartner estén temblando, reimaginando su negocio, porque en cuanto alguien saque un buen conjunto de prompts, te montas tu análisis estilo “cuadrante mágico” en dos minutos.
 
@@ -63,7 +63,7 @@ Recuerda: **la tecnología no es el héroe. Tú lo eres.**
 La tecnología solo es el traje.  
 Y ya sabemos que no todo el mundo necesita una capa.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/74309cb4-bf96-461e-bf28-f131e26f095f_705x1000.jpeg)
+![](./img-e0b518bc1d.jpg)
 
 _Y hablando de héroes…_
 

@@ -4,6 +4,7 @@ emoji: "🤐"
 subtitulo: "Hay que ponerse más colorao"
 fecha: 2026-06-26T06:01:07.011Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-cliente-siempre-tiene-razon"
+portada: "./portada.jpg"
 ---
 El otro día me dio por buscar de dónde demonios salió esa frase tan manida de “el cliente siempre tiene la razón”. Resulta que la acuñó un yanqui, un tal Harry Gordon Selfridge, fundador de unos grandes almacenes que llevan su apellido. Lo hizo a principios del siglo XX como consigna para convencer a sus empleados de que trataran bien a la clientela. Era un recordatorio de actitud, **no una instrucción para que los profesionales se convirtieran en muñecos de trapo que asienten a todo**.
 
@@ -23,7 +24,7 @@ Ya sabéis. Como cantaba Rosario Flores: ay, ay, ay, uy, uy, uy. O como dice mi 
 
 La reunión estaba siendo maratoniana. Ellos exponían su necesidad y marcaban cómo la solución seleccionada debía adaptarse a su escenario hiperconcreto. Yo estaba allí para cubrir la parte _soft_ de Recursos Humanos, y mi compañero Juan Carlos para la parte _hard_, la económica. El grueso del problema caía en el tejado de Juanqui, que escuchaba con cara de póker, sin inmutarse ni decir ni mu.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/07aef11b-9f4c-4e6d-be49-a805f5239c3d_480x270.gif)
+![](./img-122a640b18.gif)
 
 _Quiero MI solución para MI problema_
 
@@ -43,7 +44,7 @@ Pero el Director General que teníamos enfrente estaba intrigado. Tras unos minu
 
 No hubo tu tía. Juan Carlos resistió con ímpetu numantino. Les dejó claro que, por mucho que a ellos les encajase su teoría, él no iba a hacer eso, sencillamente porque no tenía sentido, recordándoles todos los motivos que acababa de detallar.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/526ddf1b-9a51-4b40-b7d6-3eaeb68aaa88_222x174.gif)
+![](./img-e79055b355.gif)
 
 _He dicho que NO voy a hacer eso. No tiene la razón._
 
@@ -63,7 +64,7 @@ A veces, el cliente viene con un pack cerrado de problema y solución. Puede que
 
 En esos momentos, **lo más valioso que puedes hacer por él es exactamente lo que menos te apetece: decirle la verdad**. Aunque no sea lo que quiere escuchar. Aunque se pueda cortar la tensión en la sala. Aunque al salir de la reunión sientas que has arriesgado una venta.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/22637baf-9344-412f-8d08-304c64e719fb_999x667.jpeg)
+![](./img-2f7904962a.jpg)
 
 _Di la verdad, que sino luego todo se complica…_
 

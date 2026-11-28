@@ -4,6 +4,7 @@ emoji: "👌"
 subtitulo: "El síndrome del Señor Lobo"
 fecha: 2026-05-29T06:00:56.809Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-problema-del-equipo-perfecto"
+portada: "./portada.jpg"
 ---
 Te pasas la vida apagando fuegos 🔥. Acostumbras al cuerpo a la taquicardia del lunes a primera hora, al cliente pidiendo un cambio de alcance para ayer, a las dependencias que bloquean hasta la máquina de café y a la sensación perpetua de ir un paso por detrás del desastre. Tu modo por defecto como gestor de proyectos acaba siendo el de supervivencia.
 
@@ -11,7 +12,7 @@ Hasta que un día, abres el tablero del equipo y no hay absolutamente nada ardie
 
 Llevábamos casi un año trabajando juntos. Equipo pequeño, ocho personas, mezcla de perfiles técnicos y funcionales. Lo que al principio había sido el caos habitual de cualquier arranque, con todo el mundo pisándose y la comunicación hecha un desastre, se había ido convirtiendo en otra cosa.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7f18267a-b6a1-4754-b2a2-8af34c0d2a2b_1672x941.png)
+![](./img-6b16666918.jpg)
 
 _El equipo perfecto_
 
@@ -41,7 +42,7 @@ Y el tercero, el más traicionero, **eres tú 🫵**: el líder con síndrome de
 
 Lo que aprendí a golpes es que **liderar la excelencia requiere soltar el ego** (y atarte las manos a la espalda). 🧘‍♂️
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/db48e52a-e796-4b50-8508-144a6bbc1b6f_498x281.gif)
+![](./img-d64be8283d.gif)
 
 Cuando todo va sobre ruedas y tienes a gente brillando, tu instinto de supervivencia te pide secuestrarlos y atarlos a la silla con bridas. Quieres que se queden en tu proyecto para siempre porque te hacen la vida mucho más fácil. Te resistes a tocar nada por si se rompe la magia.
 
@@ -55,7 +56,7 @@ Al principio escuece. Sientes que te acaban de desmontar el Ferrari pieza a piez
 
 Pero luego lo entiendes: el ciclo natural de un equipo excelente no es jubilarse juntos. Es convertirse en una cantera. **Tienes que ser un trampolín, no un carcelero**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7be1cf6a-e26e-4903-9a45-9330bb710223_1672x941.png)
+![](./img-c13149e1e1.jpg)
 
 _Ayúdales a salir, a mejorar_
 

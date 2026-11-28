@@ -4,6 +4,7 @@ emoji: "☕"
 subtitulo: "Y el café que debería haber sido una reunión"
 fecha: 2026-05-15T06:01:33.030Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/la-reunion-que-pudo-ser-un-cafe"
+portada: "./portada.jpg"
 ---
 Desde la pandemia, hay una cosa de la que nos quejamos todos (directivos, técnicos, consultores, becarios y hasta el del bar de abajo, que ya casi no nos ve el pelo): **hay** **demasiadas reuniones**. 📅
 
@@ -27,7 +28,7 @@ El problema es que llevaban tres semanas sin avanzar en una decisión clave de a
 > 
 > Sí, pero la cancelamos porque “ya nos coordinamos por el canal”.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4df4546f-bd5f-49ed-bd4d-45b1831950df_480x270.gif)
+![](./img-543f9f3d58.gif)
 
 _¿Ein?_
 
@@ -57,7 +58,7 @@ Lo que funciona es algo más sencillo y bastante menos sexy: **pensar antes de c
 
 El café también es una herramienta de gestión, aunque no salga en el PMBOK.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/dcc521d1-1687-4f2c-9045-ded3d21261fe_1024x1024.jpeg)
+![](./img-dd367b84cb.jpg)
 
 _¿Lo vemos?_
 

@@ -4,6 +4,7 @@ emoji: "🌌"
 subtitulo: "Si errores no has cometido y aun así perdido estás, un juego diferente deberías jugar"
 fecha: 2025-03-14T14:00:51.100Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-despertar-de-la-fuerza"
+portada: "./portada.jpg"
 ---
 ¿Sientes que tu equipo está atrapado en un bucle infinito de problemas, órdenes contradictorias y falta de iniciativa? Como si por más que lo intentaras, algo en el sistema no encajara.
 
@@ -13,7 +14,7 @@ Pero, ¿y si hubiera otro camino? Un camino en el que las personas trabajaran ju
 
 Esta es la historia de cómo en 2012 tuve que elegir entre el lado oscuro del _ordeno y mando_… o despertar la fuerza de la agilidad en mi equipo. Y, como verás, no fue tan fácil como un "estos no son los droides que estáis buscando".
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/95ae81f3-6f30-41b6-b0bc-d3885dc57375_447x255.gif)
+![](./img-10f237fdc1.gif)
 
 ---
 
@@ -43,7 +44,7 @@ Veamos más ejemplos:
 
 No estoy diciendo que **todas** las personas bajo un jefe autoritario sean unos _escaqueados_, solo que este tipo de liderazgo fomenta dinámicas donde **la comodidad** gana terreno a la proactividad.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e33bec45-1a0f-43c3-bd44-283705e29222_512x512.jpeg)
+![](./img-e92796397b.jpg)
 
 ---
 
@@ -106,4 +107,4 @@ Una oportunidad genial es la **[Conferencia de Agilidad en la Empresa Aragonesa]
 
 Nos leemos en el próximo post. 🚀
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/05209988-7a31-436b-a252-4a8dfc480605_451x275.gif)
+![](./img-d0183d55b3.gif)

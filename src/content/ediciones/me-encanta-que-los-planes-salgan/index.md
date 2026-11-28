@@ -4,8 +4,9 @@ emoji: "🤩"
 subtitulo: "Engaños de año nuevo"
 fecha: 2026-01-02T07:01:19.813Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/me-encanta-que-los-planes-salgan"
+portada: "./portada.jpg"
 ---
-![](https://substack-post-media.s3.amazonaws.com/public/images/eceadc37-00d2-487d-9bc7-f4f2c4be2099_1024x1024.png)
+![](./img-dc539456f6.jpg)
 
 _Me encanta que los planes salgan bien_
 
@@ -26,7 +27,7 @@ Hacemos “borrón y cuenta nueva” para intentar esas cosas que tanto deseamos
 
 Pero aquí va la verdad incómoda: **la esperanza no es una estrategia**. Prometerlo con las uvas en la boca para abandonarlo a las tres semanas no es la solución.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9d6010f7-dea8-45aa-becf-2557e716edad_272x352.png)
+![](./img-c4e9aa505b.jpg)
 
 Aquí es donde entra el _Project Manager_ que llevo dentro. Ese que se sube por las paredes viendo cómo improvisamos y te grita: **“¡Necesitas un plan, alma de cántaro!”**. Pero no una lista de deseos en una servilleta, sino un plan de verdad. Uno que de resultados.
 
@@ -44,7 +45,7 @@ Vamos a bajarlo a tierra:
 
 **¿El objetivo es ese gran viaje?** Déjate de “intentaré guardar lo que sobre”. Crea un presupuesto, analiza de donde recortar y pon hitos claros. Si no ves los números, nunca verás el avión.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e0bcb578-e244-4bea-bad1-991896a0d66e_560x704.png)
+![](./img-a5b002cb7f.jpg)
 
 _Ups…_
 
@@ -54,7 +55,7 @@ Te lo digo con conocimiento de causa. Soy experto en iniciar cosas que se quedan
 
 ¿El factor común? Siempre hubo un plan, sí. Pero la clave no fue la motivación (esa te abandona el primer día que llueve o tienes sueño). La clave fue la **determinación, el tesón y la pura cabezonería**. Fue entender que ese objetivo era innegociable para mí.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2d6db7c5-fe79-437a-b714-4e83ec315666_384x608.png)
+![](./img-8b8bb2c3d7.jpg)
 
 _Piénsalo… ¿realmente es lo que quieres?_
 

@@ -4,6 +4,7 @@ emoji: "💩"
 subtitulo: "Marrones S.A."
 fecha: 2026-02-20T07:02:20.297Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/mierda-vuelve-carlos"
+portada: "./portada.jpg"
 ---
 Hacía tiempo que no saboreaba un café de esos de máquina de oficina. Esos que son malos los lunes, pero los jueves ya te saben a gloria ☕️.
 
@@ -19,7 +20,7 @@ Pero cuando volví a la mesa, vi que Nerea estaba blanca como la leche. Me acerq
 > 
 > _\- Que acabo de hablar con Recursos Humanos, y el lunes se reincorpora Carlos…_
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/726ac421-7e3b-4cc2-b487-2c6628f6a706_918x580.png)
+![](./img-45363873a2.jpg)
 
 De repente, ese café que hace apenas dos minutos parecía preparado por el mismísimo Juan Valdés me estaba provocando un retortijón que amenazaba con generar un serio problema.
 
@@ -27,7 +28,7 @@ De repente, ese café que hace apenas dos minutos parecía preparado por el mism
 > 
 > _\- Ese Carlos_ - me contestó Nerea, con cara de resignación.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7084b612-c3d0-4ed0-8a62-fcee04321ddc_914x634.png)
+![](./img-a0168072da.jpg)
 
 **Pongámonos en situación**
 
@@ -69,7 +70,7 @@ Aquí es donde el camino se bifurca, pues en función de su respuesta, iríamos 
 - **Si dice SÍ**: Soy cristalino. “Cero tolerancia con actitudes del pasado; si te adaptas, disfrutarás del éxito actual”.
 - **Si dice NO:** Le pregunto dónde se ve él. Ahí es donde entran las alternativas de RR.HH. (desde el cambio de área hasta la desvinculación).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/36e0c011-0eff-4830-a1c7-db623327dc77_924x1048.png)
+![](./img-62222c3e55.jpg)
 
 Al final, se trata de situaciones complejas, con personas complejas, por lo que las soluciones no pueden ser sencillas, ni pueden ser un copia-pega de un manual de gestión de conflictos ni de un libro de autoayuda de esos que abundan en las tiendas de los aeropuertos.
 

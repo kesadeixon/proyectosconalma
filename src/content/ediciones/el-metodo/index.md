@@ -4,10 +4,11 @@ emoji: "🧩"
 subtitulo: "Metodologías en Gestión de Proyectos"
 fecha: 2025-02-28T14:03:45.760Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-metodo"
+portada: "./portada.jpg"
 ---
 Soy de una generación en la que lo de _“[Lo importante es el concepto](https://www.youtube.com/watch?v=1nkuzxzmKO8)”_ fue trending topic (bueno, si hubieran existido las redes sociales en aquel entonces). Esta mítica frase salió en _Airbag_, una película de culto para quienes nacimos antes de 1985. Si no la conoces… bueno, ya estás tardando en verla. 😂
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8f56fc7a-8448-4b27-a671-d5bbbdb6019e_1200x1600.jpeg)
+![](./img-1523283670.jpg)
 
 En gestión de proyectos, siempre he asociado _el concepto_ con _el método_, es decir, con las metodologías. A lo largo de los años, hemos visto cómo estas han generado debates encendidos, creando auténticos hooligans de _Scrum_, _PMBOK_, _PRINCE2_ y compañía. Vamos, que hay más rivalidad aquí que en un derbi futbolero.🥳
 
@@ -19,13 +20,13 @@ Y ahí terminó la reunión.
 
 Nos miramos en silencio, con la misma cara que pone una vaca viendo pasar un tren. No teníamos ni idea de lo que nos acababan de pedir.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/12b089bb-50e4-48a1-8b21-ab3e4ce49fca_700x350.jpeg)
+![](./img-5ebcdd2706.jpg)
 
 Llegué a la oficina y lo primero que hice fue buscar qué demonios era [Métrica 3](https://administracionelectronica.gob.es/pae_Home/pae_Documentacion/pae_Metodolog/pae_Metrica_v3.html). Y así fue como descubrí _el concepto_ o, mejor dicho, _el método_. Resulta que es una metodología española, pensada para proyectos TIC en la Administración Pública, con un enfoque en cascada y un arsenal de procesos estructurados, documentados y burocratizados hasta la médula. Vamos, que si en algún momento pensaste que _Scrum_ tenía mucha parafernalia… Métrica 3 se ríe en su cara.
 
 Viéndolo ahora en perspectiva, incluso me viene a la cabeza todo el sarao que tenemos montado con [Alia la IA española](https://www.xataka.com/robotica-e-ia/asi-alia-modelo-ia-espanola-que-puede-quiere-competir-chatgpt)…
 
-![estructura de carpetas de un proyecto con métrica 3](https://substack-post-media.s3.amazonaws.com/public/images/6b7645d6-e668-4da7-9aae-790278c07f19_1617x902.png)
+![estructura de carpetas de un proyecto con métrica 3](./img-bcd109476f.jpg)
 
 _Estructura de carpetas de un proyecto con Métrica 3_
 

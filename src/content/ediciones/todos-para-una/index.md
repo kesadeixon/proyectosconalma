@@ -20,7 +20,7 @@ Pero en la mayoría de casos, ya sea implementar una herramienta de software par
 
 Hoy os voy a contar una historieta de una de las empresas en las que viví/trabajé, cuando abordamos el proceso de evaluar la potencial compra de una empresa mucho más pequeña, que complementaba el porfolio de soluciones que ofrecíamos en aquel momento.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8d48ce23-7f40-4b9f-a466-bf014abdf4f6_1536x1024.png)
+![](./img-79f069300b.jpg)
 
 _Que no se vean las cuchillos…_
 
@@ -74,7 +74,7 @@ Desde el primer momento dijeron que aquello era una aberración, que la herramie
 
 > Le estábamos diciendo a un equipo de líderes técnicos que un equipo de ahí fuera había hecho una herramienta mejor que la suya… ¡¡errooooor!!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1d4094a4-ac5a-4284-aa9b-e36fc82aae82_1536x1024.png)
+![](./img-c3dbbdb506.jpg)
 
 _Dices tú de mili…_
 

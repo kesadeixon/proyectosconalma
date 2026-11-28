@@ -9,7 +9,7 @@ Hace mucho, mucho tiempo, en una galaxia no tan lejana, una compañía firmó **
 
 Y, claro, apareció el villano: **la avaricia del margen**. La organización decidió “tirar con lo que hay”, sin dimensionar en serio. Al principio montamos un equipo grande. Cuando se acercaron los plazos y no llegábamos, **empezamos a rascar gente de otros proyectos**. Más y más. Hasta que **el 85% de la consultoría y el desarrollo** estaba volcado en el Megaproyecto. Los demás clientes, lógicamente, cabreados: “lo nuestro será más pequeño, pero para nosotros es **lo** **importante**”.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/72452e1a-e7b2-4ae3-806a-cb2aa5c850c8_1024x1536.png)
+![](./img-0cd80880d6.jpg)
 
 _En toda organización casposa está presente este villano_
 
@@ -21,7 +21,7 @@ Con estas acciones, **¿se cumplieron los plazos?** **Claro que no. 😰**
 
 Para explicar **el porqué,** contamos con nuestros dos colegas de cine:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f52b4996-eba8-40f1-bc55-abeba8db7ce1_1024x1536.png)
+![](./img-ed3c36ba10.jpg)
 
 _Parkinson & Brooks_
 
@@ -39,7 +39,7 @@ El resultado combinado de aplicar estas leyes: un **equipo obeso + calendario el
 
 Blanco y en botella: cabreas a todos tus clientes porque les ralentizas los proyectos pensando que vas a cumplir en tu Megaproyecto, pero no, **la cagas con unos y otros**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b5aed709-aa4a-47b3-8e48-52d5ef2d040d_700x365.jpeg)
+![](./img-534afe02ba.jpg)
 
 ---
 
@@ -55,7 +55,7 @@ En la **planificación** no se tendría en cuenta sólo el Megaproyecto, sino al
 
 Dado que el proyecto tocaba varios ámbitos, ese equipo pequeño no tardaría mucho en dividirse y trabajar en paralelo, por lo que aparecerían las famosas **dependencias**. Como por aquel entonces (hablamos de los años 2004 y 2005) las metodologias ágiles ni nos sonaban, creo que decir ahora que podríamos aplicar Scrum, Scrum de Scrums, Flight Levels, o incluso SAFe, es totalmente irreal y anacrónico, por lo que voy a proponer en este caso tener una famosa **sala de guerra** dedicada al Megaproyecto, con una pared **empapelada como** **mapa vivo**: dependencias técnicas, de negocio, terceros… y el **camino crítico** con sus **colchones de integración** bien visibles, por si fueran necesarios.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0918e444-c8ea-40a5-8fbe-d82c939b4b17_1536x1024.png)
+![](./img-b8aeb6a4a3.jpg)
 
 _Sala de Guerra_
 

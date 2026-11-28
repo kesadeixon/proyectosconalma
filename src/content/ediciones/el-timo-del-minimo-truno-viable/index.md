@@ -4,6 +4,7 @@ emoji: "💩"
 subtitulo: "No uses el MVP como excusa"
 fecha: 2026-03-13T07:01:43.482Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-timo-del-minimo-truno-viable"
+portada: "./portada.jpg"
 ---
 Os voy a contar un secreto: Hay una mentira que nos repetimos en la industria tecnológica para poder dormir por las noches. Ya veréis como os suena…
 
@@ -17,7 +18,7 @@ Y de repente, como si hubieran regalado una sobredosis de incienso, todos asient
 
 **No, perdona, siento romperte el mantra, pero eso no es un MVP. Eso es un MTV: un Mínimo Truño Viable.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ca8cd0f9-8b5e-446a-a6cf-269fccf34b74_1024x1024.jpeg)
+![](./img-42b843b6d9.jpg)
 
 Hemos pervertido tanto el concepto de _[Eric Ries](https://www.planetadelibros.com/autor/eric-ries/000027814)_ que hemos pasado de “la versión más pequeña que nos permite aprender” a “la basura que hemos conseguido terminar antes del viernes porque no dábamos para más”. Suena duro, pero es la cruda realidad 😔.
 
@@ -43,7 +44,7 @@ Un cupcake es pequeño, sí, pero es barato de hacer. No tiene tres pisos ni fue
 
 Si el usuario se come el cupcake y le gusta, entonces (y solo entonces) inviertes en hacer la tarta de tres pisos. Pero el cupcake tiene que estar bueno desde el primer bocado.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3ff785dd-ec4b-4942-a791-c7ad377e48e8_784x1168.jpeg)
+![](./img-833bc9e3ba.jpg)
 
 **😳 La “V” es de Viable, no de Vergüenza**
 

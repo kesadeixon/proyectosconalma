@@ -4,10 +4,11 @@ emoji: "🚀"
 subtitulo: "No confundir con la película de Di Caprio"
 fecha: 2025-06-06T13:02:57.172Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/inception"
+portada: "./portada.jpg"
 ---
 A ver si te suena esta película…
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8e855d7e-7c98-4ead-aa2a-5068ebac34d1_2048x2048.jpeg)
+![](./img-75ea1aad7a.jpg)
 
 Marta me llama un lunes a primera hora para decirme que me quiere encargar un proyecto.  
 No me queda del todo claro qué hay que hacer, pero sí que hay mucha prisa.  
@@ -23,7 +24,7 @@ Empiezas a mover el cotarro. Reuniones. Diálogos. PowerPoints. Reuniones que so
 
 Y yo me quedo con cara de:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4267cd85-d7d5-40c9-bf71-996432cf21f9_356x200.gif)
+![](./img-213b4f66b6.gif)
 
 ¿Te es familiar esta situación? Pues tranquilo, la culpa no es tuya, ni mía, ni de Marta, ni del becario. Es del pecado original del mundo de los proyectos:
 
@@ -39,7 +40,7 @@ Una dinámica que, bien hecha, te ahorra semanas de trabajo basura, decisiones c
 
 ¿Y esto de donde sale? Pues de un libro muy famoso dentro de la comunidad Agile que se llama **The Agile Samurai - How Agile Masters Deliver Great Software**, de _Jonathan Rasmusson_.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/df45803f-45f9-42f2-87a4-01f3d4ccbf2a_417x500.webp)
+![](./img-28fbdf5fb4.jpg)
 
 _Lo tienes en Amazon, cómo no_
 

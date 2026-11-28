@@ -4,10 +4,11 @@ emoji: "🤺"
 subtitulo: "Y no morir en el intento"
 fecha: 2025-08-08T13:02:26.402Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/esquivar-la-mediocridad"
+portada: "./portada.jpg"
 ---
 Para quien no lo conozca, **[Xavier Marcet](https://xaviermarcet.com/)** es una de mi grandes referencias dentro del mundo empresarial. Sus artículos en La Vanguardia son siempre de obligada lectura, pero sus libros también. Y mi favorito es precisamente el que hace referencia al título de este post, **Esquivar la Mediocridad**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7ba71879-846a-4d94-b14c-9fafbfcd61af_1024x1024.png)
+![](./img-ccc7cd44a8.jpg)
 
 No estamos hablando del típico libro de management que huele a PowerPoint rancio y a consultor engominado de postureo. Nada de eso. “Esquivar la Mediocridad” es una especie de _destilado premium_ de años de rodaje de Xavier Marcet —consultor estratégico de esos que bajan al barro con elegancia— tras cientos de reuniones, entrevistas y sesiones de esas en las que se cuece la vida real de las empresas y universidades.
 
@@ -19,13 +20,13 @@ Desde la innovación hasta la cultura corporativa, pasando por la complejidad y 
 
 Y si te preguntas si este libro tiene pinta de manual académico… para nada. Es más bien un collage bien armado de artículos, posts y reflexiones que su autor ha ido soltando por el mundo, y que ahora vienen juntitas, peinadas y listas para iluminarte el lunes.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6d6ed2a4-1053-47cc-b083-4e13c87b18b2_795x1200.png)
+![](./img-b3cc57b398.jpg)
 
 En resumen: si estás cansado de ver cómo tu organización se desliza suavecito hacia el país de la mediocridad, este libro es como un buen café fuerte: directo, necesario y sin azúcar.
 
 ¿Y por qué me viene este libro a mi memoria, precisamente ahora? Pues, aparte de que estamos en meses de verano, esa época en la que (por fin) sacamos tiempo para esas lecturas que hemos ido aparcando todo el año, supongo que también se debe a que estoy cerrando una etapa de mi vida en la que me ha sido imposible esquivar la mediocridad. Bueno, sí ha sido posible, porque la etapa se va a cerrar, y empezará otra, con aprendizajes fresquitos en la mochila y nuevas herramientas para seguir creciendo… y esquivando 😜
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b37360c1-fd1b-44f7-be09-1954f0a7a387_1024x1536.png)
+![](./img-97875e1d9f.jpg)
 
 ---
 

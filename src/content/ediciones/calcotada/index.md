@@ -4,6 +4,7 @@ emoji: "🥬"
 subtitulo: "Un buen ejemplo de proyecto recurrente"
 fecha: 2025-02-21T14:03:15.799Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/calcotada"
+portada: "./portada.jpg"
 ---
 Hay proyectos que duran meses e incluso años. Otros, en apenas una semana, pueden planificarse, organizarse y ejecutarse con resultados increíbles… o convertirse en un desastre absoluto. Y algunos se repiten una y otra vez, como un ritual.
 
@@ -21,7 +22,7 @@ El calçot es una cebolla blanca de una tipología concreta (la más habitual es
 
 Vamos, que la gracia de los calçots es cocinarlos a la brasa, pero de una forma muy determinada, ya que se hacen “a la llama”, con el suficiente cuidado para no quemarlos del todo, y según se van haciendo se van enrollando en papel de periódico y almacenando para que no pierdan el calor.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/29e345aa-3cfe-40be-a8da-6bea017ab880_1200x970.jpeg)
+![](./img-c73ca64e05.jpg)
 
 Una vez se han hecho todos, se ponen encima de la mesa para ir consumiéndolos de una forma muy particular, pues hay que quitarle la parte “quemada” para comer la parte interior (puedes ver cómo se pelan y se comen los calçots [en este video](https://www.youtube.com/watch?v=-CEpc3fpT14)), mojándola en la salsa romesco, que es el gran invitado a esta fiesta, y que bajo mi punto de vista es lo que realmente está bueno.
 
@@ -61,7 +62,7 @@ Para la preparación del evento, lo habitual es realizar un reparto de las tarea
 
 Volviendo al símil de la barbacoa, habrá personas que se encarguen de la compra de las bebidas, de la carne, los aperitivos, el pan, sillas, mesas, hielo,… y un largo etcétera.
 
-![checklist calçotada](https://substack-post-media.s3.amazonaws.com/public/images/83163ca2-f833-4761-9cf6-f9acbf68b4c8_828x894.jpeg)
+![checklist calçotada](./img-2001fff9b5.jpg)
 
 _No necesitamos un JIRA, con un simple checklist en whatsapp podemos tirar_
 
@@ -79,7 +80,7 @@ En este punto acostumbran a ser importantes las personas encargadas de la bebida
 
 En cuanto a la preparación del fuego 🔥🔥🔥 (o de “la chasca” como decimos en mi familia) no se tiene tanta prisa como en el caso de una barbacoa. El motivo es debido a que es muy habitual hacer primero los calçots, y según se van haciendo envolverlos en papel de periódico y guardarlos en una caja de cartón para que no pierdan el calor, y mientras se consume rápidamente la leña fina, ir quemando los troncos más gordos para preparar brasas para hacer la carne.
 
-![preparación de los calçots](https://substack-post-media.s3.amazonaws.com/public/images/0de6a706-ad89-4ec8-b210-4ad13a7f9f4c_2000x1500.jpeg)
+![preparación de los calçots](./img-6aef6bd34e.jpg)
 
 _Un experto en preparación de calçots_
 
@@ -95,7 +96,7 @@ Y todo ello maridado con un buen vino 🍷, si puede ser en porrón o en bota, m
 
 Sí, es un ritual que incita a la risa, a la camaradería, y también a las bromas ¡disfrútalo!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/45ef2dfc-2d1c-4bdf-b751-1ceae74cfc98_1697x700.jpeg)
+![](./img-ad03fd05c1.jpg)
 
 _Donde hay calçots hay alegría. Fuente: https://www.esplac.cat_
 

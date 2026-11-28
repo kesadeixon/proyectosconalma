@@ -4,6 +4,7 @@ emoji: "🐊"
 subtitulo: "O Agile VS Cascada pero no me he podido resistir 😁"
 fecha: 2025-04-11T13:03:54.368Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/alien-vs-predator"
+portada: "./portada.jpg"
 ---
 El año que viene se cumplirán **25 años del Manifiesto Ágil** y del arranque de la “moda de la agilidad”.  
 (¡Un cuarto de siglo ya! Y parece que fue ayer cuando nos aprendimos los principios con lágrimas en los ojos y post-its en la mano…).
@@ -19,7 +20,7 @@ Pero nada más lejos de la realidad.
 
 Eso sí: **la agilidad no es mágica**. No es un botecito de unicornio líquido que se le echa a un proyecto y ¡pum! todo fluye. Tampoco significa que las metodologías tradicionales sean el demonio. Cada cosa tiene su momento.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d1931001-0025-423b-b6b3-62ac5265ad25_1024x1536.png)
+![](./img-01b08dcb11.jpg)
 
 La Agilidad es **una mentalidad**, no una receta de cocina. Parte de la idea de que el cambio no es la excepción, sino el pan de cada día en el mundo empresarial. Así que, en vez de pelearte con él, **mejor te haces amigo suyo**, lo abrazas con ciclos cortos, valor entregado cuanto antes y mucha inspección.
 
@@ -110,7 +111,7 @@ Puedes tener un enfoque ágil con más o menos Scrum, más o menos sprints, o in
 
 ¿Y tú? ¿Cómo decides qué enfoque utilizar en tus proyectos?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e70443b8-5062-4b41-a57f-7b88c5bc4652_1024x1536.png)
+![](./img-5a0efc4578.jpg)
 
 ---
 

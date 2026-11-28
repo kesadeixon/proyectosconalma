@@ -4,6 +4,7 @@ emoji: "🤝"
 subtitulo: "Cuando estrategia y tecnología viajan en coches distintos"
 fecha: 2025-11-28T07:01:14.898Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/de-mercenarios-digitales-a-socios"
+portada: "./portada.jpg"
 ---
 La semana pasada, en plena **“Maratón de Panolis”**, os avisé de que hoy venía cambio de tercio. Y cumplo: en esta edición me aparto un poco del foco y le cedo el teclado a **José Luis Ruiz**, uno de los CIO más reconocidos de este país.  
 Él viene a hablar de algo que muchos habéis sufrido, o que quizá hayáis promovido 🙄. Yo, por una vez, me limito a darle al botón de enviar y disfrutarla como uno más.
@@ -28,7 +29,7 @@ Ambas frases tienen algo en común: ven a los equipos de tecnología como ejecut
 
 Porque los profesionales de tecnología no solo saben programar o configurar sistemas. Conocen el negocio, entienden las funcionalidades, dominan los procesos y tienen una habilidad especial para resolver problemas complejos. Pero para que eso ocurra, hay que confiar en ellos. Hay que invitarles al viaje, no solo al sprint final.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b2029bf1-9f00-49c7-9774-fb20cdedc3ec_784x1168.png)
+![](./img-66b0ead8c7.jpg)
 
 _¡No te pago por pensar!_
 
@@ -36,13 +37,13 @@ Y no es solo una cuestión de respeto profesional. Es una cuestión de eficienci
 
 Si aún trabajas en un sitio donde te dicen cosas como estas y te queda claro que es necesario cambiar esta dinámica, no… no te recomiendo que salgas corriendo al departamento de RRHH para que incluyan a los ingenieros en los planes de diversidad e inclusión. No están para eso 😉
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/92c197f2-3717-44ea-b631-7151a8b92d37_1352x1280.png)
+![](./img-cc883209b3.jpg)
 
 _¡Ay señor! Llévame pronto…_
 
 Lo que sí te recomiendo es el libro _Transformed_, de Marty Cagan. Una guía práctica para construir equipos de producto empoderados, donde negocio y tecnología trabajan juntos, con foco en impacto real (sí, en los OKRs) y no en tareas aisladas. Equipos que no se encasillan en un rol, sino que se respetan por lo que aportan.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f3dfb660-01cd-46c3-a212-ccbf6b59787f_524x712.jpeg)
+![](./img-dc96945305.jpg)
 
 _Transformed, de Marty Cagan_
 

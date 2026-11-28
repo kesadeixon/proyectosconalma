@@ -4,6 +4,7 @@ emoji: "☺️"
 subtitulo: "Dices tú de mili..."
 fecha: 2025-03-28T14:00:00.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-equipo-nostalgia"
+portada: "./portada.jpg"
 ---
 **¿Te gustaría volver a trabajar con antiguos compañeros de equipo?** Raro sería que dijeras que no...
 
@@ -15,7 +16,7 @@ Ahora bien, ¿es esto algo exclusivo de quienes tienen responsabilidad o los med
 
 Porque, aunque suene crudo, **tendemos a recordar sólo lo bueno**. Nos olvidamos de las discusiones, de los malentendidos y de aquel tic nervioso que nos sacaba de quicio. Así somos los humanos, preferimos lo conocido, incluso con sus defectos, antes que enfrentarnos a la incertidumbre de alguien nuevo.
 
-![El equipo nostalgia](https://substack-post-media.s3.amazonaws.com/public/images/bb7112be-9414-466e-9634-6c9fefc889cd_1080x607.jpeg)
+![El equipo nostalgia](./img-0cc039a948.jpg)
 
 _El equipo nostalgia_
 
@@ -23,7 +24,7 @@ _El equipo nostalgia_
 
 Para entender mejor por qué ocurre esto, vale la pena repasar el clásico modelo de desarrollo de equipos de **Bruce Tuckman**, creado en 1965, en plena era yé-yé y justo antes del desmadre de Woodstock.
 
-![Etapas del modelo de Tuckman](https://substack-post-media.s3.amazonaws.com/public/images/0c9dc743-3e00-4041-a3a5-7945f317af5e_1279x846.png)
+![Etapas del modelo de Tuckman](./img-d1710f2d3c.png)
 
 _Etapas del modelo de Tuckman_
 

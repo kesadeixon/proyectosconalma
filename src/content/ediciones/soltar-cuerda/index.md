@@ -17,7 +17,7 @@ Voy a hablar de otra situación, igual de común, pero de la que se habla menos:
 Ojo, tampoco estoy diciendo que lo mejor sea lanzarte al ruedo desde el minuto uno, sin red ni casco.  
 Ni tanto, ni tan calvo.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cb3473ac-6f7d-4373-9ace-6dd9691b40e9_1024x1536.png)
+![](./img-499cb5fc3c.jpg)
 
 En los últimos años he vivido un par de experiencias de este tipo, y voy a contar una de ellas.
 

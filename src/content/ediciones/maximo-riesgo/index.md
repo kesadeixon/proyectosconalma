@@ -4,6 +4,7 @@ emoji: "🚨"
 subtitulo: "Cómo sobrevivir a sponsors kamikaze"
 fecha: 2025-09-05T13:02:58.179Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/maximo-riesgo"
+portada: "./portada.jpg"
 ---
 Hace tres años recibo una llamada de una multinacional, de esas que huelen a pólvora antes de descolgar:
 
@@ -16,7 +17,7 @@ Pero bueno, aceptamos pulpo como animal de compañía. Total, ¿qué podía sali
 
 Acompañadme, porque esto es **“Máximo Riesgo”**, y no hablo de la peli de Stallone…
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/508340a4-a4a6-4144-85c1-c80438526d99_1024x1536.png)
+![](./img-0586832342.jpg)
 
 _Esto es “Máximo Riesgo” y no lo de tus películas_
 
@@ -80,7 +81,7 @@ Un CRM sin requisitos y con fecha de tres semanas es como casarte en Las Vegas c
 
 La gestión de riesgos no es un papel para el cajón: es la única forma de que todos los implicados entiendan que, o remamos juntos con foco y límites claros, o aquello acababa en _“CRM estándar con divorcio exprés”_. Que al final es lo que pasó 🤕.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/013d97aa-c9c4-4a23-b2e2-d1345540bebf_1024x1536.png)
+![](./img-9dc0466ce1.jpg)
 
 _¡Ay Sylvester…!_
 

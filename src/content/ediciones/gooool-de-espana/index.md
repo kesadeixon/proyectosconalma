@@ -4,6 +4,7 @@ emoji: "🇪🇸"
 subtitulo: "El deporte nacional que no se juega en pantalones cortos"
 fecha: 2026-07-03T06:01:18.497Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/gooool-de-espana"
+portada: "./portada.jpg"
 ---
 Supongo que en estas semanas toca ser un poco futbolero. Es por ello que vamos a hablar de goles, pero no de los habituales, sino de los corporativos.
 
@@ -14,7 +15,7 @@ Imagina, un día cualquiera de esta semana, 11:30 de la mañana. Sala de reunion
 - Tú, desde la esquina de la mesa, sonríes y asientes.
 - **Acaban de meterte un gol por la escuadra y ni siquiera has tocado el balón.** 🥅
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f11c2068-140e-43a4-b111-b30a526d0d27_1448x1086.png)
+![](./img-7bf96ccf81.jpg)
 
 Hay un deporte en este país que se practica en todas las oficinas, no sale en ningún convenio colectivo y en el que no hace falta llevar espinilleras. Se llama **política corporativa** 🏢. Se juega en los pasillos, en los cafés de máquina y en las llamadas esas de Teams que empiezan con ese típico mensaje de “¿tienes cinco minutos?”. Y el marcador, por supuesto, nunca aparece en Jira.
 
@@ -36,7 +37,7 @@ En ninguno de estos goles chutaste tú. Pero estabas en el campo. Viste venir la
 
 He visto proyectos brillantes, gestionados de manual, irse por el sumidero porque su sponsor perdió una pelea de despachos. Y he visto auténticos bodrios sobrevivir años porque tenían al padrino adecuado protegiéndolos como a su primogénito. El mundo no es justo. Las empresas no son hojas de cálculo perfectas ni meritocracias absolutas. Son ecosistemas donde el trabajo bien hecho importa, sí, pero **importa mucho más quién te cubre las espaldas cuando vienen mal dadas.** 🛡️
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1deb041b-2dee-4dba-a63f-c88c7c6c2463_480x264.gif)
+![](./img-9dc48dc3da.gif)
 
 Tranquilidad, que no te estoy pidiendo que te conviertas en Maquiavelo ni que vendas tu alma al diablo por un bonus 😈. Estar en el ajo no significa ser un trepa. Significa entender el terreno de juego. Se puede jugar sin mancharse demasiado si aplicas un par de reglas básicas que he aprendido a base de tropezones.
 

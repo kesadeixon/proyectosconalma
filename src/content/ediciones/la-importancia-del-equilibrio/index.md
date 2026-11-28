@@ -4,6 +4,7 @@ emoji: "🧘"
 subtitulo: "Aunque sepamos que caerse es parte del proceso"
 fecha: 2025-04-04T13:03:18.555Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/la-importancia-del-equilibrio"
+portada: "./portada.jpg"
 ---
 Dicen aquello de “Trabaja duro a tus 20, construye a tus 30 y disfruta a tus 40...”
 
@@ -11,7 +12,7 @@ Pues qué queréis que os diga, yo voy camino de los 50 y disfrutar, lo que es d
 
 Uno de esos aprendizajes, y probablemente el más importante, es el concepto del **equilibrio**. Pero no entendido como un mantra zen ni como un ideal inalcanzable, sino como una necesidad real y práctica para estar bien en todos los aspectos de la vida.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b0e673d2-1730-4b7f-a1cd-dd7958fcab56_1024x1536.png)
+![](./img-29b9625299.jpg)
 
 Hace años, solía pensar que lo mejor que podía hacer por mi vida profesional era entregarme en cuerpo y alma. Trabajaba horas extra, decía que sí a todo, me cargaba con más responsabilidades de las que podía asumir y, al final, acababa agotado. Pero lo más curioso es que, cuanto más tiempo le dedicaba al trabajo, peor me sentía también en lo personal. No tenía energía ni paciencia para mi familia, llegaba tarde a los planes con amigos (si es que llegaba), y, cuando por fin tenía un rato libre, lo único que quería hacer era desconectar el cerebro viendo cualquier cosa en la tele.
 
@@ -28,7 +29,7 @@ Fue entonces cuando conocí el concepto de **ikigai**, esa filosofía japonesa q
 ✔️ Lo que el mundo necesita 🌎 (o al menos, algo que aporte valor a otros).  
 ✔️ Por lo que te pueden pagar 💰.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c193d821-88d7-4981-a20f-b20edbc929a4_1600x1542.png)
+![](./img-3632826aef.jpg)
 
 Cuando estos cuatro factores están alineados, encuentras una razón profunda para levantarte cada mañana con energía. Y lo que descubrí en mi propio proceso de búsqueda de equilibrio es que muchas veces no es que el trabajo esté mal o que la vida personal sea un caos, sino que nos hemos alejado de nuestro _ikigai_.
 

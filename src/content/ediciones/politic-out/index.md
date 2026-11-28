@@ -7,7 +7,7 @@ urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/politic-out"
 ---
 ¿Os imagináis que existiera un proyecto de país?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/209e0540-7536-4a4c-915f-c5f76a8ce5c8_2048x2048.png)
+![](./img-5d806043dd.jpg)
 
 _Pero un proyecto de todo el país, no de unas zonas sí y otras no_
 
@@ -43,7 +43,7 @@ Hablo de transparencia real: comunicar avances, problemas, decisiones. Informar,
 Aquí podemos hacer un libro entero. Desde corrupción, hasta cambios de rumbo por intereses cortoplacistas, pasando por catástrofes naturales y sabotajes varios.  
 Pero si los identificamos desde el principio, podemos mitigarlos. Planes de contingencia, matrices de riesgos, responsables de seguimiento,… (¿suena a ciencia ficción?). Y no, no hace falta construir más cárceles... aunque lo de restaurar los trabajos forzados quizá no vendría mal.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6cb5ec95-bc8d-48b0-88df-c4fbada2fff4_2048x2048.png)
+![](./img-c8e232f243.jpg)
 
 _Cualquier parecido con la realidad…_
 
@@ -70,7 +70,7 @@ Y oye… que a veces me da por salivar.
 
 Porque al final, gestionar un país no es tan diferente a gestionar cualquier proyecto que realmente importe: necesitas visión, método, y sobre todo, no olvidar nunca por qué y para quién lo haces.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b432dc40-22ef-4f93-9a4b-41f26a8af9e6_1024x1536.png)
+![](./img-24528a1023.jpg)
 
 _Y me da por soñar—-_
 

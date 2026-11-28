@@ -13,7 +13,7 @@ Porque ha sido poner un pie en la oficina y sentir que caminaba hacia el pelotó
 
 **GLUPS.** A ver la que se ha liado. 🙀
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/77bcae96-3ab7-448c-8173-3fd92e8e6774_784x1168.jpeg)
+![](./img-1918ad93a3.jpg)
 
 _Glups…_
 
@@ -29,7 +29,7 @@ Efectivamente, uno de esos traspasos de septiembre era un informe trimestral que
 
 Resultado: amenaza de sanción y un informe que llega tarde.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/11093a37-0f39-427a-ae3a-fedd668d20aa_784x1168.jpeg)
+![](./img-be4ab10e7c.jpg)
 
 _¡Vas con retraso!_
 
@@ -48,7 +48,7 @@ Esto no quita que la primera semana de Serafín haya sido una pesadilla post-nav
 1.  El informe ya está presentado.
 2.  Serafín tiene la certeza de que su nuevo jefe es un cañón y van a hacer grandes cosas juntos.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/dcc251db-996e-4bf6-a39e-41e4bda0c954_784x1168.jpeg)
+![](./img-482afb763a.jpg)
 
 _La importancia de tener un buen jefe_
 

@@ -3,12 +3,13 @@ titulo: "Proyectos, proyectos, proyectos"
 subtitulo: "La vida es un proyecto (o mil)"
 fecha: 2024-12-31T11:58:14.470Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/coming-soon"
+portada: "./portada.jpg"
 ---
 Bienvenido/a,
 
 Esto es **Proyectos con Alma y Tecnología**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/dee023d4-c694-4042-ab00-5919078568dd_256x256.png)
+![](./img-45b62b34f6.jpg)
 
 ¿Te has parado a pensar cuántos proyectos tienes en marcha ahora mismo? No hablo solo del trabajo. Mudarte, escribir un libro, correr un maratón, lanzar un negocio, digitalizar una ONG… la vida es una sucesión infinita de proyectos, y aquí vamos a hablar de ellos.
 

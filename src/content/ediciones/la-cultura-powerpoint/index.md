@@ -4,6 +4,7 @@ emoji: "📊"
 subtitulo: "Mucho propósito. Poco permiso."
 fecha: 2026-03-06T07:02:41.328Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/la-cultura-powerpoint"
+portada: "./portada.jpg"
 ---
 Buenos días, soy José Antonio Quesada, y aquí está una nueva edición de **Proyectos con Alma y Tecnología**. Hoy toma el relevo [Óscar Morgado](https://www.linkedin.com/in/oscarmorgado/), profesional de la Gestión de Personas, con una trayectoria donde las ha visto de todos los colores. Y, como un servidor, un enamorado del deporte (valores como la copa de un pino incluidos).
 
@@ -39,7 +40,7 @@ En el backstage:
 
 Pero tranquilos. Tenemos fruta en la oficina.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/27abf555-bfd3-41f2-bd63-17fb6966927d_1369x691.png)
+![](./img-02fe6bc819.jpg)
 
 ---
 
@@ -109,7 +110,7 @@ Y aquí viene la frase que suele incomodar en los comités:
 
 Sí, RRHH puede facilitar, puede impulsar y puede proponer, pero si el poder no cambia incentivos ni comportamientos… la cultura es PowerPoint con presupuesto.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ab4f0553-cd8d-4ad0-862d-e8702ea5ff21_2754x1355.png)
+![](./img-480f300159.jpg)
 
 ---
 
@@ -172,7 +173,7 @@ Se van por exceso de incoherencia.
 - Hablas de confianza, pero controlas cada detalle.
 - Dices que las personas son lo primero… salvo en cierre de trimestre.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e6bed2a7-e332-4351-aaa2-f864d4abfc68_2726x1536.png)
+![](./img-caa2074637.jpg)
 
 ---
 

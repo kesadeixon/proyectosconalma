@@ -4,10 +4,11 @@ emoji: "📅"
 subtitulo: "Dame Fechas Quiero Fechas"
 fecha: 2025-03-07T14:03:16.989Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/fechas-fachas"
+portada: "./portada.jpg"
 ---
 No hay nada que calme más al ser humano que tener claridad sobre cuándo va a tener disponible lo que tanto tiempo lleva esperando.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/69b09239-e187-4d8b-8f9b-a6a7e09dc4f6_960x1177.jpeg)
+![](./img-6646c5e588.jpg)
 
 _¿Y mis feeeeechaaaaaas?_
 
@@ -23,7 +24,7 @@ A lo largo de mi carrera profesional, he vivido ese momento cientos de veces: ap
 
 Peroooo… vamos a ver, ¿me dejas al menos consultar la bola de cristal? 🤕
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/534532a7-c0c3-412d-8469-e25cf93da4a0_446x402.png)
+![](./img-2dc01c7a53.jpg)
 
 _Dime fechas…_
 
@@ -45,7 +46,7 @@ Pero simplifiquemos. Supongamos que este equipo solo da servicio al área petici
 
 Con esta foto, es fácil caer en la tentación de jugar al Tetris con los entregables: _“Si retrasamos el 1, si cancelamos el 5, si posponemos el 4, si reforzamos el equipo, bla bla bla”._
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bb5817e8-7e0e-4b91-9d49-a836a9d9b86b_220x391.gif)
+![](./img-dc6f6f3a94.gif)
 
 _Si movemos la 4, adelantamos la 3, retrasamos la 5… 🤢_
 

@@ -4,6 +4,7 @@ emoji: "🪑"
 subtitulo: "Lo que desaparece cuando se va el mejor del equipo"
 fecha: 2026-05-22T06:01:20.727Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/la-silla-vacia"
+portada: "./portada.jpg"
 ---
 Hay un momento en la gestión de proyectos que no te van a enseñar en ningún curso, ni en un ninguna certificación de gestión de proyectos. No tiene nombre bonito ni _framework_ asociado. No es un riesgo que nadie pinte en rojo en la matriz, aunque todo el mundo sabe que puede pasar.
 
@@ -13,7 +14,7 @@ Es el momento en el que alguien del equipo te mira con cara de circunstancias, t
 > 
 > Y no se va cualquiera. Se va el que sabe 🧠
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c36ca53e-7af9-497b-939e-02feeb6c3ec2_1024x1024.jpeg)
+![](./img-9767a71c14.jpg)
 
 Ojalá pudiera decir que recuerdo “aquella vez” como una anécdota aislada, pero la realidad es que esta película la he visto unas cuantas veces. Por rememorar una cicatriz que aún me escuece, hablemos de Joaquín.
 
@@ -41,7 +42,7 @@ Todo eso vivía en su cabeza. Y se fue con él.
 
 El proyecto no perdió un “recurso” (ufff lo que odio esa palabra). Perdió su memoria operativa. 💾
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4a4675c3-bdff-419c-aff9-c7a991eab0b1_2816x1536.png)
+![](./img-8a98270c77.jpg)
 
 #### **¿Y ahora qué? 🤷‍♂️**
 

@@ -11,7 +11,7 @@ Pero entonces, llega **“el día después”**:
 
 Resulta que el caballero, una vez guardada la espada, **es un tipo insoportable**. Se queja de que el wifi del castillo es lento, trata a los campesinos como si fueran analfabetos funcionales y le dice a la princesa que, en realidad, se salvó ella sola por pura suerte, porque su “metodología de rescate” fue lo único que funcionó. Al cabo de tres días, el pueblo entero está mirando al monte con nostalgia, pensando: _“Oye, pues el dragón, al menos, solo echaba fuego de vez en cuando y no te corregía los correos con condescendencia”_. 🐉
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1bd902c8-5bed-4561-b1da-c943d8860b3b_359x446.jpeg)
+![](./img-e01e1af49e.jpg)
 
 Esto, que suena a cuento de humor negro, es el pan de cada día en el mundo de la tecnología y los proyectos.
 
@@ -41,7 +41,7 @@ Pero la realidad es tozuda: **las** _**hard skills**_ **te sirven para matar al 
 
 Un experto que no sabe trabajar en equipo no es un activo, e**s un cuello de botella con ego**. El talento individual que destruye la moral del grupo tiene un retorno de inversión negativo. Al final, lo que te ahorras en tiempo de ejecución lo acabas pagando en rotación de personal, bajas por estrés y un clima laboral que ni el mejor producto del mundo puede compensar.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/da37ceef-fbee-4124-9fda-0f7af7f2d9f7_1448x1086.png)
+![](./img-a92fec05c2.jpg)
 
 Para este Sant Jordi, mi recomendación es que miremos bien qué estamos comprando. A veces nos venden un rosal precioso y lo que nos llega es **un capullo que no solo no va a florecer, sino que pincha** a todo el que intenta acercarse.
 

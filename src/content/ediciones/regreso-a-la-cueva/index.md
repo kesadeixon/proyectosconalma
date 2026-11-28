@@ -65,7 +65,7 @@ Ni siquiera os planteáis meteros en una sala juntos porque —¡oh, sorpresa!�
 
 Y encima las oficinas están diseñadas como si fuéramos **gallinas ponedoras**: todos pegaditos, hablando a la vez, con más ruido que una jaula de grillos con megafonía.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a530f038-da12-4722-8f56-f2daa8b458fc_1024x1024.png)
+![](./img-5e4d9b961c.jpg)
 
 Queríamos eliminar los silos… y nos hemos montado un gallinero.
 
@@ -81,7 +81,7 @@ Entonces tiras de lo cómodo: _“¡Todos a la oficina, que así los tengo contr
 Porque el que quiere escaquearse, lo hace **en casa y en la oficina**.  
 ¿O es que antes no había escaqueados? ¿En serio?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/37dd4ab9-31bf-489b-bcbe-5eabd1127ded_1536x1024.png)
+![](./img-9d50a08d3c.jpg)
 
 > Así que, seas director general, jefe intermedio o currante de a pie, tenlo claro:  
 > **El problema no es el remoto. Tampoco el presencial.**  

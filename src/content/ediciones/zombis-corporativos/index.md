@@ -15,7 +15,7 @@ Alguien abre el PowerPoint del Comité de Dirección, pasa la diapositiva del po
 
 No son proyectos fracasados. Eso, al menos, tiene nombre y solución. Son proyectos que no terminan de morir, que nadie tiene el valor de enterrar, que consumen presupuesto, tiempo de equipo y energía mental con la misma eficiencia con la que un aparato de aire acondicionado averiado consume luz: sin parar, sin resultado y haciendo un ruido de fondo que ya nadie escucha.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/eab7600c-d70b-4b39-b6bd-3891d8f055d9_1024x1024.jpeg)
+![](./img-b0999fb048.jpg)
 
 ### Acto I: Santiago tiene un problema
 
@@ -39,7 +39,7 @@ No se convoca por varias razones, y todas tienen que ver con la política y ning
 
 Santiago lo había visto todo antes, pero nunca tan de cerca.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4fd539d7-6992-4d91-b072-66adf50ead6d_1024x1024.jpeg)
+![](./img-47082e0a46.jpg)
 
 ### Acto III: El coste de lo que no se decide
 
@@ -81,7 +81,7 @@ Al final, Fénix se canceló. No en el Comité de Dirección, eso habría sido d
 
 Los doscientos mil euros ejecutados no volvieron. Pero los otros doscientos mil se redirigieron al proyecto de automatización. Que salió bien. Esa es la otra historia. La que casi nunca se cuenta. De la que debería sacarse pecho.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c1ba3132-b1ff-4a72-aeef-b3e7722c674e_1024x1024.jpeg)
+![](./img-365f2136c2.jpg)
 
 Y los zombis corporativos siguen ahí, en casi todos los portfolios de casi todas las empresas grandes que conoces. Caminando. Consumiendo. Esperando que alguien tenga el valor que Rodrigo no tuvo, o la paciencia estratégica que sí tuvo Santiago.
 

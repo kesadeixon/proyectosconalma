@@ -4,6 +4,7 @@ emoji: "🚩"
 subtitulo: "(pero me da miedo decírtelo)"
 fecha: 2026-03-27T07:00:53.090Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/houston-tenemos-un-problema"
+portada: "./portada.jpg"
 ---
 Imagínate la escena. Apolo 13. Un tanque de oxígeno revienta a 300.000 kilómetros de la Tierra. Las alarmas empiezan a pitar, las luces rojas parpadean en el cuadro de mandos y el frío empieza a calar hasta los huesos.
 
@@ -17,7 +18,7 @@ Suena ridículo, ¿verdad? Nadie en su sano juicio ocultaría una explosión en 
 
 Sin embargo, **esto es exactamente lo que pasa en tu empresa todos los lunes.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/baf0c746-655c-4073-bd2f-a78a884085e6_1024x1024.jpeg)
+![](./img-12f6794d02.jpg)
 
 _¿Dónde está la bolita?_
 
@@ -54,7 +55,7 @@ Si quieres que tu equipo te diga “Houston, tenemos un problema” a tiempo par
 3.  **Pregunta “¿Qué ha pasado?” o “¿Cómo lo arreglamos?” no “¿Quién ha sido?”:** Ante el desastre, no busques al culpable (eso para la autopsia). Busca la solución. Dile a tu equipo: _“¿Qué necesitas para arreglar esto?”_.
 4.  **Sé el primero en enseñar tus heridas**. Si quieres que tu equipo sea honesto con sus fallos, predica con el ejemplo, y empieza tú confesando en qué la has pifiado recientemente. **La vulnerabilidad de quien lidera es el pegamento más fuerte para un equipo.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/764bb774-c065-48a5-9dab-7dde3345ab2e_1024x1024.jpeg)
+![](./img-a6674e83b8.jpg)
 
 _El papel del líder es clave_
 

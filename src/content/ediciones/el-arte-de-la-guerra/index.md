@@ -4,10 +4,11 @@ emoji: "💣"
 subtitulo: "Y de la gestión de proyectos sin perder la cabeza"
 fecha: 2025-06-13T13:02:10.817Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-arte-de-la-guerra"
+portada: "./portada.jpg"
 ---
 Hay un libro que desde hace varios años me releo todos los veranos, como quien se ve _Los Goonies_ por trigésima vez porque sabe que siempre va a disfrutar (aunque en este caso, en lugar de aventuras infantiles, te deja reflexionando sobre estrategia, liderazgo y lo mal que comes en época de entregas).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d41073e5-e37f-4806-862e-e8473071bb60_2048x2048.jpeg)
+![](./img-7a0fbaa33b.jpg)
 
 Ese libro es _**El arte de la guerra**_, de **Sun Tzu**. Y no, no es solo para generales con coleta o fans de los samuráis. Este señor ya en el siglo V a.C. tenía más claro cómo llevar un proyecto que muchos gurús modernos con podcast y taza motivacional.
 
@@ -25,7 +26,7 @@ Sun Tzu era muy de previsión. Para él, la victoria se cocinaba antes de sacar 
 - **Evalúa el terreno**: ¿Tu equipo está motivado o más quemado que el hornillo de un camping? ¿Hay clima político o solo tormentas? Mira bien antes de lanzarte a esa reunión de planning.
 - **No lo dejes todo a la suerte**: Porque “con fe y esperanza” no se construye un roadmap.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/17eeb14c-b3b1-4046-a31e-1f70860e7e14_1536x1024.png)
+![](./img-41467b2307.jpg)
 
 ---
 
@@ -56,7 +57,7 @@ Sun Tzu no era de perder el tiempo. Si veías la oportunidad, había que ir a po
 - **Golpea cuando no lo esperan**: Presenta la idea justo cuando el jefe está contento porque ganó su equipo de fútbol.
 - **La ventana se cierra rápido**: Si lo ves claro, actúa. Que no se te escape la oportunidad por “lo reviso mañana”.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/30a046b1-eacc-4f3b-b59f-9571e22551bc_1536x1024.png)
+![](./img-7e8f5338bc.jpg)
 
 ---
 

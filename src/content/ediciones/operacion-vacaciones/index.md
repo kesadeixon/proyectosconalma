@@ -8,7 +8,7 @@ urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/operacion-vacac
 Estamos en _la semana de vacaciones_ por excelencia. Ese momento en el que medio país está fuera de la oficina, representado por la fecha estrella: 15 de agosto.  
 **Las vacaciones son el “proyecto” más esperado del año**… pero llegar hasta ahí no siempre es un paseo por la playa. No hablo solo del trabajo previo, sino de toda la logística que hay detrás.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9e423c7b-59bf-476c-bcde-fc2aff036068_1024x1536.png)
+![](./img-b3d373568b.jpg)
 
 Este año, os cuento cómo hemos organizado las nuestras: familia de cuatro (mi mujer, dos niños de 12 y 4 años, y yo como director del proyecto). Y cómo no, lo voy a hacer apoyándome en **las clásicas áreas de conocimiento de la gestión de proyectos**.
 
@@ -65,7 +65,7 @@ Por supuesto que los principales son mi mujer y mis hijos, y yo mismo 😎. Pero
 
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e1671e6a-63bb-4950-a2f1-1f95aa039a7f_1024x1024.png)
+![](./img-9f0e1ea17c.jpg)
 
 Al final, unas vacaciones son como un buen proyecto: planificas todo… y luego la realidad aparece.
 

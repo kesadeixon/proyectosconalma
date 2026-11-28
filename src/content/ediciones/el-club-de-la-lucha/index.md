@@ -4,10 +4,11 @@ emoji: "🤼‍♂️"
 subtitulo: "La primera regla del club de los marrones"
 fecha: 2026-04-17T06:01:49.103Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-club-de-la-lucha"
+portada: "./portada.jpg"
 ---
 Son las nueve y cuarto de la mañana. Llevo tres cafés, dos hilos de Slack que ya huelen a incendio y la sensación de que el día me ha pasado por encima antes de empezar. Me miro en el reflejo de la pantalla apagada y parezco un extra de _The Walking Dead_.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b1e94b04-d36d-4759-9493-574b74ddb1ea_560x372.jpeg)
+![](./img-9526b8e948.jpg)
 
 Estoy, perdonadme la expresión, **hasta las pelotas**.
 
@@ -21,7 +22,7 @@ _Tyler Durden_ decía aquello de que **la primera regla del Club de la Lucha era
 
 En gestión de proyectos, mi regla sagrada es otra: **lo que se suelta en el barro, se queda en el barro.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/41f42aa0-2365-48f0-94e6-ebf0cacb38fd_916x464.png)
+![](./img-d0d9d7a33e.jpg)
 
 Ayer, Javi, uno de mis programadores, soltó la bomba: _“Ayer la lie parda con la migración. Me cargué pre-producción y hoy me toca remangarme para arreglarlo”_.
 
@@ -47,7 +48,7 @@ Al final, la transparencia no es un _check_ en una metodología ágil. La transp
 
 Porque **si no hay confianza, no hay equipo**. Solo hay gente esperando a que den las seis para salir corriendo. Y yo, sinceramente, ya tengo bastantes incendios como para encima tener que apagar los que provocamos por **no saber cerrar el pico cuando toca.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/680b8ea6-dcd6-4be4-bed7-2b382f0c60b2_894x502.png)
+![](./img-a796d940af.jpg)
 
 Gestionar proyectos no va de seguir a rajatabla “El libro de Rita” ni aplicar el tocho de Mike Cohn de cómo “Triunfar con Agile”. Va de saber cuándo hay que dejar el Excel a un lado para **escuchar lo que no se dice en voz alta**. Si no somos capaces de crear un entorno donde la gente pueda decir “la he cagado” sin miedo a que le caiga un piano en la cabeza, nos estamos engañando a nosotros mismos.
 
@@ -69,4 +70,4 @@ Lo de Albert con la relatividad nos viene al pelo para entender por qué una Dai
 
 Pero lo que más me mola del viejo Albert es que el tío era un hacha simplificando. Decía que si no sabes explicarle lo que haces a tu abuela, es que no tienes ni idea de lo que tienes entre manos. Y cuánta razón tenía. Hoy nos flipamos con el _framework_ de moda y los palabros en inglés para parecer más listos, cuando lo que realmente hace que un proyecto avance es que nos entendamos a la primera. Menos fórmulas magistrales y más sentido común. Si Einstein levantara la cabeza y viera la complejidad de algunos de nuestros tableros de Jira, se volvía a la tumba de cabeza (o nos sacaba la lengua otra vez, que para eso era un genio).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f60f3f8b-cbc5-4c3c-bc7b-ef9628a9dfb2_640x360.jpeg)
+![](./img-832f6772f5.jpg)

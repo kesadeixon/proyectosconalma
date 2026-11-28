@@ -4,10 +4,11 @@ emoji: "🌅"
 subtitulo: "El evento de inicio, que no es cuando empieza"
 fecha: 2025-02-14T14:04:02.698Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/kickoff"
+portada: "./portada.jpg"
 ---
 ¡Por fin es viernes! 🍺🍺🍺Y como todos los viernes me voy al Bar Tolo a ver qué se cuentan Toñi y Paco.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8873799c-b0f9-4e9c-b722-323690b38346_1024x1024.png)
+![](./img-23ad6a6843.jpg)
 
 La semana pasada estuvo movidita, sobre todo porque Paco tenía un cabreo de narices. Le habían convocado a una reunión donde le soltaron que iba a ser un “usuario clave” dentro de un proyecto estratégico para la compañía. ¿Cuál era el problema? Nadie le había explicado de qué iba el dichoso proyecto. Total, que durante los siguientes seis meses, además de su trabajo, iba a tener que hacer no sé cuantas cosas más.
 
@@ -17,7 +18,7 @@ Cuando le pregunté de qué iba la reunión, me lanzó una mirada de asesino en 
 
 La gestión de proyectos es un mundo lleno de artefactos 🏗️. Dependiendo de la metodología que uses, algunos serán más conocidos que otros. Uno de los más famosos es la Reunión de Lanzamiento de Proyecto o, como nos encanta llenarlo todo de anglicismos, el famoso **Kickoff** 🎉.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e408ac06-3945-44cc-94ee-ea8af6ce8447_1472x832.jpeg)
+![](./img-9b99ee1d1e.jpg)
 
 Según el [Project Management Institute](https://www.pmi.org/), este evento ocurre después de obtener la Aprobación Formal del Plan de Proyecto 📜. En teoría, es el gran momento en el que todas las partes clave (clientes, equipo, gerencia, patrocinadores) se alinean, revisan hitos, riesgos y el plan de comunicación, y todo el mundo sonríe optimista 😃.
 
@@ -29,7 +30,7 @@ La clave está en lo que ocurre antes de esa reunión. Recuerden que el PMI dice
 - Otros no entienden ni papa de lo que se está diciendo, pero intuyen que les va a afectar 🤔.
 - Personas clave que no fueron invitadas y, semanas después, nos damos cuenta de que eran imprescindibles 🤦.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1b040f0e-3c3b-4956-a947-d538fd5f9c86_1472x832.jpeg)
+![](./img-2b9577a7a6.jpg)
 
 Y ojo, solo estoy hablando del factor humano. No me meto en Alcance, Coste o Tiempo, que eso da para otro post (y para unas cuantas canas) 😬.
 

@@ -11,7 +11,7 @@ Ahora bien, no me negarás que esta palabra la has practicado tú en más de un 
 
 ¿O no? Porque esa es otra. Cuando estás en un proyecto en el que todo son hostias (perdón por lo litúrgicamente inapropiado, aunque oye, en Semana Santa también hay muchos golpes), y no queda otra que tirar p’alante, como los valientes… ¿realmente lo estamos dando todo? ¿O más bien vamos haciendo como que sí, pero rezando por dentro para que esto pase rápido y sin muchas bajas?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3453ae6f-40a3-4bca-aae1-cb193c62a47b_1024x1536.png)
+![](./img-b8419a2f6c.jpg)
 
 Yo, sinceramente, creo que no. Soy de la ferviente (sí, seguimos en época de fe) creencia de que las personas motivadas rendimos más. Mucho más. A veces incluso más que nuestro sueldo, lo cual ya es decir. Y ojo, no soy de los que piensa que en los proyectos tenemos que andar con panderetas y discursitos de Steve Jobs 🌈 en cada daily. No. Motivado se viene de casa. Lo que tenemos que hacer en los equipos es, simplemente, **no tocarle los cojones a la gente**. No espantar la motivación que ya traen. Practicar una buena gestión, dar dirección clara, ofrecer apoyos y no marear la perdiz.
 
@@ -29,7 +29,7 @@ Recuerdo, hace mucho mucho (como si empezase a contar un cuento de hadas 🧚), 
 
 Felipe era buena persona, sí. **Pero le faltaban habilidades**. Las famosas “habilidades blandas” (o “soft skills” para los que le gusta tanto la lengua de Benny Hill). Y esas, amigos y amigas, no vienen en la caja de herramientas de ITIL. Hay que currárselas.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6867be18-4ab6-4851-af41-28a91e192da1_255x204.gif)
+![](./img-0dcdedbf9f.gif)
 
 La buena noticia es que se pueden aprender. La mala noticia es que **el liderazgo no se compra en Amazon**, aunque seguro que ya hay algún gurú vendiendo packs de “Lidera en 5 pasos mientras haces yoga y gestionas conflictos con mindfulness”.
 

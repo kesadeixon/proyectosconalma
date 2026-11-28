@@ -21,7 +21,7 @@ Al final, entre unas cosas y otras, sin el cliente saberlo -y mucho menos necesi
 > 
 > Ah, entonces lo que vas a necesitar es un Servicio Premium para que te atiendan más rápido. O, si quieres, **te puedo presupuestar un proyecto de una IA** que sepa todo lo que te hemos montado, así le puedes preguntar a ella… Sí, sí, eso va a ser lo mejor. 🤖
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b3e3bd7f-b372-4ec7-bcea-3485ef37483e_1922x1787.png)
+![](./img-fa01e0ad28.jpg)
 
 En algún momento de este proceso, Sacri había vendido su alma al diablo. Y, por desgracia, su _modus operandi_ pasa más a menudo de lo que queremos admitir. En esta profesión nuestra, siempre a caballo entre la tecnología, el negocio y las trincheras de las ventas, hemos caído en una trampa muy rentable pero muy tóxica: **confundir la facturación con la aportación de valor, y la complejidad con la profesionalidad.** 💸
 
@@ -31,7 +31,7 @@ En los proyectos hacemos exactamente lo mismo. Envolvemos la falta de soluciones
 
 Antes, si el cliente tenía un problema, te sentabas con él, mirabas la pantalla y le decías: “Oye, esto lo apañamos así”. Hoy, ese antiguo y noble arte de la consultoría de confianza se ha sustituido por un escudo de SLAs, incidencias tipificadas y horas consumidas en bolsas de soporte, donde **la empatía se pierde y el problema original acaba sepultado bajo un hilo de reproches perfectamente documentados en Jira.** 🤦‍♂️
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5a29626c-31f9-44cd-8e9b-145dccf69095_1935x1796.png)
+![](./img-b78d83073d.jpg)
 
 A veces tengo la sensación de que **usamos esa complejidad como modelo de negocio y como parapeto.** 🛡️ Es infinitamente más fácil esconderse detrás de un diagrama de arquitectura incomprensible, o de un contrato de mantenimiento lleno de cláusulas, que sentarse con el cliente, mirarle a los ojos y decirle la verdad: _“Manolo, esto que me pides no tiene ningún sentido”_ o _“no te hace falta comprar este módulo, con un Excel te vale”_.
 
@@ -51,7 +51,7 @@ Los mejores proyectos en los que he participado, esos de los que te despides con
 
 A veces, el mayor valor que le puedes aportar a un cliente no es colarle una pieza más en el engranaje. Es tener la valentía de parar, mirarle a la cara y decir: **“Oye, nos estamos liando. Vamos a hacerlo sencillo”.** ✨
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9dc22fa0-85ac-4c5e-9937-f7ff8d16ec20_1889x1749.png)
+![](./img-51db7380aa.jpg)
 
 ¿Y vosotros? ¿Habéis convivido con algún Sacrilegio en vuestros proyectos? ¿En qué momento os disteis cuenta de que le estabais vendiendo al cliente un transbordador espacial para ir a por el pan? Contádmelo en los comentarios, que seguro que nos echamos unas risas (o lloramos un rato juntos). 👇
 

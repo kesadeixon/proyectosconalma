@@ -4,6 +4,7 @@ emoji: "🎶"
 subtitulo: "Ese hit que suena cada año en bucle, que nadie pide y todo el mundo se sabe"
 fecha: 2026-06-19T06:01:02.000Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/la-cancion-del-verano"
+portada: "./portada.jpg"
 ---
 A veces hay momentos, muchos la verdad, en los que uno piensa que la humanidad merece la extinción. 🤦‍♂️
 
@@ -17,7 +18,7 @@ Ahora viene cuando a todo el mundo le entran las prisas. Y antes de que la gente
 
 Pues **cosas del liderazgo**. (King África, toma nota, es un buen título para tu próximo hit)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b6a78d95-312c-4dd1-a374-650c9669d8e1_2048x2048.jpeg)
+![](./img-f4bbf75fe4.jpg)
 
 _Pobre King Africa, se le han adelantado_
 
@@ -54,7 +55,7 @@ Es una verdad de sobra conocida: Presionar a un equipo en junio por lo que no se
 
 Conozco managers que en enero son incapaces de dar un “no” a ninguna petición, aprueban iniciativas con la alegría de quien firma autógrafos, y en junio miran al equipo con cara de “¿pero cómo no hemos llegado?”. Y la respuesta, que todos saben y nadie dice, es: porque prometimos demasiado, vigilamos poco y ahora estamos **pagando la factura diferida**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d124481d-9b1d-471e-828b-e45337661ba0_2040x1862.jpeg)
+![](./img-5594d3a233.jpg)
 
 _No te hagas el héroe, que no funciona…_
 

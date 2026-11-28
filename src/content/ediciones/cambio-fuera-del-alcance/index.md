@@ -4,10 +4,11 @@ emoji: "🪓"
 subtitulo: "¡¡¡¡Change Request Change Request!!!!"
 fecha: 2025-08-01T13:03:06.319Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/cambio-fuera-del-alcance"
+portada: "./portada.jpg"
 ---
 En todos mis años como Project Manager, no puedo contar las veces que me ha tocado decir que lo que estaban pidiendo **no estaba contemplado en el alcance inicial del proyecto**, que había que contemplar una partida adicional, que había que cambiarlo por otra cosa ya comprometida… y así hasta un sinfín de opciones. Vamos, que me tocaba hacer de malo.​
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7b8f9e42-939d-4e7b-b6f3-fb5d09b8b72e_1024x1536.png)
+![](./img-4b92c56b5c.jpg)
 
 Pero también he de reconocer que muchas veces, todo esto es fruto de las estrategias de entrada en un proyecto, se intenta acceder a través de un precio bajo contemplando el _mínimo minimorum_, y luego viene la realidad, pues **lo que se necesita acaba apareciendo**. Y claro, entonces toca pedir ampliación de presupuesto, y habitualmente se acaba consiguiendo porque, con lo que ya se ha invertido… ¿vamos a dar marcha atrás? Pues no. Y es ahí donde las cosas ya empiezan a torcerse, la relación ya no es tan buena, empieza a aparecer la desconfianza:
 
@@ -39,7 +40,7 @@ Hace unos años estuve en un proyecto en el que querían que les ayudásemos a s
 
 Esto, que explicado así puede parecer una aberración, **es más común de lo que parece**. Y en muchas ocasiones, el primer interesado en que esto ocurra es el propio proveedor. Te colocan su propuesta estandar, sin apenas exigencia de nada que se salga del guión, y cuando el proyecto eche a caminar y se identifiquen las carencias… entonces ya irá el jefe de proyecto de turno a gestionar los “fuera de alcance” (o _change request_, para los que os gusta tanto los anglicismos) y a pedir presupuesto extra para cada necesidad.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/53070824-81f9-45cd-992d-cf81f7d70dbd_1024x1024.png)
+![](./img-e6fcdb88ad.jpg)
 
 Por suerte, **hay muchos proveedores que no funcionan así**. Que saben que lo mejor es funcionar con **RFI** (siglas de _Request for Information_, o petición de información) o con **RFP** (siglas de _Request for Proposal_, o petición de oferta) para identificar bien la necesidad, y hacer una propuesta que maximice el valor y cubra lo que de verdad importa. Luego, ya aparecerán cosas no previstas, eso es casi inevitable, y por eso lo mejor es no trabajar ni con presupuestos cerrados ni con marcos de trabajo viejunos (¡agilidad al poder!), pero de eso ya hablaremos otro día.
 

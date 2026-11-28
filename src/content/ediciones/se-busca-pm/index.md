@@ -13,7 +13,7 @@ Buenos días, soy José Antonio Quesada y os traigo un escenario de película de
 
 Ante este panorama, hay dos formas de actuar. Y la que elijas define si eres un Project Manager ~Senior~ de verdad o un simple “Corre-ve-y-dile”.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5187b993-9543-4ae0-9fa8-0e5b4cc31135_1024x1024.jpeg)
+![](./img-17aaaf2380.jpg)
 
 _¿Cual eres tú?_
 
@@ -42,7 +42,7 @@ El “Corre-ve-y-dile” gestiona tareas y reporta problemas. **El PM gestiona p
 
 Si tu equipo no habla, deja de mirar el Jira y empieza a mirar a las caras. A veces, la mejor tecnología es escuchar.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/09815a91-9e5d-4fa7-a4a9-d16b04963255_595x529.jpeg)
+![](./img-bb83e4b4b4.jpg)
 
 _Encuentra LA diferencia_
 

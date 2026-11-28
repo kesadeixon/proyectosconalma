@@ -4,6 +4,7 @@ emoji: "🐍"
 subtitulo: "Deuda técnica humana: lo que he aprendido (por las malas)"
 fecha: 2025-09-12T13:03:18.827Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/maldites-bastardes"
+portada: "./portada.jpg"
 ---
 A lo largo de tantos años de trayectoria profesional uno va cruzándose con mucha gente. Con la mayoría, la relación es estrictamente profesional y el contacto se diluye por falta de intensidad. Con otros, en cambio, el vínculo es más profundo: el contacto es más intenso y se generan gran cantidad de recuerdos e incluso permanece algún tipo de vínculo, y excepcionalmente alguna amistad.
 
@@ -11,7 +12,7 @@ Dentro de este último grupo “intenso”, hay un subgrupo, por suerte reducido
 
 > Me encantaría decir que fueron excepciones, pero no, no lo fueron. Son pocos frente al total, sí, pero aún así **son demasiados**. Yo los llamo los **Maldites Bastardes**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cb2501fa-a9d4-4638-94d2-447dabf6b42e_1024x1536.png)
+![](./img-765a8e0394.jpg)
 
 Por suerte, he trabajado en organizaciones cuya cultura, liderazgo y gestión se encargaba de **expulsarlas** directamente. En cambio, me he encontrado con otras que las dejaba **campar a sus anchas**, e incluso con alguna que **premiaba** este tipo de comportamientos y las ponía como ejemplo 🤢.
 
@@ -51,7 +52,7 @@ Si nos encontramos que el _“maldite bastarde”_ es el sponsor, o un jefe con 
 
 ¿Complicado? Mucho. Pero sin estas precauciones, lo tienes clarinete.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c9a0307e-2f4e-4a42-8d4e-5caac11a3ad6_1024x1536.png)
+![](./img-b00a7af557.jpg)
 
 _Si el Maldite Bastarde es el sponsor lo llevas claro…_
 
@@ -95,7 +96,7 @@ Y del listado de recomendaciones que incluía en la sección anterior, utilizar 
 
 ¿Complicado otra vez? Sí, mucho.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4c226d4e-96d9-452f-9646-b7666f8a1c22_1024x1536.png)
+![](./img-db52f3c7ca.jpg)
 
 _Cuidado con los Maldites Bastardes con influencia y poder informal_
 
@@ -121,7 +122,7 @@ También es verdad que, cuando he podido aplicar estas herramientas, he **mitiga
 
 Como ves, lo afrontamos desde un punto de vista profesional. Pero hay otro tipo de metodologías que igual te pueden interesar, como se explica muy bien en este [post](https://www.linkedin.com/posts/tecnlogizarseomorir_tengo-una-lista-secreta-en-el-m%C3%B3vil-es-una-activity-7366059887966961664-vJFU?rcm=ACoAAAKpHREBwN0eN2Znd8AGUSlzTQ0-8tpAeo8).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e680f073-3c3a-4027-ab8f-fc9a702f11d8_1024x1536.png)
+![](./img-aac0093b04.jpg)
 
 _Y no, ésta no es una opción… 🤪_
 

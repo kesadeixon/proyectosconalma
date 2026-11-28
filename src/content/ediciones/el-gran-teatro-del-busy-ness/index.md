@@ -4,6 +4,7 @@ emoji: "🎭"
 subtitulo: "Sudar mucho para no llegar a ningún lado"
 fecha: 2026-02-27T07:01:34.621Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-gran-teatro-del-busy-ness"
+portada: "./portada.jpg"
 ---
 Todos conocemos a un “**Ajetreado Andrés”**.
 
@@ -11,7 +12,7 @@ Andrés siempre llega tarde a las reuniones, entrando con el portátil abierto, 
 
 Camina rápido por la oficina (caminar rápido es el **truco nº1 para parecer importante**). Su calendario es un Tetris sin huecos ni para ir al baño. Responde correos a las 23:00. Y si le escribes por Teams a las 23:07, te contesta con un 👍 en 12 segundos (Eso da miedito. Eso no es productividad: es posesión demoníaca 👿).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bc550568-e403-46f9-9a13-ff648e3b1a6a_1024x1024.jpeg)
+![](./img-efd582e67f.jpg)
 
 Si le preguntas qué tal, su respuesta siempre es un suspiro y un:
 
@@ -27,7 +28,7 @@ Andrés ha caído en la trampa del **Teatro de la Busy-ness**. Es ese espectácu
 - Tickets que se mueven de columna en Jira como quien baraja cartas: va de _In progress_ a _Blocked_ a _In Progress_ otra vez, tres veces al día.
 - Crea Powerpoints para explicar la situación del proyecto, versión resumida, con 27 slides, y al final siempre dice que “seguimos igual, pero con más colorinchis”.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d38dbfbb-9735-4bd9-9de4-3aee74487493_918x438.png)
+![](./img-559de5ef07.jpg)
 
 ---
 
@@ -73,7 +74,7 @@ No hay nada más inútil que hacer con gran eficiencia algo que no debería hace
 
 De nada sirve que tu equipo cierre 50 tickets a la semana si esos tickets no mueven la aguja del negocio. Eso no es gestión, es cardio corporativo. Y además, cardio del malo, sin endorfinas, que lo único que sube es el estrés 😖.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/30de467d-66fb-46a1-9045-435bc31f3fd3_1024x1024.jpeg)
+![](./img-bf7b4880e5.jpg)
 
 ---
 

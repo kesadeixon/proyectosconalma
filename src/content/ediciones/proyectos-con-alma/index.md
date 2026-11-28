@@ -21,7 +21,7 @@ Ahora bien, vamos con la gran pregunta:
 
 ¡SÍ! Rotundamente sí. Y te lo explico.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e6099ff3-c6b2-4d96-a649-8694718bdec3_1024x1024.jpeg)
+![](./img-3f6b961bb8.jpg)
 
 _ALMA POWER_
 
@@ -33,7 +33,7 @@ Cada línea de código, cada cálculo, cada decisión… está hecha por alguien
 
 Un proyecto puede tener un ALMA vibrante, con un equipo motivado, gente comprometida y un propósito claro. O puede ser un zombie sin rumbo, con equipos quemados, reuniones eternas y un "esto lo hacemos así porque siempre se ha hecho así".
 
-![equipo zombi](https://substack-post-media.s3.amazonaws.com/public/images/097876fe-1d2b-4ff2-9448-1b1edacb05d8_1024x1024.jpeg)
+![equipo zombi](./img-3c3396bc51.jpg)
 
 _Equipo zombi_
 

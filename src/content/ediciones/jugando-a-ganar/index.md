@@ -4,12 +4,13 @@ emoji: "🎳"
 subtitulo: "¿O jugando a aprender?"
 fecha: 2025-12-12T07:01:06.889Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/jugando-a-ganar"
+portada: "./portada.jpg"
 ---
 Hola, soy José Antonio Quesada, y hoy vengo a contaros cómo un blog que se llamaba “[Jugando a ganar](https://jugandoaganar.blogspot.com/)” acabó convirtiéndose en esta newsletter: **Proyectos con Alma y Tecnología**.
 
 Aquel blog fue el origen de todo esto. Se llamaba **Jugando a Ganar** y llevaba una coletilla algo del estilo “porque jugar a perder es de mediocres”.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/327b6e6f-415b-4858-ac6f-bb039fe7a020_1024x1024.jpeg)
+![](./img-ca82b72fc9.jpg)
 
 _Jugando a ganar, el origen_
 
@@ -29,7 +30,7 @@ De hecho, el equipo tiene un rollo muy bueno, los niños se llevan genial, y lo 
 
 Pero no todo el mundo lo ve así. En la reunión, un padre se quejaba de la categoría en la que jugaba el equipo, y proponía apuntarse en una categoría inferior. Como si el problema se arreglara bajado el nivel del reto.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/38779993-a1a5-41fc-860a-64418d3e4c0b_1024x1024.jpeg)
+![](./img-f0fe617653.jpg)
 
 _Esto sólo puede ir a mejor…_
 
@@ -79,7 +80,7 @@ En el mundo de la empresa y de los proyectos nos pasa exactamente lo mismo. Repe
 
 Es una forma muy sutil de bajar de categoría: así “sufriremos menos”, pero también aprenderemos menos.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d744c6ed-3234-42cf-9b98-d1fec0d67bb8_1024x1024.jpeg)
+![](./img-085d4993bd.jpg)
 
 _Tú eliges…_
 

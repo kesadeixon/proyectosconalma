@@ -4,6 +4,7 @@ emoji: "🪖"
 subtitulo: "Seniority, que no es lo mismo que viejuno"
 fecha: 2025-10-10T13:02:36.833Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/dices-tu-de-mili"
+portada: "./portada.jpg"
 ---
 Hay palabras que envejecen peor que un tatuaje de tribal. Una de ellas es **senior**.  
 Se supone que **senior** significa experiencia, criterio, madurez profesional.  
@@ -12,7 +13,7 @@ En la práctica, muchas veces significa “el que lleva más años sin que lo ec
 El término nació inocente, allá por los tiempos en que los organigramas eran piramidales, las corbatas apretadas y los PowerPoints tenían animaciones con sonido.  
 Pero llegó la agilidad, la tecnología, los _millennials_, los _zoomers_ y los robots que escriben artículos (hola 👋, noooo que esto lo escribo yo 🤭)… y la palabra _senior_ empezó a oler a naftalina.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f17512d4-100c-49e8-b5ac-8cfce3403784_832x1248.png)
+![](./img-215a86874d.jpg)
 
 Porque, seamos sinceros: **ser senior no es tener canas, es tener criterio.**  
 Y el criterio no se compra con años ni con diplomas.  
@@ -33,7 +34,7 @@ El problema es que las organizaciones los veneran.
 Les ponen sueldos más altos, sillas ergonómicas y un aura de sabiduría que haría sonrojar a Yoda.  
 Pero luego, cuando hay que tomar una decisión compleja o asumir un error, desaparecen más rápido que un KPI mal definido.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0636297c-828e-47b7-93c3-64227b53783c_1024x1024.png)
+![](./img-1861be811b.jpg)
 
 ---
 
@@ -84,7 +85,7 @@ El _falso_ _senior de manual_ suele tener un tic: relativizar los problemas de l
 
 Claro, campeón. En tus tiempos tampoco existía el _continuous integration_, ni el sentido común.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8dcd94b8-23cc-4221-8761-a6f2d973c238_1024x1024.png)
+![](./img-74aadcae12.jpg)
 
 La experiencia debería servir para hacer el camino más fácil a los que vienen detrás,  
 no para presumir de las piedras con las que tropezaste.

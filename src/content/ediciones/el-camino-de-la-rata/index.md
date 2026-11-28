@@ -4,6 +4,7 @@ emoji: "🐭"
 subtitulo: "La historia de Patricio (y probablemente la tuya)"
 fecha: 2025-06-20T13:05:10.324Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-camino-de-la-rata"
+portada: "./portada.jpg"
 ---
 En una empresa no muy lejana, vivía un simpático ser llamado Patricio. No era rosa ni vivía bajo una piedra en el fondo del mar, pero sí en un cubículo gris con neones LED y aire acondicionado en modo Siberia.
 
@@ -19,7 +20,7 @@ Pero en cuanto abría el portátil...
 
 Y así, nuestro amigo Patricio se subía a su rueda invisible, corriendo todo el día sin avanzar un centímetro. Con cada vuelta, una sensación nueva: estrés, frustración, y dolor de mandíbula por sonreír mientras por dentro gritaba.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b37a3e42-61d4-4a5c-901e-44d4d57dd543_1024x1536.png)
+![](./img-ddcbd51075.jpg)
 
 ---
 
@@ -49,7 +50,7 @@ Pero entonces... llegó Splinter, una rata sabia 🐀 _(de qué me suena ese nom
 
 > —Patricio, si no gestionas la demanda, da igual lo bien que organices el caos. Seguirás ahogándote, pero con post-its.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cdeeca6d-3f71-4673-a0c6-8a5b1e1d14dc_455x458.jpeg)
+![](./img-bee69b836d.jpg)
 
 ---
 

@@ -4,6 +4,7 @@ emoji: "🩸"
 subtitulo: "La soledad del PM"
 fecha: 2026-03-20T07:03:11.833Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-sindrome-de-eleven"
+portada: "./portada.jpg"
 ---
 Miras a tu equipo. Están ahí, en sus mesas (o con la cámara apagada en Teams), tranquilos. Como los niños de _Stranger Things_ jugando a Dragones y Mazmorras en el sótano de Mike. Están discutiendo acaloradamente sobre si usar una base de datos relacional o irse a una Mongo. Comiendo pizza, partiéndose el culo de la risa porque uno está haciendo el “Six Seven” sin tener ni idea de qué significa. **Viven en los mundos de Yupi**, aunque sigue siendo el mundo real, en la parte iluminada de Hawkins. **Donde hay luz, hay lógica, las cosas compilan y el mundo tiene sentido.**
 
@@ -21,7 +22,7 @@ Así que te pones delante del Demogorgon. Levantas la mano. Usas tus poderes men
 
 Y el monstruo gruñe, pero retrocede. El _sprint_ se salva. El equipo sigue jugando en el sótano, completamente ajenos a que has estado a punto de **morir sepultado bajo un alud de diapositivas de PowerPoint.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8b073c64-668d-4481-b861-d64951864cce_1408x768.png)
+![](./img-3084f9cf34.jpg)
 
 #### **El precio de sangrar por la nariz**
 
@@ -37,7 +38,7 @@ El peligro de todo esto es que, en cuanto sales de la oficina, pasas de ser Elev
 
 Lo que de verdad te salva la vida no es el bourbon, sino encontrar a **tu propio club de chalados** que entiendan por lo que estás pasando. **Colegas de trinchera**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c1d6ff16-1a64-401c-9731-1d8e8d3e7da5_2816x1536.png)
+![](./img-e730f5f966.jpg)
 
 Yo utilizo para tal efecto comunidades como Agile Spain, el capítulo del PMI de Madrid o el User Group de Salesforce. Sitios donde no solo compartes batallitas, conocimiento y buenas prácticas, sino donde puedes soltar un “no sabéis la que me ha caído hoy” con una cerveza en la mano, y ver cómo todos asienten con empatía porque ellos también han estado en el _Upside Down,_ con sus propios monstruos.
 

@@ -7,7 +7,7 @@ urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/que-te-ayude-ri
 ---
 Dentro de la profesión de Jefe de Proyectos - o Project Manager- hay una certificación muy reconocida en el mercado: el **Project Management Professional,** o **PMP**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6c8ebcc6-a276-4986-805c-5b2ff1a6a917_1652x1284.png)
+![](./img-6d7dfcd96e.jpg)
 
 _Yo pasé por ese camino…_
 
@@ -30,7 +30,7 @@ Rita Mulcahy, presidenta y fundadora de **RMC Project Management**, fue una reco
 
 🌱 Apasionada de la naturaleza, el arte y el esquí, falleció el 15 de mayo de 2010 tras una larga lucha contra el cáncer de mama. Pero su legado sigue vivito y coleando en las estanterías de muchos project managers.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f5a8bb5c-6a0a-4f89-8838-69458df35a07_600x934.jpeg)
+![](./img-6f93929237.jpg)
 
 _Rita Mulcahy_
 
@@ -142,4 +142,4 @@ Y eso, amigos míos, no lo certifica ni el PMI.
 
 Pues esta semana no tenemos efeméride, sino que lo que estamos de celebración para todos aquellos que estéis por la zona de Sevilla, y que podáis disfrutar la Feria. Desde aquí, un saludo de Rita, la cantaora 😜
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c63ef8b7-7113-433e-bb3b-57cfeafb7f7b_1024x1536.png)
+![](./img-f0317c2eca.jpg)

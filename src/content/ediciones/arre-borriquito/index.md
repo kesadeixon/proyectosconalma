@@ -4,6 +4,7 @@ emoji: "🫏"
 subtitulo: "Motivadito, se viene de casa"
 fecha: 2025-11-07T07:00:56.740Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/arre-borriquito"
+portada: "./portada.jpg"
 ---
 🚨**Novedad** 🚨
 
@@ -17,7 +18,7 @@ Hace ya muchos años (como siempre empiezo mis textos, jo qué viejo soy!) un di
 
 Él sostenía, y estoy totalmente de acuerdo, una tesis muy sencilla, pero a la vez dolorosamente real: si gestionas personas, tu primera obligación no es hacerles bailar la conga, es no pisarles los pies. Es decir, **con no desmotivar, ya vas servido.** Evidentemente, esa afirmación tiene muchísimos matices, y en función del contexto puede ser más o menos acertada, pero lo que está claro es que se ataca directamente a los factores intrínsecos de la motivación humana.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bbde8d5f-acb7-4f87-a0e4-6558b4897eb3_784x1168.png)
+![](./img-102378edfa.jpg)
 
 _Arre borriquito… ¿palo o zanahoria?_
 
@@ -25,7 +26,7 @@ La teoría del “palo y zanahoria” suena a cliché, sí, pero para cosas senc
 
 Hace poco releí el libro **Drive**, de **Daniel H. Pink**, donde se aborda esta cuestión de una forma muy particular. El autor se pregunta por qué hay gente que rinde como un cohete sin necesidad de tener a un agonías detrás con el látigo, y sin ni siquiera un bonus económico (oh! Sorpresa). Para él la respuesta es sencilla: **las personas no somos hamsters de laboratorio.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a42161cc-ce9a-442f-823d-fcd0aa9fe8d2_340x522.jpeg)
+![](./img-ddfef25806.jpg)
 
 Su teoría es que a la especie humana, en general, lo que nos mueve es una combinación de **Autonomía, Maestría y Propósito**. Y que cuando una organización entiende esto, y actúa en consecuencia, lo normal es que se incremente el desempeño, la creatividad, y por ende, los resultados.
 
@@ -55,7 +56,7 @@ En cambio, si tiene sentido usar incentivos en las siguiente situaciones:
 
 **Pero centrémonos en lo que sí funciona, la AMP: Autonomía, Maestría y Propósito**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f718a47b-c390-493a-9666-2c97fb5d9b19_1536x1024.png)
+![](./img-125360e937.jpg)
 
 #### A) Autonomía: el combustible ⛽
 
@@ -104,7 +105,7 @@ Prácticas recomendadas para ello:
 - Mide el resultado que importa, no solo el output.
 - Celebra historias de impacto, no solo “cumplimos el plan”.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/902359fa-43ae-4757-b776-223dc6ebe4b4_1024x1024.png)
+![](./img-53595b13fe.jpg)
 
 _Evolución de la Motivación_
 

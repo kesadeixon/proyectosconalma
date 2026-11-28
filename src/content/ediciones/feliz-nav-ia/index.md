@@ -4,12 +4,13 @@ emoji: "🎄"
 subtitulo: "Es tiempo de cuñados"
 fecha: 2025-12-26T07:01:54.885Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/feliz-nav-ia"
+portada: "./portada.jpg"
 ---
 ¡Hola! Soy José Antonio Quesada. Hoy, antes de nada, quiero desearte unas fiestas estupendas, una gran salida de año y una entrada del nuevo todavía mejor.
 
 Vamos, que os deseo a todos una... **¡Feliz Nav-IA! 🥳🥳🥳**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/dae403f4-481f-44c2-b808-3153e7881781_2048x2048.png)
+![](./img-e619584031.jpg)
 
 Porque no nos engañemos: este año sabemos cuál va a ser el plato principal de todas las cenas: la **Inteligencia Artificial**. Que si _“esto va a eliminar millones de empleos”_, que si _“mira qué postal he hecho con Gili-Pi-Ti”_, que si _“mi agente personal ya me hace los informes”_... ¡Uf! ¡Qué hartura de IA! 😵‍💫
 
@@ -23,7 +24,7 @@ La IA no disfruta de una cena con amigos, no se emociona con un reencuentro ni s
 
 Deja que los algoritmos trabajen para que tú puedas dedicarte a lo único que ninguna máquina podrá replicar jamás: **vivir el momento.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0bcf13c1-ed6a-4819-9582-4dd0fefe239a_848x1264.png)
+![](./img-7f9d1c7f86.jpg)
 
 _Disfrutemos lo que nos hace humanos_
 

@@ -7,7 +7,7 @@ urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/que-ha-hecho-ag
 ---
 Hace unos días [se anunció](https://www.linkedin.com/posts/agile-spain_cas25-agilespain-comunidadaergil-activity-7382477532790423552-b735?rcm=ACoAAAKpHREBwN0eN2Znd8AGUSlzTQ0-8tpAeo8) la cancelación de la **CAS 2025**. Desde hace un tiempo se viene hablando de la decadencia y muerte del movimiento _Agile_. Parece que se le tiene ganitas… 😒
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/292df48e-cf4a-4c15-9171-b502c7f865b0_1024x1024.png)
+![](./img-6153458019.jpg)
 
 _Mucho corréis para verle morir_
 
@@ -127,7 +127,7 @@ Hacer un ejemplo similar a este (y otras tantas prácticas existentes, no nos li
 
 Por eso, si tienes el culo pelao de hacer este tipo de cosas, y me vienes con que “_Agile_ no funciona”, **te presentaré mis respetos 🫡**. Pero si todo lo anterior te suena a chino, discúlpame, pero quizá deberías plantearte que lo que no funciona no es la Agilidad, precisamente 🤦🏼‍♂️.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9fa323cb-c152-4f03-8ee3-88fcd662d798_1536x1024.png)
+![](./img-c1223dc434.jpg)
 
 _No tengáis prisa en darle por muerto_
 

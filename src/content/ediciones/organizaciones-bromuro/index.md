@@ -36,7 +36,7 @@ Dos días de trabajo de campo le bastan para ver el panorama diáfano. Claro no,
 
 Pero eso, claro, es lo que **nadie quiere oír. 🤫**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3b493ce3-5648-4e28-a784-e9bc8ad02cac_2048x2048.jpeg)
+![](./img-1a2c7c8989.jpg)
 
 _Vamos a mejorar las cosas_
 
@@ -63,7 +63,7 @@ Hay un momento en cualquier empresa con cultura tóxica en el que un profesional
 - **La segunda regla es la del poder en la sombra.** Llámalo la rubia de contabilidad, el de sistemas que lleva veinte años, o la directora de operaciones que nadie sabe muy bien qué hace pero que aparece en todas las reuniones importantes. Hay siempre alguien (a veces varios) que no figura en ningún organigrama como poder real, pero que **maneja el cotarro con una precisión de relojero suizo.** Llevarles la contraria en público es un deporte de riesgo. Hacerlo en privado, directamente, es que no has entendido nada. La regla es, en realidad, muy sencilla: primero necesitas saber quién es esa persona, y después necesitas caerle bien. Todo lo demás es secundario.
 - **Y la tercera regla es la del lenguaje**. Cada organización tiene el suyo. Sus palabras prohibidas, sus temas intocables, sus formas correctas de decir las cosas incorrectas. Proponer que se cancele un proyecto que no va a ningún sitio no se dice así. Se dice “revisar la priorización estratégica del portfolio”. Decir que el sponsor no está haciendo su trabajo tampoco. Se dice “identificar oportunidades de mejora en el modelo de gobierno”. El que llega nuevo y habla en claro, sin código, asusta. Y lo que asusta, incomoda. Y lo que incomoda, se aparta.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6134e99b-cc2f-426b-8034-cae404263b59_2048x2048.jpeg)
+![](./img-253be6ee94.jpg)
 
 _No juernes, no way_
 

@@ -11,7 +11,7 @@ Hace un tiempo me metieron en una gran cuenta que tenía abiertos varios proyect
 
 Y entonces, el escenario cambió radicalmente. Yo, que estaba allí para ayudar en la parte relacional con el cliente, me encontré teniendo que asumir también toda la operativa. Sin conocer apenas el sector, sin conocer el contexto del cliente, y con un conocimiento muy limitado del equipo.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6e95ad69-9dd3-4a2b-bddb-6c5d7e5c1d87_1024x1536.png)
+![](./img-e4061e0a40.jpg)
 
 Y por si fuera poco, las últimas subidas de evolutivos empezaron a provocar problemas en producción. Problemas que generaron un nivel de tensión interesante, por ser laxos. A su vez, estos retrasaron los evolutivos siguientes, que eran clave para ciertos stakeholders y sus objetivos de fecha fija. En resumen: todo era gasolina para un incendio que ya estaba arrasando con todo.
 
@@ -19,7 +19,7 @@ Y por si fuera poco, las últimas subidas de evolutivos empezaron a provocar pro
 
 Acompáñame para ver cómo lo conseguimos, porque en efecto, esto fue fruto del trabajo en equipo.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/41bd4b34-d3d4-453b-98c3-efebbf905d51_700x365.jpeg)
+![](./img-7bc85308e5.jpg)
 
 ### Paso 1: Dar la cara
 
@@ -73,7 +73,7 @@ Por eso es vital tener en mente ese ejercicio de alineamiento entre todas las pa
 
 Si te ha servido, me alegraré mucho y te agradeceré que lo **reenvíes** a quien esté apagando fuegos hoy.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a963b472-97da-4fe9-9a45-23e1cc0262af_1536x1024.png)
+![](./img-de56f2d27e.jpg)
 
 ---
 

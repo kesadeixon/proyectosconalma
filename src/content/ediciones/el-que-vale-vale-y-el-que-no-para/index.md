@@ -3,6 +3,7 @@ titulo: "El que vale vale, y el que no para ADE"
 emoji: "🤓"
 fecha: 2025-04-25T13:01:28.598Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-que-vale-vale-y-el-que-no-para"
+portada: "./portada.jpg"
 ---
 No sé la de veces que habré escuchado esta frase, con origen siempre en el mismo colectivo: el de los ingenieros.
 
@@ -18,7 +19,7 @@ Por otro lado, he tenido la suerte de colaborar con decenas de personas con form
 
 Por no mencionar a la cantidad de profesionales sin titulación universitaria que destacan sobremanera en su desempeño laboral en multitud de posiciones y contextos.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1e9c77ca-9fc1-468a-b8d8-6165ed112b40_1024x1024.png)
+![](./img-c743f7c91b.jpg)
 
 ¿A dónde quiero ir con todo esto? Para mí está muy claro: catalogar el nivel profesional de una persona por su origen académico es una auténtica aberración. La clave siempre está en la actitud, y ella es la que hace que las personas avancen en su camino, más allá de lo que diga el cuadrito del Rey de turno, o incluso si no existe dicho cuadrito.
 
@@ -54,7 +55,7 @@ O lo que es lo mismo: hay gente que razona como una calculadora humana, otros qu
 
 Entonces, ¿por qué seguimos valorando a las personas como si solo importase una de estas inteligencias? ¿Qué pasa, que si no sabes resolver una integral triple ya no vales para liderar un proyecto, gestionar un equipo o sacar adelante un negocio?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7d00aa8d-6988-43e2-9b67-c6884e5a594f_1248x768.jpeg)
+![](./img-935629abff.jpg)
 
 _Howard Gardner, el más listo_
 
@@ -62,7 +63,7 @@ Si Gardner hubiera sido ingeniero, igual su teoría se llamaba “la única inte
 
 Así que, si tú también eres de los que se ha sentido “menos” por no tener un título con nombres rimbombantes o por no entender por qué alguien disfrutaría haciendo derivadas un sábado por la mañana… te digo una cosa: _bienvenido al club de los que brillan con su propia luz_.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/69981356-4077-4f01-9f0d-413c2392e4e8_1472x832.png)
+![](./img-377a3cef7d.jpg)
 
 _Tener un título no es incompatible con ser imbécil_
 

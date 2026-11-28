@@ -9,7 +9,7 @@ Venga, confiesa. Tú también has tenido esa pesadilla. 🤫
 
 Te imaginas un futuro distópico, tipo _Terminator_ pero en oficinas con moqueta, donde un T-800 con corbata dirige la Daily Scrum. Mueve los tickets de Jira a la velocidad de la luz, optimiza el camino crítico en nanosegundos y, si te retrasas en una entrega, te mira con su ojo rojo y te dice: _“Sayonara, baby” 😎._
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/745d2935-a566-4cb3-b5f3-c08a71f4404c_1024x1024.jpeg)
+![](./img-b2c031fb8b.jpg)
 
 **El pánico es real 🚨.** LinkedIn está lleno de gurús gritando que la IA generativa, los agentes autónomos y el primo de ChatGPT nos van a mandar a todos al paro.
 
@@ -41,7 +41,7 @@ Piénsalo, si el robot hace el trabajo sucio, ¿qué te queda a ti? Te queda lo 
 2.  **El robot gestiona riesgos; tú gestionas miedos.** Un algoritmo puede predecir con un 95% de acierto que un sprint va a fracasar. Pero no puede sentarse con el Tech Lead, invitarle a un café, una cerveza o un chupito 🥃, y entender que está bloqueado porque tiene síndrome del impostor y desbloquearle emocionalmente. El robot ve el semáforo rojo; tú ves a la persona que lo está cruzando.
 3.  **El robot negocia lógica; tú negocias política.** Intenta que ChatGPT medie entre un director de Marketing que quiere “un botón azul que haga magia” y un arquitecto de software que dice que eso “rompe los principios SOLID”. La negociación humana, el pasteleo político, el saber cuándo ceder para ganar después... eso es arte, no ciencia.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/24fa594a-1b34-4814-96fe-d9022dad614d_1024x1024.jpeg)
+![](./img-1cf1ddb6f9.jpg)
 
 ### **Conclusión**
 

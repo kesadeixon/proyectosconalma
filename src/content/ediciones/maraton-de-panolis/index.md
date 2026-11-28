@@ -4,6 +4,7 @@ emoji: "🏃🏼"
 subtitulo: "Confía en el proceso"
 fecha: 2025-11-21T07:01:16.133Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/maraton-de-panolis"
+portada: "./portada.jpg"
 ---
 Hola, soy José Antonio Quesada.
 
@@ -30,7 +31,7 @@ Lo divertido es que es el mismo tipo de panoli que acepta liderar proyectos impo
 
 Y si preparar una maratón es un proyecto, ¿lo podemos hacer ágil? Glups… 😅
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/44f3abfa-072b-4682-9436-2df5effba128_1024x1536.png)
+![](./img-beb1d3a5b4.jpg)
 
 _Ágil no sé, pero sufrido seguro_
 
@@ -68,7 +69,7 @@ Con esto ya nos hemos comido 10 semanas de entrenamiento.
 5.  Las semanas 13 y 14 son de pico de entrenamiento, y es donde se van a meter las tiradas largas de 30 y 32 kilómetros.
 6.  Las semanas 15 y 16 son las que llamamos de _tappering_, o bajada, y es donde desciende mucho el volumen de kilómetros a realizar, y empezamos a dar descanso a las piernas para el día D, a finales de la semana 16.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2da0f66d-b4e3-46d1-b5a8-4316addd0204_1256x628.png)
+![](./img-40ee07ca13.png)
 
 _Planificado Vs Real hasta la semana 12, que es cuando he escrito este post_
 
@@ -91,7 +92,7 @@ Ese día cada uno lleva su propia estrategia preparada: hay quien pretende lleva
 
 Eso sí, 42 kilómetros dan para mucho, es toda una montaña rusa de emociones: hay momentos en los que te vienes muy arriba, otros en los que estás hundido en la miseria, y te preguntas continuamente que por qué demonios te metes en estos “fregaos”. Los primeros 21 siempre pasan volando, y según se acerca el kilómetro 30 las fuerzas empiezan a flojear, y esos malditos últimos 10 kilómetros son los que son muy difícil de explicar 🤷🏼
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/138eddc3-cdc2-4555-908d-ea394bd5c93b_1024x1536.png)
+![](./img-d6a311d820.jpg)
 
 _Nuevas formas de masoquismo_
 

@@ -11,7 +11,7 @@ No digo que esta revolución no vaya a transformar las formas actuales de trabaj
 
 Y evitemos el tópico **naíf** de que todo el mundo tiene talento y de que cualquier perfil sirve para todo. Hablamos del mundo del trabajo y de cómo el talento convierte propósitos en **resultados** para las organizaciones y para quienes las integran.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bc3bff11-8b40-497e-a0c7-fd90fb7ed7f0_832x1248.png)
+![](./img-779cc5e70d.jpg)
 
 ### ¿Qué entendemos por “Talento”?
 

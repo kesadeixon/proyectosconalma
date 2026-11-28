@@ -4,12 +4,13 @@ emoji: "🤜"
 subtitulo: "Del Excel al barro: piloto con dientes, luego rollout"
 fecha: 2025-10-31T14:04:48.620Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/bofeton-a-las-52"
+portada: "./portada.jpg"
 ---
 Había una vez… hace muchos muchos años… un proyecto en el que estuvimos trabajando durante meses con los Servicios Centrales. Meses de reuniones, de esquemas de procesos, de validaciones con gente de despacho y toneladas de café. Cuando ya lo teníamos listo, montamos sesiones de formación con grupos de delegaciones durante semanas. El plan parecía sólido. La agenda estaba cerrada. Todo encajaba a la perfección (en el Powerpoint).
 
 El primer día de formaciones, a los diez minutos, empezaron las manos levantadas. “Esto no es lo que necesitamos.” “Así no se trabaja aquí.” “¿Quién demonios os ha contado el proceso de esta manera?” No era ruido de fondo. Era clamor.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a2358e6f-eee1-4696-9b71-8db98a42f0b7_767x572.jpeg)
+![](./img-4e08cf0cb0.jpg)
 
 _¿Quién dices que os ha explicado esto?_
 
@@ -27,7 +28,7 @@ Tocó empezar de nuevo. Volver a escuchar. Pero de verdad. No “una sesión par
 
 La primera decisión fue sencilla: nada de repetir el esquema de “convocar a medio país y rezar”. En lugar de llenar aulas, hicimos un piloto con tres delegaciones. Tres realidades distintas: una grande con volumen y casuística diaria, una mediana con recursos ajustados y una pequeña que vive en el límite permanente. Nada heroico. Objetivo humilde: comprobar si los procesos funcionaban en la calle tal como decían funcionar en la alfombra.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bb2c7ffa-6051-43db-a9ca-6e45bcdde661_784x570.jpeg)
+![](./img-d3a4d9eaec.jpg)
 
 _Ahora sí…_
 
@@ -49,7 +50,7 @@ Cuando los números estaban del lado de la realidad, ya no del discurso, pasamos
 
 No hay misterio. Grupos de delegaciones con características parecidas, una secuencia de despliegue razonable, un kit de aterrizaje sencillo y útil (guías cortas, casos reales, “qué hago si…”), un canal de soporte que responda y una forma de medir en caliente. Nada de esperar al informe trimestral. Si algo se atasca el día 2, mejor saberlo el día 2.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ad12189d-4a01-4852-b75a-01b0904f34ae_784x1168.png)
+![](./img-1267073a3a.jpg)
 
 _Que vayan pasando…_
 

@@ -9,7 +9,7 @@ Hay situaciones en la vida profesional que superan cualquier ficción. El otro d
 
 Es el fenómeno del **Torrija Presidente**. Ese momento en el que la empresa decide lanzar una iniciativa crítica, un proyecto transformacional, estratégico, clave, y nombra como líder absoluto a la persona más mediocre, dubitativa y calamitosa de toda la organización.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/be5652e9-839c-4dbc-bff1-fb59c626fdb6_1294x1484.png)
+![](./img-fb24c94d7f.jpg)
 
 _¿Quién?¿Yo?_
 
@@ -21,7 +21,7 @@ Lo más fácil entonces es indignarse. Es fácil irse a quejar a la máquina de 
 
 Si un “Torrija” sobrevive y prospera, es porque la cultura de la organización penaliza el riesgo y premia el calentar la silla. Es porque decir “sí a todo” está mejor visto que decir “esto no tiene sentido”. Luchar contra el Torrija es pelear contra un fantasma; tu verdadero enemigo es el ecosistema que lo alimenta.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/385f1bce-d64a-4332-8b44-6f2adf6a6a37_2816x1536.png)
+![](./img-ba26fb13dc.jpg)
 
 Si te encuentras gestionando un proyecto en estas aguas, te dejo tres consejos de alguien que ha tragado mucha agua intentando nadar a contracorriente:
 
@@ -35,7 +35,7 @@ Si la organización ha decidido poner a un Torrija a los mandos, el mensaje vela
 
 Porque la vida es demasiado corta y nuestra profesión demasiado bonita para pasársela empujando un carro con ruedas cuadradas mientras el que va subido encima tiene el freno de mano puesto y encima te pide que vayas más rápido.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a82708cc-f17f-44d5-8688-f6062dcd4955_2816x1536.png)
+![](./img-91b737955e.jpg)
 
 Si ves que la pastelería no tiene arreglo y la mediocridad es la religión oficial del lugar, hazte un favor. Cómete una torrija de las de verdad, de las que llevan miel y no corbata, y empieza a desempolvar el currículum. Que proyectos hay muchos, pero salud mental solo tenemos una.
 

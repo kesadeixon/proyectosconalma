@@ -4,6 +4,7 @@ emoji: "😔"
 subtitulo: "Cómo decir que NO sin que te odien (demasiado)"
 fecha: 2026-05-01T06:00:29.285Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-arte-de-decepcionar-gente"
+portada: "./portada.jpg"
 ---
 Hay una habilidad que nadie te enseña en ninguna certificación de gestión de proyectos. No aparece en el PMBOK. No tiene framework propio, ni siquiera hay un curso en Coursera. Y sin embargo, es probablemente la más importante que puedes desarrollar si trabajas en proyectos, en producto, en tecnología o en cualquier cosa que implique tener gente alrededor con ideas, peticiones y urgencias.
 
@@ -11,7 +12,7 @@ Hay una habilidad que nadie te enseña en ninguna certificación de gestión de 
 
 Porque priorizar, en el fondo, no es otra cosa que eso. Es decir que NO. A algo. A alguien. Con frecuencia, a alguien que tiene más jerarquía que tú, más volumen de voz o más paciencia para insistir.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/49a3a6f0-accb-41ed-8286-aeaf950c70db_1024x1024.jpeg)
+![](./img-843f8318af.jpg)
 
 _Decepción tras decepción…_
 
@@ -68,7 +69,7 @@ El truco, si es que hay uno, está en involucrar a los propios stakeholders en e
 
 Un NO explicado duele menos que un NO sin contexto. Y un NO del comité duele menos que un NO de una persona concreta. Eso no es esconderse. Es diseñar bien el proceso para que la decepción sea asumible y no genere rencores que luego envenenan el trabajo.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6386af7f-4512-4f32-b35f-5731665a7d36_1024x1024.jpeg)
+![](./img-04731c338f.jpg)
 
 _¿Alguien ha visto al Dr. NO?_
 

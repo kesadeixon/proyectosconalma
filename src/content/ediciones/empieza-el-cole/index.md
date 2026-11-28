@@ -4,6 +4,7 @@ emoji: "🏫"
 subtitulo: "Vamos a las bases"
 fecha: 2025-09-19T13:02:37.282Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/empieza-el-cole"
+portada: "./portada.jpg"
 ---
 Con el mes de septiembre empieza el nuevo curso escolar, y todos volvemos a nuestros trabajos después de unas merecidas vacaciones. En las grandes ciudades los atascos vuelven a su punto más álgido, y a los pocos días parece que toda la desconexión proporcionada por esos días de descanso va desapareciendo más rápido de lo deseado.
 
@@ -23,7 +24,7 @@ A las 23:59 me llega un WhatsApp. Es el sponsor del proyecto:
 
 Me río por no llorar. Respondo con mi plantilla favorita: un triángulo dibujado a pulso:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0d787c4f-a7f6-4417-9702-ac397541fa0d_1024x837.png)
+![](./img-7f1233e3df.jpg)
 
 _El triángulo de la Gestión de Proyectos_
 
@@ -42,13 +43,13 @@ Silencio incómodo. Abro el triángulo en la pantalla y pruebo la pedagogía bá
 > -   Y si aprietas **Tiempo**, prepara cartera o corta funcionalidades.
 > -   Cualquier otra combinación atenta contra la **Calidad** y acabamos con el clásico KPI en verde y tripas en rojo 🤢.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f04aaa87-78ef-4e43-a6f5-733ac8f7d6f1_1801x1895.webp)
+![](./img-9e54af8463.jpg)
 
 _Con dibujitos se entiende mejor. Fuente https://asana.com/es/resources/project-management-triangle_
 
 En ese momento, caras de terror, parecía que les estaba hablando en _Klingon_. Los ojos se les salían de las órbitas. Se mascaba la tragedia…
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9e898045-8a0a-4d42-aa67-f428ef146aab_1024x1024.png)
+![](./img-019d23b5f7.jpg)
 
 _Cerebros explotando en 3,2,1…_
 
@@ -67,7 +68,7 @@ Silencio incómodo…
 
 Ahora sí. Ya lo van pillando, han entendido que no se puede tocar uno de los vértices sin que afecte a los otros dos. Y no es física cuántica, pero ¡como cuesta que la gente lo entienda…!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5d995fa6-0801-4915-b3f3-74c35a06cb7f_1024x1024.png)
+![](./img-6e17cacea7.jpg)
 
 _La fábula del cocido_
 
@@ -88,7 +89,7 @@ Como de estas ya me he tragado unas cuantas, y no estoy dispuesto a ser un márt
 > —Eso no suena muy _waterfall_ —dice alguien al fondo.  
 > —¡Exacto! Suena a **adultos en una sala**. En enfoques ágiles solemos fijar **tiempo y recursos** y flexibilizar **alcance** con un backlog ordenadito. Menos heroicidad, más entregables que funcionan.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/31648ddc-2901-490a-bdd8-9a18a45357a8_1024x1536.png)
+![](./img-a0058a609f.jpg)
 
 _Suena a adultos en la sala_
 

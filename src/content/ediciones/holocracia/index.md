@@ -4,6 +4,7 @@ emoji: "🧘‍♀️"
 subtitulo: "Sujétame el cubata"
 fecha: 2025-07-18T13:02:28.716Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/holocracia"
+portada: "./portada.jpg"
 ---
 Hace unos pocos años estuve en una empresa en la que planteamos el ejercicio de transitar a la semana laboral de cuatro días. Algunos de sus fundadores venían de una compañía en la que habían trabajado bajo una Holocracia, y pensamos que podía ser una buena iniciativa. Por desgracia el experimento no funcionó, pero el recuerdo de ese episodio me ha hecho rescatar lo complejo que es intentar cambiar las estructuras tradicionales -o jerárquicas- en las organizaciones empresariales.
 
@@ -11,7 +12,7 @@ Recientemente he colaborado con un proveedor que también tiene este sistema org
 
 Es por ello que hoy me voy a meter en camisa de once varas, de esas que prometen el Edén corporativo y acaban oliendo a terapia de grupo con PowerPoint. Hablemos de **la Holocracia**, también conocida como: “jefes, os queremos mucho... pero ya si eso, os vais.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2d29ee7f-c2f6-4ecf-a136-c3b461c7ff5b_477x499.png)
+![](./img-e4f2823801.jpg)
 
 ## El Sueño Húmedo de Todo ~Cuñado~ Becario: ¡Una Empresa Sin Jefes!
 
@@ -21,7 +22,7 @@ Si lo tuyo es odiar los organigramas con más niveles que una cebolla y te cabre
 
 La teoría suena como un Spotify de la felicidad laboral. Pero claro, lo que empieza como sinfonía de libertad, muchas veces acaba como karaoke de borrachos: todo el mundo canta, nadie afina.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/21d7a960-a716-4b74-86ec-e92088ff6f15_1024x1536.png)
+![](./img-2d205f041b.jpg)
 
 ## Cuando el Elefante se pone a hacer yoga
 
@@ -45,7 +46,7 @@ En Holocracia no hay jefes... pero los jefes no se enteraron. Así que siguen me
 
 Y claro, los veteranos que sudaron tinta para conseguir su título de “Director Supremo del Departamento de Cosas”, de repente ven que su tarjeta ya no sirve ni para presumir en LinkedIn. Lo llaman “resistencia al cambio”, pero en el fondo es un duelo por el ego caído.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bae653e3-5e4e-43db-8dac-16684799b3cc_1144x906.png)
+![](./img-28cefd4625.jpg)
 
 ### 2\. ¿Quién Soy? ¿Qué Hago? ¿Dónde Firmo?
 
@@ -88,7 +89,7 @@ La Holocracia no es magia, es cirugía organizativa sin anestesia. Si lo haces m
 
 Pero si lo haces bien (con mucha humildad, formación y sentido común), puede ser el primer paso para dejar de trabajar como en los 90 y empezar a pensar como en... bueno, como en un futuro con menos tonterías y más cabeza.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d062252a-0d67-46f9-b519-976443912582_943x1094.png)
+![](./img-8763df763b.jpg)
 
 **¿Mi consejo?** No sigas modas, entiende lo que tu gente necesita y lo que tu empresa puede digerir sin colapsar. Todo no es para todos. Ya sabes que las recetas nunca funcionan igual en todos los casos. Y si al final te tiras a la piscina... que sea con manguitos, por si acaso.
 

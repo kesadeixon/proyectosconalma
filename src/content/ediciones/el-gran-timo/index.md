@@ -4,6 +4,7 @@ emoji: "🤥"
 subtitulo: "No es la gente, es la certeza"
 fecha: 2025-10-03T13:03:16.116Z
 urlSubstack: "https://proyectosconalmaytecnologia.substack.com/p/el-gran-timo"
+portada: "./portada.jpg"
 ---
 Si llevas algo de tiempo en esto de los proyectos seguro que te suena el gran palabro: **estimar**. Las estimaciones son el santo grial: quien las solicita espera un efecto estupefaciente al recibirlas, y quien las tiene que dar le gustaría ese mismo efecto, pero para evadirse.
 
@@ -23,7 +24,7 @@ La **manager de negocio** entra en la sala con ese brillo en los ojos (“[¿tú
 Yo miro al equipo. El equipo me mira a mí. Silencio de western 🤠.  
 — “Depende.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d9e61bed-2cc5-456a-b5e4-e1a67f09de6a_1024x1024.png)
+![](./img-c176a871d2.jpg)
 
 _Depende…_
 
@@ -35,7 +36,7 @@ Durante años compramos y vendimos “certeza” a cambio de dos cosas: **una fe
 
 Llegó _Agile_, y pareció que escapábamos de las horas. Las cambiábamos por algo difícil de explicar: los **Puntos de Historia**. Mi primera vez con _Planning Poker_ fue de traca. En serio: en la empresa pensaban que estábamos jugando. Repartimos cartas, discutimos tamaños, sacamos Fibonacci. Aprendimos rápido… pero también vimos el peaje: horas y **horas en consensos** para asignar puntos y “acertarlos” al final del sprint, como si el premio fuera la porra, no el producto. Cuando el foco se convierte en cumplir la estimación, alargas groomings y plannings eternos… y, paradójicamente, **bajas** tu velocidad real. Eso también es **desperdicio**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/249fdb4f-082f-4b69-a067-cebca70393fd_1024x1024.png)
+![](./img-df333f099d.jpg)
 
 _Planning Poker de época_
 
@@ -53,7 +54,7 @@ Aquí es donde cambié el libreto. Dejamos de **estimar** para **predecir** como
 
 La idea, como casi siempre, es evolucionar de charlas absurdas a conversaciones más adultas con Negocio. Pasar de “¿me firmas que la funcionalidad X estará disponible en producción el 30 de noviembre?” a “¿qué probabilidad tenemos de llegar a disponer de X en la ventana de la primera semana de diciembre?”. Y si alguien se le ocurre pedir el desglose de “horas por tarea”, responderles con **datos de flujo** y una **historia de usuario que ya estaba en producción**, no con un PowerPoint o un Excel.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/09c65100-4e17-4f4b-b0b2-0516fda92d09_1024x1024.png)
+![](./img-0117daf44e.jpg)
 
 _Pídeme horas otra vez…_
 
