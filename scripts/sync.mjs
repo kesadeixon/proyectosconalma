@@ -1,17 +1,30 @@
 #!/usr/bin/env node
 // Lee el RSS de Substack y crea o actualiza cada edición en src/content/ediciones/<slug>/.
 // Uso: node scripts/sync.mjs
-// Variables opcionales: SUBSTACK_URL (publicación) o SUBSTACK_FEED (URL completa del feed).
+//
+// De dónde sale el feed, por orden:
+//   1. SUBSTACK_FEED, si se indica (una URL o la ruta de un fichero).
+//   2. feed/substack.xml, la copia que sube cada semana la tarea programada desde tu ordenador
+//      (Substack no deja leer el feed desde los servidores de GitHub).
+//   3. La URL pública del feed.
 
+import { existsSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
 import { XMLParser } from 'fast-xml-parser';
 import { DIR_EDICIONES, PUBLICACION, escribirEdicion, localizarPendientes, slugDesdeUrl } from './lib/edicion.mjs';
 
-const FEED = process.env.SUBSTACK_FEED || `${PUBLICACION}/feed`;
+const COPIA_LOCAL = 'feed/substack.xml';
+const FEED = process.env.SUBSTACK_FEED || (existsSync(COPIA_LOCAL) ? COPIA_LOCAL : `${PUBLICACION}/feed`);
 
 async function leerFeed() {
-  const res = await fetch(FEED, { headers: { 'user-agent': 'proyectosconalma.es (sincronizacion)' } });
-  if (!res.ok) throw new Error(`El feed respondió ${res.status} ${res.statusText}`);
-  const xml = await res.text();
+  let xml;
+  if (/^https?:\/\//.test(FEED)) {
+    const res = await fetch(FEED, { headers: { 'user-agent': 'proyectosconalma.es (sincronizacion)' } });
+    if (!res.ok) throw new Error(`El feed respondió ${res.status} ${res.statusText}`);
+    xml = await res.text();
+  } else {
+    xml = await readFile(FEED, 'utf8');
+  }
   const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@_', cdataPropName: false });
   const datos = parser.parse(xml);
   const items = datos?.rss?.channel?.item;

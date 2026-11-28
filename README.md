@@ -2,10 +2,10 @@
 
 Web personal de José Antonio Quesada y archivo completo de **Proyectos con Alma y Tecnología**.
 
-Escribes en Substack como siempre. Cada 3 horas, GitHub lee el RSS de la newsletter, convierte las ediciones nuevas o corregidas en Markdown (con sus imágenes descargadas), las guarda en este repositorio y vuelve a publicar la web. No hay que tocar nada.
+Escribes en Substack como siempre. Cada viernes por la mañana, una tarea programada de Claude descarga el RSS de la newsletter desde tu ordenador y lo sube a este repositorio como `feed/substack.xml`. Substack no deja leer el feed desde los servidores de GitHub; desde una conexión doméstica, sí. Al llegar ese fichero, GitHub convierte las ediciones nuevas o corregidas en Markdown, con sus imágenes, las guarda aquí y vuelve a publicar la web.
 
 ```
-Substack (/feed) ──► GitHub Actions cada 3 h ──► src/content/ediciones/<slug>/ ──► Astro ──► GitHub Pages ──► proyectosconalma.es
+Substack (/feed) ──► tu ordenador, cada viernes ──► feed/substack.xml ──► GitHub Actions ──► src/content/ediciones/ ──► GitHub Pages ──► proyectosconalma.es
 ```
 
 ## Puesta en marcha (una sola vez)
@@ -28,7 +28,7 @@ En el repositorio, dentro de **Settings**:
 - **Pages → Build and deployment → Source:** elige *GitHub Actions*.
 - **Actions → General → Workflow permissions:** marca *Read and write permissions* y guarda.
 
-Después ve a la pestaña **Actions**, abre *Sincronizar y publicar* y pulsa **Run workflow**. En un par de minutos tendrás las últimas ~20 ediciones guardadas en `src/content/ediciones/` y la web publicada. Hasta que hagas el paso 3, la dirección provisional `https://kesadeixon.github.io/proyectosconalma/` se verá sin estilos: es normal, la web está preparada para vivir en la raíz de tu dominio.
+La web se publica sola en cuanto llega la primera copia del feed a `feed/substack.xml`, o si pulsas **Run workflow** en *Actions → Sincronizar y publicar*. Hasta que hagas el paso 3, la dirección provisional `https://kesadeixon.github.io/proyectosconalma/` se verá sin estilos: es normal, la web está preparada para vivir en la raíz de tu dominio.
 
 ### 3. Conectar proyectosconalma.es
 
@@ -68,12 +68,10 @@ Si no tienes Node a mano, puedes pasarle el zip a Claude para que lo convierta. 
 
 ## Día a día
 
-- **Publicas en Substack.** Como mucho 3 horas después, la edición está en la web. Si tienes prisa: *Actions → Sincronizar y publicar → Run workflow*.
-- **Corriges una errata en Substack.** La web se actualiza sola mientras la edición siga entre las ~20 últimas del RSS. Para ediciones más antiguas, edita su `index.md` aquí o vuelve a importar una exportación nueva.
+- **Publicas en Substack.** El viernes por la mañana, la tarea programada la lleva a la web. Tu ordenador tiene que estar encendido y con la app de escritorio de Claude abierta a esa hora. Si no lo estaba, pídele a Claude que repita la tarea, o actualiza a mano: abre el feed en el navegador, guárdalo como `substack.xml` y súbelo a la carpeta `feed/` del repositorio (*Add file → Upload files*).
+- **Corriges una errata en Substack.** Se recoge en la siguiente copia semanal, mientras la edición siga entre las ~20 últimas del RSS. Para ediciones más antiguas, edita su `index.md` aquí o vuelve a importar una exportación nueva.
 - **Quieres retocar una edición solo en la web.** Edita su `src/content/ediciones/<slug>/index.md` y añade `bloqueada: true` a su cabecera para que Substack no la pise.
-- **Si algo falla** (Substack caído, cambio de formato…), la ejecución sale en rojo en *Actions* y GitHub te avisa por correo. La web sigue publicada con lo último que funcionó.
-
-Ojo: GitHub pausa las tareas programadas de un repositorio sin actividad durante 60 días. Mientras publiques, cada edición nueva cuenta como actividad. Si haces una pausa larga, vuelve a activarlo desde *Actions*.
+- **Si algo falla** (un feed incompleto, un cambio de formato…), la ejecución sale en rojo en *Actions* y GitHub te avisa por correo. La web sigue publicada con lo último que funcionó.
 
 ## Ajustes
 
@@ -125,7 +123,7 @@ Así el material queda en un formato abierto y portable, listo para agruparlo po
 
 ```bash
 npm install
-npm run sync      # trae las últimas ediciones de Substack
+npm run sync      # convierte feed/substack.xml (o el feed público) en ediciones
 npm run dev       # web en http://localhost:4321
 npm run build     # genera la web en dist/
 npm run probar    # prueba la conversión con datos de ejemplo

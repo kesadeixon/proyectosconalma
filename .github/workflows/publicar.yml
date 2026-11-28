@@ -1,14 +1,13 @@
 name: Sincronizar y publicar
 
 on:
-  # Cada 3 horas mira si hay ediciones nuevas o corregidas en Substack.
-  schedule:
-    - cron: '23 */3 * * *'
-  # Botón "Run workflow" en la pestaña Actions, por si no quieres esperar.
-  workflow_dispatch:
-  # Cualquier cambio que subas tú (diseño, textos, configuración) se publica al momento.
+  # Cada viernes, la tarea programada de Claude descarga el feed desde tu ordenador
+  # y lo sube como feed/substack.xml: ese envío pone en marcha esto.
+  # Cualquier otro cambio que subas (diseño, textos, configuración) también se publica al momento.
   push:
     branches: [main]
+  # Botón "Run workflow" en la pestaña Actions, para relanzarlo a mano.
+  workflow_dispatch:
 
 permissions:
   contents: write
