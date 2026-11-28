@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="El Corre-ve-y-dile, ilustración en estilo cómic">
+<g clip-path="url(#corre-ve-y-dile-c)">
+<defs>
+  <pattern id="corre-ve-y-dile-p" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="6.5" cy="6.5" r="3" fill="#4f93c4"/>
+  </pattern>
+  <clipPath id="corre-ve-y-dile-c"><rect width="400" height="400"/></clipPath>
+</defs>
+<rect width="400" height="400" fill="#8ec5ea"/>
+<rect width="400" height="400" fill="url(#corre-ve-y-dile-p)" opacity=".5"/><g stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"><line x1="10" y1="150" x2="70" y2="150"/><line x1="20" y1="200" x2="110" y2="200"/><line x1="5" y1="250" x2="75" y2="250"/><line x1="30" y1="300" x2="80" y2="300"/><line x1="300" y1="170" x2="380" y2="170"/><line x1="320" y1="230" x2="380" y2="230"/><line x1="290" y1="330" x2="380" y2="330"/></g>
+<g transform="rotate(-8 200 260)">
+<g stroke="#16324a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M55 420 C62 330 120 296 200 292 C280 296 338 330 345 420 Z" fill="#f07b2b"/>
+  <path d="M170 296 L200 330 L230 296" fill="#fff"/>
+  <path d="M176 254 L176 296 Q200 308 224 296 L224 254" fill="#f0bf98"/>
+  <ellipse cx="128" cy="208" rx="11" ry="17" fill="#f0bf98"/>
+<ellipse cx="272" cy="208" rx="11" ry="17" fill="#f0bf98"/>
+<ellipse cx="200" cy="200" rx="70" ry="82" fill="#f0bf98"/>
+  <path d="M130 196 C124 130 162 112 200 112 C240 112 276 130 270 196 C262 170 250 156 232 150 L220 166 L210 146 L196 168 L186 146 L170 164 C150 166 136 178 130 196 Z" fill="#e3b33a"/>
+  <ellipse cx="173" cy="192" rx="13" ry="15.0" fill="#fff"/>
+<ellipse cx="227" cy="192" rx="13" ry="15.0" fill="#fff"/>
+<circle cx="170" cy="190" r="6" fill="#16324a" stroke="none"/>
+<circle cx="224" cy="190" r="6" fill="#16324a" stroke="none"/><path d="M156 168 Q170 152 188 158" fill="none" stroke-width="7"/><path d="M212 158 Q230 152 244 168" fill="none" stroke-width="7"/>
+  <path d="M200 202 q-10 20 2 24" fill="none" stroke-width="5"/>
+  <ellipse cx="200" cy="250" rx="17" ry="13" fill="#7a1f1f"/><path d="M188 242 h24" stroke="#fff" stroke-width="4"/>
+  <path d="M282 168 q10 18 0 26 q-10 -8 0 -26 z" fill="#bfe6ff" stroke-width="3"/>
+  <path d="M296 204 q8 14 0 20 q-8 -6 0 -20 z" fill="#bfe6ff" stroke-width="3"/>
+  <rect x="284" y="214" width="34" height="62" rx="8" fill="#16324a"/>
+  <ellipse cx="300" cy="284" rx="18" ry="16" fill="#f0bf98"/>
+  <path d="M286 296 Q300 340 330 360" fill="none" stroke-width="22" stroke="#f07b2b"/>
+  <path d="M286 296 Q300 340 330 360" fill="none" stroke-width="0"/>
+</g>
+</g>
+<g stroke="#16324a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <g transform="rotate(-18 70 300)"><rect x="40" y="270" width="60" height="76" fill="#fff"/><path d="M50 290 h40 M50 304 h40 M50 318 h28" fill="none" stroke-width="3"/></g>
+  <g transform="rotate(14 120 350)"><rect x="96" y="320" width="54" height="68" fill="#fff"/><path d="M106 338 h34 M106 352 h34" fill="none" stroke-width="3"/></g>
+</g>
+<path d="M182 18 h184 a18 18 0 0 1 18 18 v36 a18 18 0 0 1 -18 18 h-150 l-26 34 l4 -34 h-26 a18 18 0 0 1 -18 -18 v-36 a18 18 0 0 1 18 -18 z" fill="#fff" stroke="#16324a" stroke-width="5" stroke-linejoin="round"/>
+<text x="274.0" y="64" text-anchor="middle" font-family="'Archivo Variable', 'Archivo', 'Arial Narrow', sans-serif" font-weight="800" font-size="25" fill="#16324a" style="font-stretch:72%" textLength="186" lengthAdjust="spacingAndGlyphs">¡Dice el jefe que…!</text>
+</g>
+</svg>

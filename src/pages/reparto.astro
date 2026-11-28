@@ -26,6 +26,14 @@ const retrato = (r?: { edicion: string; imagen: string }) => {
   return img;
 };
 
+const comics = import.meta.glob<string>('/src/assets/reparto/*.svg', { eager: true, query: '?raw', import: 'default' });
+const comic = (nombre?: string) => {
+  if (!nombre) return undefined;
+  const svg = comics[`/src/assets/reparto/${nombre}.svg`];
+  if (!svg) throw new Error(`Reparto: no encuentro el retrato src/assets/reparto/${nombre}.svg`);
+  return svg;
+};
+
 const totalPersonajes = grupos.reduce((n, g) => n + g.personajes.length, 0) + secundarios.length;
 ---
 
@@ -49,6 +57,7 @@ const totalPersonajes = grupos.reduce((n, g) => n + g.personajes.length, 0) + se
           <ul class="fichas">
             {g.personajes.map((p) => {
               const img = retrato(p.retrato);
+              const dibujo = img ? undefined : comic(p.comic);
               const primera = edicion(p.papeles[0].edicion);
               const deRetrato = p.retrato ? edicion(p.retrato.edicion) : undefined;
               return (
@@ -63,6 +72,8 @@ const totalPersonajes = grupos.reduce((n, g) => n + g.personajes.length, 0) + se
                         style={`object-position: ${p.retrato?.foco ?? '50% 50%'}`}
                         loading="lazy"
                       />
+                    ) : dibujo ? (
+                      <Fragment set:html={dibujo} />
                     ) : (
                       <span class="sin-retrato">
                         <span class="hito" aria-hidden="true">
@@ -193,6 +204,11 @@ const totalPersonajes = grupos.reduce((n, g) => n + g.personajes.length, 0) + se
     border: 2px solid var(--tinta);
     background: var(--papel-hondo);
     overflow: hidden;
+  }
+  .ficha-retrato :global(svg) {
+    display: block;
+    width: 100%;
+    height: 100%;
   }
   .ficha-retrato :global(img) {
     width: 100%;

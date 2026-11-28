@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Carlos, ilustración en estilo cómic">
+<g clip-path="url(#carlos-c)">
+<defs>
+  <pattern id="carlos-p" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="6.5" cy="6.5" r="3" fill="#16324a"/>
+  </pattern>
+  <clipPath id="carlos-c"><rect width="400" height="400"/></clipPath>
+</defs>
+<rect width="400" height="400" fill="#2c4f6b"/>
+<rect width="400" height="400" fill="url(#carlos-p)" opacity=".5"/>
+<g stroke="#16324a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M48 400 C56 318 116 286 200 282 C284 286 344 318 352 400 Z" fill="#5b5f66"/>
+  <path d="M150 292 Q200 330 250 292" fill="none"/>
+  <path d="M176 250 L176 290 Q200 302 224 290 L224 250" fill="#d9a27c"/>
+  <path d="M120 260 Q112 300 150 300 M280 260 Q288 300 250 300" fill="none" stroke-width="8"/>
+  <rect x="104" y="246" width="30" height="40" rx="12" fill="#e2463f"/><rect x="266" y="246" width="30" height="40" rx="12" fill="#e2463f"/>
+  <ellipse cx="128" cy="208" rx="11" ry="17" fill="#d9a27c"/>
+<ellipse cx="272" cy="208" rx="11" ry="17" fill="#d9a27c"/>
+<ellipse cx="200" cy="200" rx="70" ry="82" fill="#d9a27c"/>
+  <path d="M128 190 C120 118 160 104 196 110 C210 92 236 100 244 112 C262 108 284 130 272 190 C266 160 256 146 246 142 L236 160 L224 140 L206 162 L196 140 L176 158 L170 140 C150 150 136 166 128 190 Z" fill="#2b1d14"/>
+  <ellipse cx="173" cy="192" rx="13" ry="11.25" fill="#fff"/>
+<ellipse cx="227" cy="192" rx="13" ry="11.25" fill="#fff"/>
+<circle cx="169" cy="195" r="6" fill="#16324a" stroke="none"/>
+<circle cx="223" cy="195" r="6" fill="#16324a" stroke="none"/><path d="M155 168 Q172 164 188 168" fill="none" stroke-width="7"/><path d="M212 162 Q230 148 247 158" fill="none" stroke-width="7"/>
+  <path d="M200 202 q-10 20 2 24" fill="none" stroke-width="5"/>
+  <path d="M150 238 Q160 278 200 282 Q240 278 250 238" fill="none" stroke-width="3" stroke-dasharray="2 7"/>
+  <path d="M178 250 Q206 256 226 240" fill="none"/>
+  <path d="M90 400 L120 318 L290 318 L320 400 Z" fill="#c9cfd4"/>
+  <rect x="122" y="322" width="166" height="70" fill="#16324a" stroke-width="4"/>
+  <path d="M134 338 h40 M142 352 h70 M142 366 h50 M134 380 h30" stroke="#9fd6cf" stroke-width="5"/>
+  <path d="M220 338 h46" stroke="#f5d90a" stroke-width="5"/>
+</g>
+<path d="M172 18 h194 a18 18 0 0 1 18 18 v36 a18 18 0 0 1 -18 18 h-160 l-26 34 l4 -34 h-26 a18 18 0 0 1 -18 -18 v-36 a18 18 0 0 1 18 -18 z" fill="#fff" stroke="#16324a" stroke-width="5" stroke-linejoin="round"/>
+<text x="269.0" y="64" text-anchor="middle" font-family="'Archivo Variable', 'Archivo', 'Arial Narrow', sans-serif" font-weight="800" font-size="25" fill="#16324a" style="font-stretch:72%" textLength="196" lengthAdjust="spacingAndGlyphs">Esto lo reescribo yo</text>
+</g>
+</svg>

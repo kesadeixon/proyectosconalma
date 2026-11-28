@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="El Señor Lobo, ilustración en estilo cómic">
+<g clip-path="url(#senor-lobo-c)">
+<defs>
+  <pattern id="senor-lobo-p" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="6.5" cy="6.5" r="3" fill="#d9a800"/>
+  </pattern>
+  <clipPath id="senor-lobo-c"><rect width="400" height="400"/></clipPath>
+</defs>
+<rect width="400" height="400" fill="#f5d90a"/>
+<rect width="400" height="400" fill="url(#senor-lobo-p)" opacity=".5"/><g stroke="#16324a" stroke-width="5" stroke-linejoin="round">
+  <path d="M0 400 L0 300 Q20 330 35 290 Q50 320 60 270 Q80 310 95 285 Q110 330 120 400 Z" fill="#f07b2b"/>
+  <path d="M10 400 Q20 350 35 330 Q48 360 60 320 Q75 360 90 400 Z" fill="#f5d90a"/>
+  <path d="M280 400 Q290 330 305 300 Q320 335 335 280 Q350 330 365 300 Q380 340 400 290 L400 400 Z" fill="#f07b2b"/>
+  <path d="M300 400 Q312 350 325 335 Q340 365 352 330 Q368 365 385 400 Z" fill="#f5d90a"/>
+</g>
+<g stroke="#16324a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M55 400 C62 322 120 290 200 286 C280 290 338 322 345 400 Z" fill="#2b2b33"/>
+  <path d="M168 290 L200 400 L232 290 Z" fill="#fff"/>
+  <path d="M192 296 L208 296 L214 360 L200 380 L186 360 Z" fill="#c62828"/>
+  <path d="M176 252 L176 292 Q200 304 224 292 L224 252" fill="#efc29e"/>
+  <ellipse cx="128" cy="208" rx="11" ry="17" fill="#efc29e"/>
+<ellipse cx="272" cy="208" rx="11" ry="17" fill="#efc29e"/>
+<ellipse cx="200" cy="200" rx="70" ry="82" fill="#efc29e"/>
+  <path d="M130 198 C122 132 160 110 206 112 C252 114 278 140 270 198 C262 162 240 144 200 146 C206 136 222 130 236 132 C210 124 180 128 166 146 C150 156 136 172 130 198 Z" fill="#c9ccd1"/>
+  <ellipse cx="173" cy="192" rx="13" ry="10.5" fill="#fff"/>
+<ellipse cx="227" cy="192" rx="13" ry="10.5" fill="#fff"/>
+<circle cx="173" cy="193" r="6" fill="#16324a" stroke="none"/>
+<circle cx="227" cy="193" r="6" fill="#16324a" stroke="none"/><path d="M155 166 L188 164" fill="none" stroke-width="7"/><path d="M212 164 L245 166" fill="none" stroke-width="7"/>
+  <path d="M200 202 q-10 20 2 24" fill="none" stroke-width="5"/>
+  <path d="M180 243 Q205 255 222 239" fill="none"/>
+  <rect x="246" y="250" width="56" height="140" rx="22" fill="#c62828"/>
+  <path d="M258 250 v-18 h32 v18" fill="#2b2b33"/>
+  <path d="M290 238 q40 -6 52 -36" fill="none" stroke-width="8"/>
+  <path d="M338 194 l14 -10 l4 16 z" fill="#2b2b33"/>
+  <rect x="256" y="296" width="36" height="40" fill="#fff" stroke-width="3"/>
+  <ellipse cx="248" cy="320" rx="18" ry="20" fill="#efc29e"/>
+</g>
+<path d="M34 18 h154 a18 18 0 0 1 18 18 v36 a18 18 0 0 1 -18 18 h-26 l4 34 l-26 -34 h-120 a18 18 0 0 1 -18 -18 v-36 a18 18 0 0 1 18 -18 z" fill="#fff" stroke="#16324a" stroke-width="5" stroke-linejoin="round"/>
+<text x="111.0" y="64" text-anchor="middle" font-family="'Archivo Variable', 'Archivo', 'Arial Narrow', sans-serif" font-weight="800" font-size="27" fill="#16324a" style="font-stretch:72%" textLength="156" lengthAdjust="spacingAndGlyphs">Ya lo apago yo</text>
+</g>
+</svg>

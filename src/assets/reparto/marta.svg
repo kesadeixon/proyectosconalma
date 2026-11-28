@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Marta, ilustración en estilo cómic">
+<g clip-path="url(#marta-c)">
+<defs>
+  <pattern id="marta-p" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="6.5" cy="6.5" r="3" fill="#d9708a"/>
+  </pattern>
+  <clipPath id="marta-c"><rect width="400" height="400"/></clipPath>
+</defs>
+<rect width="400" height="400" fill="#f6a9b8"/>
+<rect width="400" height="400" fill="url(#marta-p)" opacity=".5"/>
+<g stroke="#16324a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M55 400 C62 324 120 292 200 288 C280 292 338 324 345 400 Z" fill="#16324a"/>
+  <path d="M170 292 L200 360 L230 292 Z" fill="#fff"/>
+  <path d="M176 252 L176 294 Q200 306 224 294 L224 252" fill="#f2c9a6"/>
+  <path d="M120 250 C108 150 140 108 200 108 C260 108 292 150 280 250 L262 250 C262 200 250 160 200 158 C150 160 138 200 138 250 Z" fill="#8a3b22"/>
+  <ellipse cx="128" cy="208" rx="11" ry="17" fill="#f2c9a6"/>
+<ellipse cx="272" cy="208" rx="11" ry="17" fill="#f2c9a6"/>
+<ellipse cx="200" cy="200" rx="70" ry="82" fill="#f2c9a6"/>
+  <path d="M130 196 C128 140 160 116 200 116 C246 116 274 144 270 196 C254 168 236 150 196 152 C176 166 156 178 130 196 Z" fill="#8a3b22"/>
+  <ellipse cx="173" cy="192" rx="13" ry="15.0" fill="#fff"/>
+<ellipse cx="227" cy="192" rx="13" ry="15.0" fill="#fff"/>
+<circle cx="173" cy="192" r="6" fill="#16324a" stroke="none"/>
+<circle cx="227" cy="192" r="6" fill="#16324a" stroke="none"/><path d="M154 160 L188 170" fill="none" stroke-width="7"/><path d="M212 170 L246 160" fill="none" stroke-width="7"/><rect x="150" y="173" width="46" height="38" rx="10" fill="none" stroke-width="5"/>
+<rect x="204" y="173" width="46" height="38" rx="10" fill="none" stroke-width="5"/>
+<path d="M196 192 h8" stroke-width="5"/>
+  <path d="M200 202 q-10 20 2 24" fill="none" stroke-width="5"/>
+  <path d="M180 245 L220 243" fill="none"/>
+  <g transform="rotate(-8 290 330)">
+    <rect x="236" y="282" width="128" height="96" fill="#f5d90a"/>
+    <path d="M236 282 l24 -14 h40 l10 14" fill="#f5d90a"/>
+    <g transform="rotate(-12 300 330)"><rect x="256" y="312" width="92" height="32" fill="#fff" stroke="#c62828" stroke-width="4"/>
+    <text x="302" y="336" text-anchor="middle" font-family="'Archivo Variable', 'Archivo', 'Arial Narrow', sans-serif" font-weight="800" font-size="20" fill="#c62828" stroke="none" style="font-stretch:75%" textLength="76" lengthAdjust="spacingAndGlyphs">URGENTE</text></g>
+  </g>
+  <ellipse cx="238" cy="352" rx="18" ry="16" fill="#f2c9a6"/>
+</g>
+<path d="M34 18 h204 a18 18 0 0 1 18 18 v36 a18 18 0 0 1 -18 18 h-26 l4 34 l-26 -34 h-170 a18 18 0 0 1 -18 -18 v-36 a18 18 0 0 1 18 -18 z" fill="#fff" stroke="#16324a" stroke-width="5" stroke-linejoin="round"/>
+<text x="136.0" y="64" text-anchor="middle" font-family="'Archivo Variable', 'Archivo', 'Arial Narrow', sans-serif" font-weight="800" font-size="24" fill="#16324a" style="font-stretch:72%" textLength="206" lengthAdjust="spacingAndGlyphs">¡Lo necesito para ayer!</text>
+</g>
+</svg>

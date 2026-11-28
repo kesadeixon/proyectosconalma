@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="El cuñado, ilustración en estilo cómic">
+<g clip-path="url(#cunado-c)">
+<defs>
+  <pattern id="cunado-p" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="6.5" cy="6.5" r="3" fill="#5fa8a0"/>
+  </pattern>
+  <clipPath id="cunado-c"><rect width="400" height="400"/></clipPath>
+</defs>
+<rect width="400" height="400" fill="#9fd6cf"/>
+<rect width="400" height="400" fill="url(#cunado-p)" opacity=".5"/>
+<g stroke="#16324a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M50 400 C60 322 118 292 200 288 C282 292 340 322 350 400 Z" fill="#e2463f"/>
+  <path d="M168 292 L200 330 L232 292 L222 284 L200 304 L178 284 Z" fill="#fff"/>
+  <path d="M176 252 L176 292 Q200 304 224 292 L224 252" fill="#e8b08a"/>
+  <ellipse cx="128" cy="208" rx="11" ry="17" fill="#e8b08a"/>
+<ellipse cx="272" cy="208" rx="11" ry="17" fill="#e8b08a"/>
+<ellipse cx="200" cy="200" rx="70" ry="82" fill="#e8b08a"/>
+  <path d="M130 200 C128 168 136 150 146 142 C150 168 150 182 146 214 Z" fill="#7a5a3a"/>
+  <path d="M270 200 C272 168 264 150 254 142 C250 168 250 182 254 214 Z" fill="#7a5a3a"/>
+  <rect x="146" y="118" width="108" height="26" rx="12" fill="#16324a"/>
+  <rect x="150" y="122" width="44" height="18" rx="8" fill="#3c6e8f" stroke-width="3"/><rect x="206" y="122" width="44" height="18" rx="8" fill="#3c6e8f" stroke-width="3"/>
+  <ellipse cx="173" cy="192" rx="13" ry="12.0" fill="#fff"/>
+<ellipse cx="227" cy="192" rx="13" ry="12.0" fill="#fff"/>
+<circle cx="177" cy="194" r="6" fill="#16324a" stroke="none"/>
+<circle cx="231" cy="194" r="6" fill="#16324a" stroke="none"/><path d="M155 168 Q172 164 188 168" fill="none" stroke-width="7"/><path d="M212 162 Q230 148 247 158" fill="none" stroke-width="7"/>
+  <path d="M200 202 q-10 20 2 24" fill="none" stroke-width="5"/>
+  <path d="M168 232 Q184 222 200 230 Q216 222 232 232 Q220 246 200 238 Q180 246 168 232 Z" fill="#7a5a3a"/>
+  <path d="M178 254 Q206 260 226 244" fill="none"/>
+  <ellipse cx="300" cy="300" rx="20" ry="24" fill="#e8b08a"/>
+  <path d="M296 278 L296 236" stroke-width="16" stroke="#e8b08a"/><path d="M296 278 L296 236" fill="none" stroke-width="0"/>
+  <path d="M286 280 Q286 232 296 230 Q306 232 306 280" fill="#e8b08a"/>
+  <rect x="70" y="300" width="64" height="100" rx="10" fill="#16324a"/>
+  <rect x="78" y="310" width="48" height="74" rx="4" fill="#fff" stroke-width="3"/>
+  <path d="M86 324 h30 a6 6 0 0 1 6 6 v8 a6 6 0 0 1 -6 6 h-22 l-8 7 v-7 a6 6 0 0 1 -6 -6 v-8 a6 6 0 0 1 6 -6 z" fill="#9fd6cf" stroke-width="3"/>
+  <path d="M88 362 h28 M88 372 h20" stroke-width="3"/>
+</g>
+<path d="M152 18 h214 a18 18 0 0 1 18 18 v36 a18 18 0 0 1 -18 18 h-180 l-26 34 l4 -34 h-26 a18 18 0 0 1 -18 -18 v-36 a18 18 0 0 1 18 -18 z" fill="#fff" stroke="#16324a" stroke-width="5" stroke-linejoin="round"/>
+<text x="259.0" y="64" text-anchor="middle" font-family="'Archivo Variable', 'Archivo', 'Arial Narrow', sans-serif" font-weight="800" font-size="24" fill="#16324a" style="font-stretch:72%" textLength="216" lengthAdjust="spacingAndGlyphs">Me lo ha dicho ChatGPT</text>
+</g>
+</svg>

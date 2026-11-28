@@ -93,7 +93,7 @@ Todo en `src/config.ts`:
 
 El texto de **Sobre mí** (`src/pages/sobre-mi.astro`) es un borrador: ajústalo a tu gusto.
 
-La página **Reparto** (`/reparto/`) sale de `src/data/reparto.ts`: cada personaje tiene su lema, sus papeles (con la carpeta de la edición) y, si quieres, un retrato tomado de las imágenes de esa edición. Para añadir uno, copia una ficha. Si escribes mal el nombre de una edición o de una imagen, la web no se publica y el error te dice cuál es.
+La página **Reparto** (`/reparto/`) sale de `src/data/reparto.ts`: cada personaje tiene su lema, sus papeles (con la carpeta de la edición) y, si quieres, un retrato tomado de las imágenes de esa edición. Para añadir uno, copia una ficha. Quien no tiene una ilustración original en su edición lleva un retrato dibujado en cómic (`src/assets/reparto/`, generados con `scripts/retratos/comic.py`). Si escribes mal el nombre de una edición o de una imagen, la web no se publica y el error te dice cuál es.
 
 ## Estructura
 

@@ -1,9 +1,10 @@
 // El reparto de Proyectos con Alma y Tecnología.
-// Solo personajes de ficción: ni familia, ni amigos, ni personas reales, ni personajes de cine o series.
+// Solo personajes de ficción (todos los nombres son inventados): ni familia, ni amigos, ni personas reales, ni personajes de cine o series.
 //
 // Para añadir un personaje, copia una ficha y cambia los datos:
 //  - `edicion` es el nombre de la carpeta de la edición en src/content/ediciones/ (si no existe, la web no se construye y te lo dice).
 //  - `retrato` es opcional: una imagen de esa carpeta. Sin retrato, se muestra el rombo con el emoji de su primera edición.
+//  - `comic` es la alternativa: un retrato dibujado en src/assets/reparto/ (los genera scripts/retratos/comic.py).
 //  - `foco` ajusta el encuadre del retrato (posición CSS, por ejemplo "20% 50%" para quedarse con la parte izquierda).
 
 export interface Papel {
@@ -16,6 +17,8 @@ export interface Personaje {
   lema: string;
   papeles: Papel[];
   retrato?: { edicion: string; imagen: string; foco?: string };
+  /** Retrato dibujado en cómic, en src/assets/reparto/<nombre>.svg (para quien no tiene ilustración en su edición). */
+  comic?: string;
 }
 
 export interface Grupo {
@@ -69,6 +72,7 @@ export const grupos: Grupo[] = [
       },
       {
         nombre: 'Toñi',
+        comic: 'toni',
         lema: 'De parroquiana a consultora, y de consultora a camarera',
         papeles: [
           { papel: 'Parroquiana del Bar Tolo', edicion: 'kickoff' },
@@ -87,6 +91,7 @@ export const grupos: Grupo[] = [
       },
       {
         nombre: 'El cuñado',
+        comic: 'cunado',
         lema: 'El riesgo que nadie registra',
         papeles: [
           { papel: 'Cuenta la misma anécdota en cada reunión familiar', edicion: 'historias-de-un-sprint-infinito' },
@@ -122,6 +127,7 @@ export const grupos: Grupo[] = [
       },
       {
         nombre: 'Marta',
+        comic: 'marta',
         lema: 'Tres Martas, tres historias',
         papeles: [
           { papel: 'Clienta que lo encarga todo con urgencia', edicion: 'inception' },
@@ -137,6 +143,7 @@ export const grupos: Grupo[] = [
       },
       {
         nombre: 'Carlos',
+        comic: 'carlos',
         lema: 'Para bien o para mal, siempre vuelve',
         papeles: [
           { papel: 'Desarrollador senior brillante… y tóxico', edicion: 'mierda-vuelve-carlos' },
@@ -196,11 +203,13 @@ export const grupos: Grupo[] = [
       },
       {
         nombre: 'El Señor Lobo',
+        comic: 'senor-lobo',
         lema: 'El síndrome del Señor Lobo',
         papeles: [{ papel: 'Tantos años apagando fuegos que, cuando no los hay, empieza a generarlos', edicion: 'el-problema-del-equipo-perfecto' }],
       },
       {
         nombre: 'El Corre-ve-y-dile',
+        comic: 'corre-ve-y-dile',
         lema: 'El Recadero del Pánico',
         papeles: [{ papel: 'El PM en modo supervivencia: su foco no está en el equipo, está en cubrirse', edicion: 'se-busca-pm' }],
       },
@@ -235,5 +244,14 @@ export const secundarios: { nombre: string; papel: string; edicion: string }[] =
   { nombre: 'El señor Roca', papel: 'cliente del Bar Tolo', edicion: 'marchandoooo-una-de' },
   { nombre: 'Vera', papel: 'Recursos Humanos', edicion: 'ni-un-mal-gesto-ni-una-buena-accion' },
   { nombre: 'Rubén', papel: 'sobrino de Paco, estudiante de máster', edicion: 'a-fuego-lento' },
+  { nombre: 'Lorenzo', papel: 'jefe del «ordeno y mando»', edicion: 'el-despertar-de-la-fuerza' },
+  { nombre: 'Rober, Clara y Amalia', papel: 'el equipo que solo hace lo que dice Lorenzo', edicion: 'el-despertar-de-la-fuerza' },
+  { nombre: 'Felipe', papel: 'director brillante que balbucea ante cualquier conversación difícil', edicion: 'penitencia' },
+  { nombre: 'Juan', papel: 'jefe, director de la oficina de Madrid y alma de la preventa', edicion: 'inside-cynefin' },
+  { nombre: 'Raúl', papel: 'el goleador que no quería subir de categoría', edicion: 'jugando-a-ganar' },
+  { nombre: 'Juan Antonio', papel: 'director de RRHH: «Motivadito, se viene de casa»', edicion: 'arre-borriquito' },
+  { nombre: 'Juanqui', papel: 'consultor con mil batallas a la espalda y cara de póker', edicion: 'el-cliente-siempre-tiene-razon' },
+  { nombre: 'David', papel: 'el director que repite que eso lo hemos hecho mil veces', edicion: 'el-cliente-siempre-tiene-razon' },
+  { nombre: 'Ramón', papel: '«eso ya lo tiene Ramón controlado»', edicion: 'organizaciones-bromuro' },
   { nombre: 'Tomás', papel: 'doctor en física que explica el entrelazamiento cuántico con una servilleta', edicion: 'solo-se-que-no-se-nada' },
 ];
