@@ -64,7 +64,7 @@ El RSS de Substack solo trae las últimas ~20 ediciones. Las anteriores se carga
 
 ⚠️ **Ese zip contiene tu lista de suscriptores.** No lo subas nunca al repositorio (el `.gitignore` ya bloquea los `.zip`). El importador solo lee `posts.csv` y la carpeta `posts/`.
 
-Si no tienes Node a mano, puedes pasarle el zip a Claude para que lo convierta. Si la conversión se hace sin conexión (`--sin-red`), las imágenes y portadas quedan enlazadas a Substack, y la siguiente sincronización las descarga.
+El importador no toca las ediciones que ya están en la web (añade `--sobrescribir` si quieres rehacerlas). Si no tienes Node a mano, puedes pasarle el zip a Claude para que lo convierta. Si la conversión se hace sin conexión (`--sin-red`), las imágenes y portadas quedan enlazadas a Substack, y la siguiente sincronización las descarga.
 
 ## Día a día
 
