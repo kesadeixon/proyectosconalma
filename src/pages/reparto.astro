@@ -1,0 +1,318 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Suscribirse from '../components/Suscribirse.astro';
+import { SITIO } from '../config';
+import { ediciones } from '../lib';
+import { grupos, secundarios } from '../data/reparto';
+
+const todas = await ediciones();
+const porId = new Map(todas.map((e) => [e.id, e]));
+const edicion = (id: string) => {
+  const e = porId.get(id);
+  if (!e) throw new Error(`Reparto: no existe la edición "${id}" (revisa src/data/reparto.ts)`);
+  return e;
+};
+
+const imagenes = import.meta.glob<ImageMetadata>('/src/content/ediciones/*/*.{jpg,jpeg,png,gif,webp,avif}', {
+  eager: true,
+  import: 'default',
+});
+const retrato = (r?: { edicion: string; imagen: string }) => {
+  if (!r) return undefined;
+  const img = imagenes[`/src/content/ediciones/${r.edicion}/${r.imagen}`];
+  if (!img) throw new Error(`Reparto: no encuentro la imagen ${r.edicion}/${r.imagen}`);
+  return img;
+};
+
+const totalPersonajes = grupos.reduce((n, g) => n + g.personajes.length, 0) + secundarios.length;
+---
+
+<Base titulo="Reparto" descripcion={`Los personajes de ${SITIO.newsletter}: quiénes son y en qué ediciones salen.`}>
+  <div class="contenedor">
+    <header class="cabecera-reparto">
+      <h1>Reparto</h1>
+      <p>
+        {totalPersonajes} personajes y ni un solo casting. Son de ficción, aunque seguro que a más de uno le pones cara. Pincha en
+        cualquier papel para leer la edición donde sale.
+      </p>
+    </header>
+
+    {
+      grupos.map((g) => (
+        <section class="grupo" aria-labelledby={`g-${g.titulo}`}>
+          <div class="grupo-cabecera">
+            <h2 id={`g-${g.titulo}`}>{g.titulo}</h2>
+            <p>{g.intro}</p>
+          </div>
+          <ul class="fichas">
+            {g.personajes.map((p) => {
+              const img = retrato(p.retrato);
+              const primera = edicion(p.papeles[0].edicion);
+              const deRetrato = p.retrato ? edicion(p.retrato.edicion) : undefined;
+              return (
+                <li class="ficha">
+                  <figure class="ficha-retrato">
+                    {img ? (
+                      <Image
+                        src={img}
+                        alt={`${p.nombre}, en la ilustración de «${deRetrato!.data.titulo}»`}
+                        widths={[320, 480, 720].filter((w) => w <= img.width)}
+                        sizes="(min-width: 76rem) 22rem, (min-width: 40rem) 45vw, 90vw"
+                        style={`object-position: ${p.retrato?.foco ?? '50% 50%'}`}
+                        loading="lazy"
+                      />
+                    ) : (
+                      <span class="sin-retrato">
+                        <span class="hito" aria-hidden="true">
+                          <span>{primera.data.emoji ?? '◆'}</span>
+                        </span>
+                        <span class="sin-retrato-texto">Sin retrato (de momento)</span>
+                      </span>
+                    )}
+                  </figure>
+                  <div class="ficha-texto">
+                    <h3>{p.nombre}</h3>
+                    <p class="ficha-lema">{p.lema}</p>
+                    <p class="ficha-cuenta">{p.papeles.length === 1 ? '1 papel' : `${p.papeles.length} papeles`}</p>
+                    <ol class="papeles">
+                      {p.papeles.map((pa) => {
+                        const e = edicion(pa.edicion);
+                        return (
+                          <li>
+                            <span class="papel">{pa.papel}</span>
+                            <a href={`/ediciones/${e.id}/`}>
+                              {e.data.emoji && <span aria-hidden="true">{e.data.emoji} </span>}
+                              {e.data.titulo}
+                            </a>
+                          </li>
+                        );
+                      })}
+                    </ol>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))
+    }
+
+    <section class="creditos" aria-labelledby="creditos-titulo">
+      <div class="grupo-cabecera">
+        <h2 id="creditos-titulo">Y también</h2>
+        <p>Salieron una vez, hicieron su trabajo y se fueron sin pedir aplausos. Por orden de aparición.</p>
+      </div>
+      <ol class="creditos-lista">
+        {
+          secundarios
+            .map((s) => ({ ...s, e: edicion(s.edicion) }))
+            .sort((a, b) => a.e.data.fecha.valueOf() - b.e.data.fecha.valueOf())
+            .map((s) => (
+              <li>
+                <span class="credito-nombre">
+                  <strong>{s.nombre}</strong>
+                  <span class="credito-papel">{s.papel}</span>
+                </span>
+                <span class="credito-puntos" aria-hidden="true" />
+                <a href={`/ediciones/${s.e.id}/`}>{s.e.data.titulo}</a>
+              </li>
+            ))
+        }
+      </ol>
+    </section>
+
+    <div class="final">
+      <Suscribirse titulo="¿Quién saldrá el próximo viernes?" />
+    </div>
+  </div>
+</Base>
+
+<style>
+  .cabecera-reparto {
+    padding-block: clamp(2rem, 6vw, 4rem) 1rem;
+    display: grid;
+    gap: 1rem;
+  }
+  h1 {
+    font-size: clamp(3rem, 10vw, 8rem);
+    font-weight: 800;
+    font-stretch: 68%;
+    line-height: 0.9;
+    letter-spacing: -0.025em;
+  }
+  .cabecera-reparto p {
+    margin: 0;
+    max-width: 48ch;
+    font-size: var(--t-2);
+    color: var(--grafito);
+    margin-left: clamp(0rem, 18vw, 16rem);
+  }
+
+  .grupo,
+  .creditos {
+    margin-top: clamp(3rem, 7vw, 5rem);
+  }
+  .grupo-cabecera {
+    display: grid;
+    grid-template-columns: minmax(9rem, 12rem) minmax(0, 1fr);
+    gap: 0.5rem 2rem;
+    align-items: baseline;
+    border-top: 2px solid var(--tinta);
+    padding-top: 1rem;
+    margin-bottom: 1.75rem;
+  }
+  .grupo-cabecera h2 {
+    font-size: var(--t-4);
+    font-stretch: 78%;
+    font-weight: 800;
+  }
+  .grupo-cabecera p {
+    margin: 0;
+    max-width: 56ch;
+    color: var(--grafito);
+  }
+
+  .fichas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr));
+    gap: 2.5rem 1.75rem;
+  }
+  .ficha {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 1rem;
+  }
+  .ficha-retrato {
+    margin: 0;
+    aspect-ratio: 1;
+    border: 2px solid var(--tinta);
+    background: var(--papel-hondo);
+    overflow: hidden;
+  }
+  .ficha-retrato :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .sin-retrato {
+    height: 100%;
+    display: grid;
+    place-items: center;
+    align-content: center;
+    gap: 1rem;
+    background-image: linear-gradient(var(--cuadricula) 1px, transparent 1px),
+      linear-gradient(90deg, var(--cuadricula) 1px, transparent 1px);
+    background-size: 1.5rem 1.5rem;
+  }
+  .sin-retrato .hito {
+    --lado: 7rem;
+  }
+  .sin-retrato-texto {
+    font-family: var(--sans);
+    font-size: var(--t-0);
+    color: var(--grafito);
+    background: var(--papel-hondo);
+    padding: 0.1rem 0.4rem;
+  }
+
+  .ficha-texto h3 {
+    font-size: var(--t-4);
+    font-stretch: 75%;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+  .ficha-lema {
+    margin: 0.3rem 0 0;
+    font-style: italic;
+    color: var(--grafito);
+    line-height: 1.4;
+  }
+  .ficha-cuenta {
+    margin: 0.9rem 0 0.35rem;
+    font-family: var(--sans);
+    font-size: var(--t-0);
+    font-weight: 650;
+  }
+  .papeles {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+  .papeles li {
+    display: grid;
+    gap: 0.15rem;
+    padding-block: 0.5rem;
+    border-top: 1px solid var(--cuadricula);
+  }
+  .papel {
+    color: var(--tinta);
+  }
+  .papeles a {
+    font-size: var(--t-0);
+    color: var(--grafito);
+    width: fit-content;
+  }
+
+  .creditos-lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    columns: 2 26rem;
+    column-gap: 3rem;
+  }
+  .creditos-lista li {
+    break-inside: avoid;
+    display: grid;
+    grid-template-columns: auto minmax(1.5rem, 1fr) auto;
+    align-items: end;
+    gap: 0.5rem;
+    padding-block: 0.55rem;
+    font-family: var(--sans);
+  }
+  .credito-nombre {
+    display: grid;
+    max-width: 17rem;
+  }
+  .credito-nombre strong {
+    font-weight: 700;
+    font-stretch: 90%;
+    line-height: 1.2;
+  }
+  .credito-papel {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: var(--t-0);
+    color: var(--grafito);
+    line-height: 1.35;
+  }
+  .credito-puntos {
+    border-bottom: 2px dotted var(--cuadricula);
+    margin-bottom: 0.35rem;
+  }
+  .creditos-lista a {
+    font-size: var(--t-0);
+    text-align: right;
+    max-width: 11rem;
+  }
+
+  .final {
+    margin-top: 4rem;
+  }
+
+  @media (max-width: 44rem) {
+    .grupo-cabecera {
+      grid-template-columns: 1fr;
+    }
+    .cabecera-reparto p {
+      margin-left: 0;
+    }
+  }
+</style>

@@ -48,6 +48,7 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
       <nav aria-label="Principal">
         <ul>
           <li><a href="/ediciones/" aria-current={actual('/ediciones/') ? 'page' : undefined}>Ediciones</a></li>
+          <li><a href="/reparto/" aria-current={actual('/reparto/') ? 'page' : undefined}>Reparto</a></li>
           <li><a href="/sobre-mi/" aria-current={actual('/sobre-mi/') ? 'page' : undefined}>Sobre mí</a></li>
           <li><a class="nav-suscribirse" href={SITIO.suscribirse}>Suscribirme</a></li>
         </ul>
@@ -98,6 +99,8 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
   }
   nav ul {
     display: flex;
+    flex-wrap: wrap;
+    row-gap: 0.5rem;
     gap: clamp(0.9rem, 2.5vw, 1.75rem);
     list-style: none;
     margin: 0;
@@ -105,6 +108,7 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
     align-items: center;
   }
   nav a {
+    white-space: nowrap;
     text-decoration-thickness: 0;
     text-decoration-color: transparent;
     font-size: var(--t-1);
