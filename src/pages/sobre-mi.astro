@@ -4,7 +4,6 @@ import Suscribirse from '../components/Suscribirse.astro';
 import { SITIO } from '../config';
 ---
 
-<!-- Borrador: revisa y ajusta este texto a tu gusto. -->
 <Base titulo="Sobre mí" descripcion={`Quién es ${SITIO.nombre} y por qué escribe ${SITIO.newsletter}.`}>
   <article class="sobre contenedor">
     <h1>Sobre mí</h1>
@@ -14,10 +13,13 @@ import { SITIO } from '../config';
         explica al comité por qué el verde del informe no era tan verde, y el que se queda el último recogiendo los post-its.
       </p>
       <p>
-        He trabajado en gestión de proyectos, transformación digital, agilidad y oficinas de proyectos (PMO), casi siempre en
-        organizaciones grandes, donde la distancia entre cómo se supone que funcionan las cosas y cómo funcionan de verdad da
-        para escribir cada semana. Hoy trabajo por mi cuenta con <strong>Smartway</strong>, acompañando a equipos y clientes en
-        sus proyectos, a veces en solitario y a veces junto a otros profesionales.
+        He visto proyectos nacer con champán y morir sin funeral. Zombis con presupuesto, sandías con el informe en verde y
+        comités donde se decidía todo menos lo importante. Casi siempre en organizaciones grandes, donde la distancia entre cómo
+        se supone que funcionan las cosas y cómo funcionan de verdad da para escribir cada semana.
+      </p>
+      <p>
+        Hoy voy por libre. A qué me dedico exactamente es lo de menos: digamos que suelo aparecer cuando el semáforo ya no está
+        tan verde, aunque el informe diga lo contrario. El resto, mejor con un café delante.
       </p>
       <p>
         En <em>{SITIO.newsletter}</em> cuento lo que he aprendido: la parte técnica, sí, pero sobre todo la humana. Los
@@ -28,6 +30,31 @@ import { SITIO } from '../config';
         Esta web es el archivo completo de la newsletter y, poco a poco, el sitio donde iré ordenando todo ese material.
       </p>
     </div>
+
+    <section class="hablamos" aria-labelledby="hablamos-titulo">
+      <h2 id="hablamos-titulo">¿Hablamos?</h2>
+      <p>
+        Si algo de lo que lees te suena demasiado, o tienes entre manos un proyecto que huele a sandía, escríbeme. Prometo
+        leerlo (el correo, no el acta).
+      </p>
+      <div class="hablamos-acciones">
+        {
+          SITIO.email && (
+            <a class="boton boton--principal" href={`mailto:${SITIO.email}`}>
+              Escríbeme a {SITIO.email}
+            </a>
+          )
+        }
+        {
+          SITIO.linkedin && (
+            <a class="boton boton--secundario" href={SITIO.linkedin} rel="me">
+              Conecta conmigo en LinkedIn
+            </a>
+          )
+        }
+      </div>
+    </section>
+
     <div class="sobre-final">
       <Suscribirse />
     </div>
@@ -58,11 +85,36 @@ import { SITIO } from '../config';
   .sobre-texto p {
     margin: 0 0 1.25em;
   }
+  .hablamos {
+    max-width: var(--lectura);
+    margin: 3rem 0 0 clamp(0rem, 18vw, 16rem);
+    padding-top: 1.5rem;
+    border-top: 2px solid var(--tinta);
+  }
+  .hablamos h2 {
+    font-size: var(--t-4);
+    font-stretch: 78%;
+    font-weight: 800;
+  }
+  .hablamos p {
+    margin: 0.75rem 0 1.25rem;
+    font-size: 1.1875rem;
+    line-height: 1.65;
+  }
+  .hablamos-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  .hablamos-acciones .boton {
+    overflow-wrap: anywhere;
+  }
   .sobre-final {
     margin-top: 3rem;
   }
   @media (max-width: 52rem) {
-    .sobre-texto {
+    .sobre-texto,
+    .hablamos {
       margin-left: 0;
     }
   }

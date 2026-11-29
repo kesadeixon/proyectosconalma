@@ -8,9 +8,9 @@ export const SITIO = {
     'Gestión de proyectos contada desde dentro. Más de 25 años dirigiendo proyectos de tecnología, transformación digital y PMO, y una newsletter cada viernes.',
   substack: 'https://proyectosconalmaytecnologia.substack.com',
   suscribirse: 'https://proyectosconalmaytecnologia.substack.com/subscribe',
-  // Déjalo vacío para que no aparezca.
+  // Déjalos vacíos para que no aparezcan. El email sale en el pie de todas las páginas y en «Sobre mí».
   linkedin: '',
-  email: '',
+  email: 'hola@proyectosconalma.es',
 };
 
 /**
