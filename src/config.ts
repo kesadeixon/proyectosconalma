@@ -9,7 +9,7 @@ export const SITIO = {
   substack: 'https://proyectosconalmaytecnologia.substack.com',
   suscribirse: 'https://proyectosconalmaytecnologia.substack.com/subscribe',
   // Déjalos vacíos para que no aparezcan. El email sale en el pie de todas las páginas y en «Sobre mí».
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/joseantonioquesada/',
   email: 'hola@proyectosconalma.es',
 };
 
