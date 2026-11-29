@@ -97,6 +97,8 @@ La página **Reparto** (`/reparto/`) sale de `src/data/reparto.ts`: cada persona
 
 La **Caja de herramientas** (`/herramientas/`) sale de `src/data/herramientas.ts`: cada herramienta tiene su cajón, para qué sirve, cuándo sacarla, «ojo con…», una frase opcional de la edición y las ediciones donde sale. Cada ficha tiene su enlace directo, por ejemplo `proyectosconalma.es/herramientas/#cynefin`.
 
+**Fauna de proyecto** (`/fauna/`) es el álbum de cromos que se regala a quien se suscribe: se enlaza desde el correo de bienvenida de Substack y no sale en el menú. Sale de `src/data/fauna.ts`: cuatro colecciones de tres cromos y un cromo brillante, cada uno con su edición, retrato, hábitat, frase típica, daño, cómo lidiar con él y rareza. Cada cromo tiene enlace directo, por ejemplo `proyectosconalma.es/fauna/#fermin`. El botón «Me lo he cruzado» se guarda solo en el navegador de cada visitante.
+
 La página **Libros** (`/libros/`) sale de `src/data/libros.ts`: los de cabecera (con por qué los recomiendo) y los citados de gestión y clásicos. Los enlaces de compra son búsquedas en Amazon; si tienes código de afiliado, ponlo en `amazonAfiliado` dentro de `src/config.ts` y se añade solo.
 
 ## Estructura

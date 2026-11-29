@@ -245,4 +245,26 @@ svg('corre-ve-y-dile', 'El Corre-ve-y-dile', fondo('corre-ve-y-dile', '#8ec5ea',
 </g>
 {bocadillo('¡Dice el jefe que…!', 'der', 220, 25)}''')
 
+# ---------------------------------------------------------------- El Agorero (Fauna de proyecto)
+piel = '#e9b892'
+svg('agorero', 'El Agorero', fondo('agorero', '#b9c4cc', '#8c99a3') + f'''
+<g {TRAZO}>
+  <g transform="translate(-70 -24) scale(.72)">
+    <path d="M100 150 Q96 112 132 110 Q142 82 176 90 Q196 66 226 84 Q258 76 266 108 Q300 110 296 146 Q296 166 270 166 L126 166 Q100 166 100 150 Z" fill="#5f6b75"/>
+    <path d="M140 180 l-10 26 M180 182 l-10 26 M220 182 l-10 26 M260 180 l-10 26" fill="none" stroke="#2f6fa8" stroke-width="7"/>
+  </g>
+  <path d="M55 400 C62 324 120 292 200 288 C280 292 338 324 345 400 Z" fill="#4a7a5c"/>
+  <path d="M170 292 L200 322 L230 292" fill="#fff"/>
+  <path d="M176 252 L176 294 Q200 306 224 294 L224 252" fill="{piel}"/>
+  {cabeza(piel, 222)}
+  <path d="M132 214 C128 186 140 168 162 162 C176 158 188 166 200 166 C214 166 226 158 240 162 C262 168 274 186 268 214 C258 196 240 188 200 190 C160 188 142 196 132 214 Z" fill="#6b4a33"/>
+  {ojos(214, mirada=(-3, 2), cejas='firme', gafas=True, abiertos=0.8)}
+  {nariz(232)}
+  <path d="M178 270 Q200 258 222 270" fill="none"/>
+  <path d="M90 372 Q140 330 200 344 Q260 330 310 372 L300 400 L100 400 Z" fill="#3c6650"/>
+  <ellipse cx="150" cy="352" rx="22" ry="15" fill="{piel}"/>
+  <ellipse cx="250" cy="352" rx="22" ry="15" fill="{piel}"/>
+</g>
+{bocadillo('Esto no me cuadra', 'der', 210, 26)}''')
+
 print('ok')

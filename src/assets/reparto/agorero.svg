@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="El Agorero, ilustración en estilo cómic">
+<g clip-path="url(#agorero-c)">
+<defs>
+  <pattern id="agorero-p" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="6.5" cy="6.5" r="3" fill="#8c99a3"/>
+  </pattern>
+  <clipPath id="agorero-c"><rect width="400" height="400"/></clipPath>
+</defs>
+<rect width="400" height="400" fill="#b9c4cc"/>
+<rect width="400" height="400" fill="url(#agorero-p)" opacity=".5"/>
+<g stroke="#16324a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <g transform="translate(-70 -24) scale(.72)">
+    <path d="M100 150 Q96 112 132 110 Q142 82 176 90 Q196 66 226 84 Q258 76 266 108 Q300 110 296 146 Q296 166 270 166 L126 166 Q100 166 100 150 Z" fill="#5f6b75"/>
+    <path d="M140 180 l-10 26 M180 182 l-10 26 M220 182 l-10 26 M260 180 l-10 26" fill="none" stroke="#2f6fa8" stroke-width="7"/>
+  </g>
+  <path d="M55 400 C62 324 120 292 200 288 C280 292 338 324 345 400 Z" fill="#4a7a5c"/>
+  <path d="M170 292 L200 322 L230 292" fill="#fff"/>
+  <path d="M176 252 L176 294 Q200 306 224 294 L224 252" fill="#e9b892"/>
+  <ellipse cx="128" cy="230" rx="11" ry="17" fill="#e9b892"/>
+<ellipse cx="272" cy="230" rx="11" ry="17" fill="#e9b892"/>
+<ellipse cx="200" cy="222" rx="70" ry="82" fill="#e9b892"/>
+  <path d="M132 214 C128 186 140 168 162 162 C176 158 188 166 200 166 C214 166 226 158 240 162 C262 168 274 186 268 214 C258 196 240 188 200 190 C160 188 142 196 132 214 Z" fill="#6b4a33"/>
+  <ellipse cx="173" cy="214" rx="13" ry="12.0" fill="#fff"/>
+<ellipse cx="227" cy="214" rx="13" ry="12.0" fill="#fff"/>
+<circle cx="170" cy="216" r="6" fill="#16324a" stroke="none"/>
+<circle cx="224" cy="216" r="6" fill="#16324a" stroke="none"/><path d="M154 182 L188 192" fill="none" stroke-width="7"/><path d="M212 192 L246 182" fill="none" stroke-width="7"/><rect x="150" y="195" width="46" height="38" rx="10" fill="none" stroke-width="5"/>
+<rect x="204" y="195" width="46" height="38" rx="10" fill="none" stroke-width="5"/>
+<path d="M196 214 h8" stroke-width="5"/>
+  <path d="M200 224 q-10 20 2 24" fill="none" stroke-width="5"/>
+  <path d="M178 270 Q200 258 222 270" fill="none"/>
+  <path d="M90 372 Q140 330 200 344 Q260 330 310 372 L300 400 L100 400 Z" fill="#3c6650"/>
+  <ellipse cx="150" cy="352" rx="22" ry="15" fill="#e9b892"/>
+  <ellipse cx="250" cy="352" rx="22" ry="15" fill="#e9b892"/>
+</g>
+<path d="M192 18 h174 a18 18 0 0 1 18 18 v36 a18 18 0 0 1 -18 18 h-140 l-26 34 l4 -34 h-26 a18 18 0 0 1 -18 -18 v-36 a18 18 0 0 1 18 -18 z" fill="#fff" stroke="#16324a" stroke-width="5" stroke-linejoin="round"/>
+<text x="279.0" y="64" text-anchor="middle" font-family="'Archivo Variable', 'Archivo', 'Arial Narrow', sans-serif" font-weight="800" font-size="26" fill="#16324a" style="font-stretch:72%" textLength="176" lengthAdjust="spacingAndGlyphs">Esto no me cuadra</text>
+</g>
+</svg>
