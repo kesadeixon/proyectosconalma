@@ -22,3 +22,9 @@ export const SITIO = {
  * Se puede cambiar edición a edición con `canonica: propia` o `canonica: substack` en su frontmatter.
  */
 export const CANONICA_POR_DEFECTO: 'substack' | 'propia' = 'substack';
+
+/**
+ * Desde cuándo cuenta la racha de la portada («Una edición cada viernes desde…»).
+ * Las ediciones anteriores siguen en el archivo, pero no salen en el diagrama.
+ */
+export const RACHA_DESDE = '2025-02-01';

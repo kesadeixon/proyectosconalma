@@ -1,11 +1,13 @@
 ---
 // La portada como un diagrama de Gantt: cada viernes es un hito con el emoji de su edición.
 import { type Edicion, fechaCorta, mesAnio, mesCorto, dia } from '../lib';
+import { RACHA_DESDE } from '../config';
 
 interface Props {
   ediciones: Edicion[]; // de más nueva a más antigua
 }
-const { ediciones } = Astro.props;
+const desdeRacha = new Date(RACHA_DESDE);
+const ediciones = Astro.props.ediciones.filter((e) => e.data.fecha >= desdeRacha);
 
 const DIA = 86_400_000;
 const lunes = (d: Date) => {
