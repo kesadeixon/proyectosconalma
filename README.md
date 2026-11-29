@@ -97,6 +97,8 @@ La página **Reparto** (`/reparto/`) sale de `src/data/reparto.ts`: cada persona
 
 La **Caja de herramientas** (`/herramientas/`) sale de `src/data/herramientas.ts`: cada herramienta tiene su cajón, para qué sirve, cuándo sacarla, «ojo con…», una frase opcional de la edición y las ediciones donde sale. Cada ficha tiene su enlace directo, por ejemplo `proyectosconalma.es/herramientas/#cynefin`.
 
+La página **Libros** (`/libros/`) sale de `src/data/libros.ts`: los de cabecera (con por qué los recomiendo) y los citados de gestión y clásicos. Los enlaces de compra son búsquedas en Amazon; si tienes código de afiliado, ponlo en `amazonAfiliado` dentro de `src/config.ts` y se añade solo.
+
 ## Estructura
 
 ```

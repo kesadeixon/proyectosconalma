@@ -1,0 +1,404 @@
+---
+import Base from '../layouts/Base.astro';
+import Suscribirse from '../components/Suscribirse.astro';
+import { SITIO } from '../config';
+import { ediciones } from '../lib';
+import { cabecera, citadosClasicos, citadosGestion, type Citado } from '../data/libros';
+
+const todas = await ediciones();
+const porId = new Map(todas.map((e) => [e.id, e]));
+const edicion = (id: string) => {
+  const e = porId.get(id);
+  if (!e) throw new Error(`Libros: no existe la edición "${id}" (revisa src/data/libros.ts)`);
+  return e;
+};
+
+const amazon = (l: { titulo: string; autor: string; buscar?: string }) => {
+  const q = l.buscar ?? `${l.titulo} ${l.autor}`;
+  const tag = SITIO.amazonAfiliado ? `&tag=${encodeURIComponent(SITIO.amazonAfiliado)}` : '';
+  return `https://www.amazon.es/s?k=${encodeURIComponent(q)}&i=stripbooks${tag}`;
+};
+const relAmazon = SITIO.amazonAfiliado ? 'sponsored nofollow noopener' : 'nofollow noopener';
+
+const slug = (t: string) =>
+  t
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)/g, '');
+
+// Lomos: colores y alturas que se repiten sin parecer una fila de soldados.
+const colores = [
+  { fondo: 'var(--tinta)', texto: 'var(--papel)' },
+  { fondo: 'var(--fosforito)', texto: 'var(--tinta)' },
+  { fondo: '#d5ddd8', texto: 'var(--tinta)' },
+  { fondo: '#2c4f6b', texto: 'var(--papel)' },
+  { fondo: '#f4f6f3', texto: 'var(--tinta)' },
+  { fondo: '#56636d', texto: 'var(--papel)' },
+];
+const alturas = [15.5, 14, 16.5, 13.5, 15, 17, 14.5, 16, 13, 15.5, 16.8];
+const lomos = cabecera.map((l, i) => ({
+  ...l,
+  id: slug(l.titulo),
+  color: colores[i % colores.length],
+  alto: alturas[i % alturas.length],
+  ancho: Math.min(4.4, Math.max(2.9, 2.4 + l.titulo.length * 0.07)),
+}));
+
+const totalLibros = cabecera.length + citadosGestion.length + citadosClasicos.length;
+---
+
+<Base titulo="Libros" descripcion={`Los libros que han pasado por ${SITIO.newsletter}: los de cabecera y los que se colaron en alguna edición.`}>
+  <div class="contenedor">
+    <header class="cabecera-libros">
+      <h1>Libros</h1>
+      <p>
+        {totalLibros} libros que han pasado por la newsletter. Los de cabecera, que releo cada verano o recomiendo sin que me lo
+        pidan, y los que se colaron en alguna edición, clásicos incluidos.
+      </p>
+    </header>
+
+    <section aria-labelledby="estanteria-titulo">
+      <h2 id="estanteria-titulo" class="seccion">De cabecera</h2>
+      <div class="estanteria">
+        <ul class="balda">
+          {
+            lomos.map((l) => (
+              <li>
+                <a
+                  class="lomo"
+                  href={`#${l.id}`}
+                  style={`--fondo:${l.color.fondo};--texto:${l.color.texto};--alto:${l.alto}rem;--ancho:${l.ancho}rem`}
+                >
+                  <span class="lomo-titulo">{l.titulo}</span>
+                  <span class="lomo-autor">{l.lomo ?? l.autor.split(' ').slice(-1)[0]}</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <ul class="fichas">
+        {
+          lomos.map((l) => (
+            <li class="ficha" id={l.id}>
+              <span class="ficha-lomo" style={`--fondo:${l.color.fondo}`} aria-hidden="true" />
+              <div class="ficha-texto">
+                <h3>{l.titulo}</h3>
+                <p class="ficha-autor">{l.autor}</p>
+                {l.frase && (
+                  <p class="ficha-frase">
+                    <span>«{l.frase}»</span>
+                  </p>
+                )}
+                <p class="ficha-porque">{l.porque}</p>
+                <div class="ficha-pie">
+                  <span class="sale-en">
+                    Sale en{' '}
+                    {l.ediciones.map((id, i) => {
+                      const e = edicion(id);
+                      return (
+                        <>
+                          {i > 0 && ', '}
+                          <a href={`/ediciones/${e.id}/`}>{e.data.titulo}</a>
+                        </>
+                      );
+                    })}
+                  </span>
+                  <a class="comprar" href={amazon(l)} rel={relAmazon} target="_blank">
+                    Buscar en Amazon
+                  </a>
+                </div>
+              </div>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    {
+      [
+        { id: 'citados-gestion', titulo: 'Citados en las ediciones', subtitulo: 'De gestión', lista: citadosGestion },
+        { id: 'citados-clasicos', titulo: '', subtitulo: 'Clásicos que se colaron en las efemérides', lista: citadosClasicos },
+      ].map((g) => (
+        <section class="citados" aria-labelledby={g.id}>
+          {g.titulo && <h2 class="seccion">{g.titulo}</h2>}
+          <h3 id={g.id} class="citados-sub">
+            {g.subtitulo}
+          </h3>
+          <ol class="citados-lista">
+            {g.lista.map((c: Citado) => {
+              const e = edicion(c.ediciones[0]);
+              return (
+                <li>
+                  <div class="citado-libro">
+                    <strong>{c.titulo}</strong>
+                    <span>{c.autor}</span>
+                  </div>
+                  <p class="citado-nota">{c.nota}</p>
+                  <div class="citado-enlaces">
+                    <a href={`/ediciones/${e.id}/`}>{e.data.titulo}</a>
+                    <a class="comprar" href={amazon(c)} rel={relAmazon} target="_blank">
+                      Amazon
+                    </a>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      ))
+    }
+
+    <p class="aviso-enlaces">
+      Los enlaces de compra llevan a una búsqueda en Amazon{SITIO.amazonAfiliado ? ' y son de afiliado: si compras, me llevo una pequeña comisión sin que te cueste más' : ''}. Si tienes una librería de barrio, mejor todavía.
+    </p>
+
+    <div class="final">
+      <Suscribirse titulo="¿Me recomiendas tú alguno?" />
+    </div>
+  </div>
+</Base>
+
+<style>
+  .cabecera-libros {
+    padding-block: clamp(2rem, 6vw, 4rem) 1rem;
+    display: grid;
+    gap: 1rem;
+  }
+  h1 {
+    font-size: clamp(3rem, 10vw, 8rem);
+    font-weight: 800;
+    font-stretch: 68%;
+    line-height: 0.9;
+    letter-spacing: -0.025em;
+  }
+  .cabecera-libros p {
+    margin: 0 0 0 clamp(0rem, 18vw, 16rem);
+    max-width: 46ch;
+    font-size: var(--t-2);
+    color: var(--grafito);
+  }
+  .seccion {
+    margin-top: clamp(2.5rem, 6vw, 4rem);
+    font-size: var(--t-4);
+    font-stretch: 78%;
+    font-weight: 800;
+    border-top: 2px solid var(--tinta);
+    padding-top: 1rem;
+  }
+
+  /* La estantería */
+  .estanteria {
+    margin-top: 1.5rem;
+    overflow-x: auto;
+    padding-top: 1rem;
+  }
+  .balda {
+    list-style: none;
+    margin: 0;
+    padding: 0 0.5rem;
+    display: flex;
+    align-items: flex-end;
+    gap: 0.3rem;
+    min-width: max-content;
+    border-bottom: 0.9rem solid var(--tinta);
+    box-shadow: 0 0.5rem 0 -0.1rem var(--cuadricula);
+  }
+  .balda li:last-child .lomo {
+    transform: rotate(7deg);
+    transform-origin: bottom left;
+    margin-left: 0.6rem;
+  }
+  .lomo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    width: var(--ancho);
+    height: var(--alto);
+    padding: 0.9rem 0;
+    background: var(--fondo);
+    color: var(--texto);
+    border: 2px solid var(--tinta);
+    text-decoration: none;
+    font-family: var(--sans);
+    box-shadow: inset -0.35rem 0 0 rgb(0 0 0 / 0.08);
+    transition: translate 0.15s ease;
+  }
+  .lomo:hover,
+  .lomo:focus-visible {
+    translate: 0 -0.6rem;
+  }
+  .lomo-titulo {
+    font-weight: 800;
+    font-stretch: 72%;
+    font-size: 1.05rem;
+    line-height: 1;
+    max-height: 78%;
+    overflow: hidden;
+  }
+  .lomo-autor {
+    font-size: 0.7rem;
+    font-weight: 600;
+    opacity: 0.85;
+  }
+
+  /* Fichas de los libros de cabecera */
+  .fichas {
+    list-style: none;
+    margin: 3rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 30rem), 1fr));
+    gap: 2rem 2.5rem;
+  }
+  .ficha {
+    display: grid;
+    grid-template-columns: 0.7rem 1fr;
+    gap: 1.25rem;
+    scroll-margin-top: 2rem;
+  }
+  .ficha:target .ficha-texto {
+    background: #fffbe0;
+    box-shadow: 0 0 0 0.75rem #fffbe0;
+  }
+  .ficha-lomo {
+    background: var(--fondo);
+    border: 2px solid var(--tinta);
+  }
+  .ficha h3 {
+    font-size: var(--t-3);
+    font-stretch: 78%;
+    font-weight: 800;
+    line-height: 1.05;
+  }
+  .ficha-autor {
+    margin: 0.2rem 0 0;
+    font-family: var(--sans);
+    color: var(--grafito);
+  }
+  .ficha-frase {
+    margin: 0.8rem 0 0;
+    font-style: italic;
+  }
+  .ficha-frase span {
+    background: linear-gradient(transparent 55%, var(--fosforito) 55%);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .ficha-porque {
+    margin: 0.7rem 0 0;
+    line-height: 1.6;
+  }
+  .ficha-pie {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem 1rem;
+    margin-top: 0.9rem;
+    font-family: var(--sans);
+    font-size: var(--t-0);
+  }
+  .sale-en {
+    color: var(--grafito);
+  }
+  .sale-en a {
+    color: var(--tinta);
+  }
+  .comprar {
+    font-family: var(--sans);
+    font-weight: 650;
+    border: 2px solid var(--tinta);
+    padding: 0.25rem 0.6rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .comprar:hover {
+    background: var(--fosforito);
+  }
+
+  /* Citados */
+  .citados {
+    margin-top: 2.5rem;
+  }
+  .citados-sub {
+    margin-top: 1.5rem;
+    font-size: var(--t-2);
+    font-stretch: 85%;
+    font-weight: 700;
+  }
+  .citados-lista {
+    list-style: none;
+    margin: 0.75rem 0 0;
+    padding: 0;
+  }
+  .citados-lista li {
+    display: grid;
+    grid-template-columns: minmax(12rem, 18rem) minmax(0, 1fr) auto;
+    gap: 0.4rem 1.5rem;
+    align-items: baseline;
+    padding-block: 0.75rem;
+    border-top: 1px solid var(--cuadricula);
+  }
+  .citado-libro {
+    display: grid;
+    font-family: var(--sans);
+  }
+  .citado-libro strong {
+    font-weight: 700;
+    font-stretch: 88%;
+    font-size: var(--t-2);
+    line-height: 1.15;
+  }
+  .citado-libro span {
+    font-size: var(--t-0);
+    color: var(--grafito);
+  }
+  .citado-nota {
+    margin: 0;
+    font-style: italic;
+    color: var(--grafito);
+    line-height: 1.5;
+  }
+  .citado-enlaces {
+    display: flex;
+    gap: 0.75rem;
+    align-items: baseline;
+    font-family: var(--sans);
+    font-size: var(--t-0);
+    justify-self: end;
+    text-align: right;
+  }
+  .aviso-enlaces {
+    margin-top: 2.5rem;
+    font-family: var(--sans);
+    font-size: var(--t-0);
+    color: var(--grafito);
+  }
+  .final {
+    margin-top: 3rem;
+  }
+
+  @media (max-width: 52rem) {
+    .cabecera-libros p {
+      margin-left: 0;
+    }
+    .citados-lista li {
+      grid-template-columns: 1fr;
+    }
+    .citado-enlaces {
+      justify-self: start;
+      text-align: left;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .lomo {
+      transition: none;
+    }
+  }
+</style>

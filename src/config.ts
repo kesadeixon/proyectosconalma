@@ -11,6 +11,8 @@ export const SITIO = {
   // Déjalos vacíos para que no aparezcan. El email sale en el pie de todas las páginas y en «Sobre mí».
   linkedin: 'https://www.linkedin.com/in/joseantonioquesada/',
   email: 'hola@proyectosconalma.es',
+  // Código de afiliado de Amazon (por ejemplo 'proyectosconal-21'). Vacío: enlaces de búsqueda sin afiliado.
+  amazonAfiliado: '',
 };
 
 /**

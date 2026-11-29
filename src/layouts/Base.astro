@@ -50,6 +50,7 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
           <li><a href="/ediciones/" aria-current={actual('/ediciones/') ? 'page' : undefined}>Ediciones</a></li>
           <li><a href="/reparto/" aria-current={actual('/reparto/') ? 'page' : undefined}>Reparto</a></li>
           <li><a href="/herramientas/" aria-current={actual('/herramientas/') ? 'page' : undefined}>Caja de herramientas</a></li>
+          <li><a href="/libros/" aria-current={actual('/libros/') ? 'page' : undefined}>Libros</a></li>
           <li><a href="/sobre-mi/" aria-current={actual('/sobre-mi/') ? 'page' : undefined}>Sobre mí</a></li>
           <li><a class="nav-suscribirse" href={SITIO.suscribirse}>Suscribirme</a></li>
         </ul>
