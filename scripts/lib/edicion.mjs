@@ -76,6 +76,12 @@ export function limpiarHtml(html) {
 
   $('script, style, noscript, svg, .image-link-expand, .share-dialog, .subscription-widget-wrap, .subscription-widget-wrap-editor, .subscribe-widget, .poll-embed').remove();
 
+  // Enlaces vacíos (Substack a veces envuelve solo un espacio): se quedan en el espacio, sin enlace.
+  $('a').each((_, el) => {
+    const $a = $(el);
+    if (!$a.text().trim() && !$a.find('img, picture, video, iframe').length) $a.replaceWith(' ');
+  });
+
   // Botones: los de suscribirse/compartir sobran; los que enlazan a otra cosa se quedan como enlace.
   $('.button-wrapper, .captioned-button-wrap').each((_, el) => {
     const $el = $(el);

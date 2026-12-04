@@ -9,7 +9,7 @@ portada: "./portada.jpg"
 El año que viene se cumplirán **25 años del Manifiesto Ágil** y del arranque de la “moda de la agilidad”.  
 (¡Un cuarto de siglo ya! Y parece que fue ayer cuando nos aprendimos los principios con lágrimas en los ojos y post-its en la mano…).
 
-Si no tienes ni idea de qué va esto del Manifiesto Ágil, tranqui, que no te voy a dar la turra. Puedes mirar _este [artículo](https://www.scrummanager.com/bok/index.php/El_manifiesto_%C3%A1gil)_ [](https://www.scrummanager.com/bok/index.php/El_manifiesto_%C3%A1gil)para situarte, y luego vuelves, que aquí te espero con café ☕.
+Si no tienes ni idea de qué va esto del Manifiesto Ágil, tranqui, que no te voy a dar la turra. Puedes mirar _este [artículo](https://www.scrummanager.com/bok/index.php/El_manifiesto_%C3%A1gil)_ para situarte, y luego vuelves, que aquí te espero con café ☕.
 
 La cosa es que a principios de este siglo (¡qué viejuno suena eso! 😅), el panorama de la gestión de proyectos era más rígido que un lunes sin café: el **modelo en cascada** reinaba, y con él solo había una certeza... **no funcionaba demasiado bien**. Así que apareció la Agilidad, cual héroe inesperado en peli de Marvel, con una promesa: “¡otra forma de hacer las cosas es posible!”.
 
