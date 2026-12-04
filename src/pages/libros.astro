@@ -107,7 +107,7 @@ const totalLibros = cabecera.length + citadosGestion.length + citadosClasicos.le
                       );
                     })}
                   </span>
-                  <a class="comprar" href={amazon(l)} rel={relAmazon} target="_blank">
+                  <a class="comprar" href={amazon(l)} rel={relAmazon} target="_blank" data-umami-event="Libro en Amazon" data-umami-event-libro={l.titulo}>
                     Buscar en Amazon
                   </a>
                 </div>
@@ -140,7 +140,7 @@ const totalLibros = cabecera.length + citadosGestion.length + citadosClasicos.le
                   <p class="citado-nota">{c.nota}</p>
                   <div class="citado-enlaces">
                     <a href={`/ediciones/${e.id}/`}>{e.data.titulo}</a>
-                    <a class="comprar" href={amazon(c)} rel={relAmazon} target="_blank">
+                    <a class="comprar" href={amazon(c)} rel={relAmazon} target="_blank" data-umami-event="Libro en Amazon" data-umami-event-libro={c.titulo}>
                       Amazon
                     </a>
                   </div>

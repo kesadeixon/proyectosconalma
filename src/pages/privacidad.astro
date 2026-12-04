@@ -1,0 +1,111 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITIO } from '../config';
+
+const actualizada = '4 de diciembre de 2026';
+---
+
+<Base titulo="Privacidad" descripcion={`Qué datos recoge ${SITIO.dominio} y para qué.`}>
+  <article class="privacidad contenedor">
+    <h1>Privacidad</h1>
+    <div class="privacidad-texto">
+      <p class="entrada">
+        Versión corta: esta web no usa cookies, no te pide datos y no sabe quién eres. Cuenta visitas de forma anónima para
+        saber qué se lee y qué no. Nada más.
+      </p>
+
+      <h2>Quién está detrás</h2>
+      <p>
+        {SITIO.dominio} es la web personal de {SITIO.nombre}. Para cualquier cosa relacionada con tus datos puedes escribirme a
+        <a href={`mailto:${SITIO.email}`}>{SITIO.email}</a>.
+      </p>
+
+      <h2>Estadísticas de visitas</h2>
+      <p>
+        Uso <a href="https://umami.is">Umami</a> (en su versión en la nube, Umami Cloud) para medir cuántas personas visitan la
+        web, qué páginas leen, desde dónde llegan (por ejemplo, desde LinkedIn o un buscador), qué navegador, sistema operativo
+        y tipo de dispositivo usan, y el país aproximado. También cuento algunos clics: en los botones de suscripción, en los
+        enlaces a Substack, LinkedIn o el correo, y en los enlaces a libros.
+      </p>
+      <p>
+        Umami no instala cookies ni guarda nada en tu navegador, y los datos se ven siempre agregados: sé que una página tuvo
+        cien visitas, no quién las hizo. No uso esta información para hacer perfiles, publicidad ni nada parecido, y no la
+        comparto con nadie.
+      </p>
+      <p>
+        Si tu navegador tiene activada la opción «No rastrear» (<em>Do Not Track</em>), la web no cuenta tu visita. Los
+        bloqueadores de contenido también suelen impedirlo, y no pasa nada.
+      </p>
+
+      <h2>Dónde está alojada</h2>
+      <p>
+        La web se sirve desde GitHub Pages, de GitHub, Inc. Como cualquier servidor, GitHub registra la dirección IP de quien
+        visita la web por motivos de seguridad. Puedes consultar cómo lo trata en su
+        <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>.
+      </p>
+
+      <h2>Si me escribes</h2>
+      <p>
+        Si me mandas un correo, usaré tu dirección y lo que me cuentes solo para contestarte. No lo añado a ninguna lista ni lo
+        cedo a nadie.
+      </p>
+
+      <h2>La newsletter</h2>
+      <p>
+        La suscripción a <em>{SITIO.newsletter}</em> se gestiona en <a href={SITIO.substack}>Substack</a>, que tiene su propia
+        política de privacidad. Esta web no recoge ningún correo: el botón de suscribirse solo te lleva allí.
+      </p>
+
+      <h2>Tus derechos</h2>
+      <p>
+        Puedes pedirme acceder a tus datos, corregirlos o borrarlos escribiendo a {SITIO.email}. Si crees que algo no se ha
+        hecho bien, también puedes reclamar ante la
+        <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.
+      </p>
+
+      <p class="fecha">Última actualización: {actualizada}.</p>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .privacidad {
+    padding-top: clamp(2rem, 6vw, 4rem);
+    padding-bottom: 2rem;
+  }
+  h1 {
+    font-size: clamp(2.6rem, 7vw, 5.5rem);
+    font-weight: 800;
+    font-stretch: 68%;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+  }
+  .privacidad-texto {
+    max-width: var(--lectura);
+    margin: 2rem 0 0 clamp(0rem, 18vw, 16rem);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+  }
+  .privacidad-texto p {
+    margin: 0 0 1.1em;
+  }
+  .privacidad-texto .entrada {
+    font-size: 1.1875rem;
+  }
+  .privacidad-texto h2 {
+    font-size: var(--t-3);
+    font-stretch: 78%;
+    font-weight: 800;
+    margin: 2rem 0 0.5rem;
+  }
+  .fecha {
+    margin-top: 2.5rem;
+    color: var(--grafito);
+    font-size: var(--t-0);
+  }
+  @media (max-width: 52rem) {
+    .privacidad-texto {
+      margin-left: 0;
+    }
+  }
+</style>

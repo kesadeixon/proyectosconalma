@@ -13,6 +13,8 @@ export const SITIO = {
   email: 'hola@proyectosconalma.es',
   // Código de afiliado de Amazon (por ejemplo 'proyectosconal-21'). Vacío: enlaces de búsqueda sin afiliado.
   amazonAfiliado: '',
+  // Identificador de la web en Umami (cloud.umami.is). Vacío: la web no carga analítica.
+  umami: 'f6647be0-a41b-4fec-be46-2ac8d4ac1649',
 };
 
 /**

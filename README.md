@@ -101,6 +101,8 @@ La **Caja de herramientas** (`/herramientas/`) sale de `src/data/herramientas.ts
 
 La página **Libros** (`/libros/`) sale de `src/data/libros.ts`: los de cabecera (con por qué los recomiendo) y los citados de gestión y clásicos. Los enlaces de compra son búsquedas en Amazon; si tienes código de afiliado, ponlo en `amazonAfiliado` dentro de `src/config.ts` y se añade solo.
 
+La **analítica** es de [Umami](https://cloud.umami.is): el identificador está en `umami` dentro de `src/config.ts` (vacío, la web no carga nada). Solo cuenta en `proyectosconalma.es`, así que tus pruebas en local no ensucian los datos. Además de las visitas registra estos eventos: *Suscribirme* (con el `lugar`: cabecera, portada o bloque), *Ir a Substack*, *LinkedIn*, *Email* y *Libro en Amazon* (con el título). Se ven en el panel de Umami, en *Events*. La página `/privacidad/` explica todo esto; si cambias de herramienta, actualízala.
+
 ## Estructura
 
 ```

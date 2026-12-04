@@ -37,6 +37,19 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
     {imagen && <meta property="og:image" content={imagen} />}
     <meta name="twitter:card" content={imagen ? 'summary_large_image' : 'summary'} />
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+    {
+      SITIO.umami && (
+        <script
+          is:inline
+          defer
+          src="https://cloud.umami.is/script.js"
+          data-website-id={SITIO.umami}
+          data-domains={SITIO.dominio}
+          data-do-not-track="true"
+          data-exclude-search="true"
+        />
+      )
+    }
   </head>
   <body>
     <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -52,7 +65,7 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
           <li><a href="/herramientas/" aria-current={actual('/herramientas/') ? 'page' : undefined}>Caja de herramientas</a></li>
           <li><a href="/libros/" aria-current={actual('/libros/') ? 'page' : undefined}>Libros</a></li>
           <li><a href="/sobre-mi/" aria-current={actual('/sobre-mi/') ? 'page' : undefined}>Sobre mí</a></li>
-          <li><a class="nav-suscribirse" href={SITIO.suscribirse}>Suscribirme</a></li>
+          <li><a class="nav-suscribirse" href={SITIO.suscribirse} data-umami-event="Suscribirme" data-umami-event-lugar="cabecera">Suscribirme</a></li>
         </ul>
       </nav>
     </header>
@@ -64,14 +77,14 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
     <footer class="pie contenedor">
       <p>
         <strong>{SITIO.newsletter}</strong> sale cada viernes en{' '}
-        <a href={SITIO.substack}>Substack</a>. Aquí está su archivo completo.
+        <a href={SITIO.substack} data-umami-event="Ir a Substack" data-umami-event-lugar="pie">Substack</a>. Aquí está su archivo completo.
       </p>
       <ul>
         <li><a href="/rss.xml">RSS</a></li>
-        {SITIO.linkedin && <li><a href={SITIO.linkedin}>LinkedIn</a></li>}
-        {SITIO.email && <li><a href={`mailto:${SITIO.email}`}>{SITIO.email}</a></li>}
+        {SITIO.linkedin && <li><a href={SITIO.linkedin} data-umami-event="LinkedIn" data-umami-event-lugar="pie">LinkedIn</a></li>}
+        {SITIO.email && <li><a href={`mailto:${SITIO.email}`} data-umami-event="Email" data-umami-event-lugar="pie">{SITIO.email}</a></li>}
       </ul>
-      <p class="pie-legal">© {new Date().getFullYear()} {SITIO.nombre}</p>
+      <p class="pie-legal">© {new Date().getFullYear()} {SITIO.nombre} · <a href="/privacidad/">Privacidad</a></p>
     </footer>
   </body>
 </html>

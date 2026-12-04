@@ -41,14 +41,14 @@ import { SITIO } from '../config';
       <div class="hablamos-acciones">
         {
           SITIO.email && (
-            <a class="boton boton--principal" href={`mailto:${SITIO.email}`}>
+            <a class="boton boton--principal" href={`mailto:${SITIO.email}`} data-umami-event="Email" data-umami-event-lugar="sobre-mi">
               Escríbeme a {SITIO.email}
             </a>
           )
         }
         {
           SITIO.linkedin && (
-            <a class="boton boton--secundario" href={SITIO.linkedin} rel="me">
+            <a class="boton boton--secundario" href={SITIO.linkedin} rel="me" data-umami-event="LinkedIn" data-umami-event-lugar="sobre-mi">
               Conecta conmigo en LinkedIn
             </a>
           )

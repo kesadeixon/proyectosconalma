@@ -61,7 +61,7 @@ const jsonld = {
       {d.subtitulo && <p class="edicion-sub">{d.subtitulo}</p>}
       <p class="edicion-meta">
         <span class="edicion-fecha"><time datetime={d.fecha.toISOString()}>{fechaLarga(d.fecha)}</time></span>
-        <a href={d.urlSubstack}>Comentar en Substack</a>
+        <a href={d.urlSubstack} data-umami-event="Ir a Substack" data-umami-event-lugar="comentar">Comentar en Substack</a>
       </p>
     </header>
 
@@ -74,7 +74,7 @@ const jsonld = {
       {
         d.soloSuscriptores && (
           <p class="aviso">
-            Esta edición sigue en Substack para suscriptores. <a href={d.urlSubstack}>Léela completa allí</a>.
+            Esta edición sigue en Substack para suscriptores. <a href={d.urlSubstack} data-umami-event="Ir a Substack" data-umami-event-lugar="solo-suscriptores">Léela completa allí</a>.
           </p>
         )
       }
