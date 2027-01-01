@@ -1,6 +1,8 @@
 ---
 import '../styles/global.css';
 import { SITIO } from '../config';
+import LogoCorazon from '../components/LogoCorazon.astro';
+import LogoRotulo from '../components/LogoRotulo.astro';
 
 interface Props {
   titulo?: string;
@@ -15,6 +17,8 @@ const { titulo, descripcion = SITIO.descripcion, canonica, imagen, tipo = 'websi
 const tituloCompleto = titulo ? `${titulo} | ${SITIO.nombre}` : `${SITIO.nombre}: gestión de proyectos con alma y tecnología`;
 const urlCanonica = canonica ?? new URL(Astro.url.pathname, Astro.site).toString();
 const ruta = Astro.url.pathname;
+// Las páginas sin imagen propia se comparten con el logo.
+const imagenCompartir = imagen ?? new URL('/compartir.png', Astro.site).toString();
 const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
 ---
 
@@ -27,6 +31,7 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
     <meta name="description" content={descripcion} />
     <link rel="canonical" href={urlCanonica} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="alternate" type="application/rss+xml" title={SITIO.newsletter} href="/rss.xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:type" content={tipo} />
@@ -34,8 +39,8 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
     <meta property="og:description" content={descripcion} />
     <meta property="og:url" content={new URL(ruta, Astro.site)} />
     <meta property="og:locale" content="es_ES" />
-    {imagen && <meta property="og:image" content={imagen} />}
-    <meta name="twitter:card" content={imagen ? 'summary_large_image' : 'summary'} />
+    <meta property="og:image" content={imagenCompartir} />
+    <meta name="twitter:card" content="summary_large_image" />
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
     {
       SITIO.umami && (
@@ -55,7 +60,7 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
     <a class="saltar" href="#contenido">Saltar al contenido</a>
     <header class="cabecera contenedor">
       <a class="marca" href="/">
-        <span class="hito" aria-hidden="true"></span>
+        <LogoCorazon class="marca-corazon" />
         <span>{SITIO.nombre}</span>
       </a>
       <nav aria-label="Principal">
@@ -75,6 +80,7 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
     </main>
 
     <footer class="pie contenedor">
+      <LogoRotulo class="pie-rotulo" etiqueta="Proyectos con alma" />
       <p>
         <strong>{SITIO.newsletter}</strong> sale cada viernes en{' '}
         <a href={SITIO.substack} data-umami-event="Ir a Substack" data-umami-event-lugar="pie">Substack</a>. Aquí está su archivo completo.
@@ -102,15 +108,17 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
   .marca {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.6rem;
     font-weight: 700;
     font-stretch: 85%;
     font-size: var(--t-2);
     text-decoration: none;
     letter-spacing: -0.01em;
   }
-  .marca .hito {
-    --lado: 1.6rem;
+  .marca :global(.marca-corazon) {
+    height: 1.75rem;
+    width: auto;
+    flex: none;
   }
   nav ul {
     display: flex;
@@ -153,6 +161,11 @@ const actual = (p: string) => (p === '/' ? ruta === '/' : ruta.startsWith(p));
     display: grid;
     gap: 0.75rem;
     color: var(--grafito);
+  }
+  .pie :global(.pie-rotulo) {
+    width: 12rem;
+    height: auto;
+    margin-bottom: 0.75rem;
   }
   .pie p {
     margin: 0;

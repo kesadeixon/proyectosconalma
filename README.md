@@ -103,6 +103,8 @@ La página **Libros** (`/libros/`) sale de `src/data/libros.ts`: los de cabecera
 
 La **analítica** es de [Umami](https://cloud.umami.is): el identificador está en `umami` dentro de `src/config.ts` (vacío, la web no carga nada). Solo cuenta en `proyectosconalma.es`, así que tus pruebas en local no ensucian los datos. Además de las visitas registra estos eventos: *Suscribirme* (con el `lugar`: cabecera, portada o bloque), *Ir a Substack*, *LinkedIn*, *Email* y *Libro en Amazon* (con el título). Se ven en el panel de Umami, en *Events*. La página `/privacidad/` explica todo esto; si cambias de herramienta, actualízala.
 
+El **logo** son dos piezas: el corazón (`src/components/LogoCorazon.astro`, en la cabecera y en `public/favicon.svg`) y el rótulo (`src/components/LogoRotulo.astro`, en el pie). `public/compartir.png` es la imagen que sale al compartir las páginas que no tienen portada propia.
+
 ## Estructura
 
 ```
@@ -111,7 +113,7 @@ src/
   content.config.ts          Campos de cada edición
   content/ediciones/<slug>/  Una carpeta por edición: index.md + imágenes
   pages/                     Portada, archivo, edición, sobre mí, RSS, 404
-  components/                Planificación (Gantt), lista de ediciones, suscripción…
+  components/                Planificación (Gantt), lista de ediciones, suscripción, logos…
   styles/global.css          Colores, tipografía y piezas comunes
 scripts/
   sync.mjs                   RSS de Substack → ediciones
